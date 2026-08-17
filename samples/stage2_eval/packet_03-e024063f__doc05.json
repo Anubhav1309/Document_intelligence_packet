@@ -1,0 +1,274 @@
+{
+  "doc_id": "packet_03-e024063f::doc05",
+  "packet_id": "packet_03-e024063f",
+  "doc_type": "Memo",
+  "topic": "Meeting notes",
+  "title": "INTERNAL MEMORANDUM",
+  "start_page": 7,
+  "end_page": 7,
+  "metadata": {
+    "subject": "Quarterly Stock Count",
+    "first_date_mentioned": "9 February 2025",
+    "label": "Document E",
+    "n_pages": 1,
+    "boundary_confidence": 0.671,
+    "type_confidence": 0.351,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_03-e024063f::doc05::s001",
+      "heading": "INTERNAL MEMORANDUM",
+      "level": 2,
+      "page_start": 7,
+      "page_end": 7,
+      "blocks": [
+        {
+          "block_id": "packet_03-e024063f::doc05::p7_002",
+          "block_type": "table",
+          "text": "To: | All department heads\nFrom: | Mei Novak, Head of Operations\nDate: | 9 February 2025\nSubject: | Quarterly Stock Count",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.13035984231968123,
+            0.5121731726951848,
+            0.20835984355271464
+          ],
+          "rows": [
+            [
+              "To:",
+              "All department heads"
+            ],
+            [
+              "From:",
+              "Mei Novak, Head of Operations"
+            ],
+            [
+              "Date:",
+              "9 February 2025"
+            ],
+            [
+              "Subject:",
+              "Quarterly Stock Count"
+            ]
+          ],
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 0.8
+        }
+      ],
+      "children": [
+        {
+          "section_id": "packet_03-e024063f::doc05::s002",
+          "heading": "Purpose",
+          "level": 3,
+          "page_start": 7,
+          "page_end": 7,
+          "blocks": [
+            {
+              "block_id": "packet_03-e024063f::doc05::p7_004",
+              "block_type": "paragraph",
+              "text": "This memo sets out the changes to the quarterly stock count, effective 1 March.",
+              "page": 7,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.2577587859799163,
+                0.7500212426279106,
+                0.2732587872129498
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_03-e024063f::doc05::s003",
+          "heading": "Action required",
+          "level": 3,
+          "page_start": 7,
+          "page_end": 7,
+          "blocks": [
+            {
+              "block_id": "packet_03-e024063f::doc05::p7_006",
+              "block_type": "paragraph",
+              "text": "Department heads should brief their teams before the end of the month. Questions may be directed to the operations mailbox.",
+              "page": 7,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.3168497567224984,
+                0.6881192774554483,
+                0.3524254692925347
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_03-e024063f::doc05::p7_001",
+      "block_type": "heading",
+      "text": "INTERNAL MEMORANDUM",
+      "page": 7,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.07262628728693177,
+        0.45456211863000406,
+        0.09517168757891414
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc05::p7_002",
+      "block_type": "table",
+      "text": "To: | All department heads\nFrom: | Mei Novak, Head of Operations\nDate: | 9 February 2025\nSubject: | Quarterly Stock Count",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.13035984231968123,
+        0.5121731726951848,
+        0.20835984355271464
+      ],
+      "rows": [
+        [
+          "To:",
+          "All department heads"
+        ],
+        [
+          "From:",
+          "Mei Novak, Head of Operations"
+        ],
+        [
+          "Date:",
+          "9 February 2025"
+        ],
+        [
+          "Subject:",
+          "Quarterly Stock Count"
+        ]
+      ],
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 0.8
+    },
+    {
+      "block_id": "packet_03-e024063f::doc05::p7_003",
+      "block_type": "heading",
+      "text": "Purpose",
+      "page": 7,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.22655934035175973,
+        0.20263562171287786,
+        0.24487751662129098
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc05::p7_004",
+      "block_type": "paragraph",
+      "text": "This memo sets out the changes to the quarterly stock count, effective 1 March.",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.2577587859799163,
+        0.7500212426279106,
+        0.2732587872129498
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc05::p7_005",
+      "block_type": "heading",
+      "text": "Action required",
+      "page": 7,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.28565023402975065,
+        0.2746241451088899,
+        0.3039684102992819
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc05::p7_006",
+      "block_type": "paragraph",
+      "text": "Department heads should brief their teams before the end of the month. Questions may be directed to the operations mailbox.",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3168497567224984,
+        0.6881192774554483,
+        0.3524254692925347
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_03-e024063f::doc05::c001",
+      "packet_id": "packet_03-e024063f",
+      "doc_id": "packet_03-e024063f::doc05",
+      "doc_type": "Memo",
+      "text": "INTERNAL MEMORANDUM\nTo: | All department heads\nFrom: | Mei Novak, Head of Operations\nDate: | 9 February 2025\nSubject: | Quarterly Stock Count\nPurpose\nThis memo sets out the changes to the quarterly stock count, effective 1 March.\nAction required\nDepartment heads should brief their teams before the end of the month. Questions may be directed to the operations mailbox.",
+      "pages": [
+        7
+      ],
+      "heading_path": [
+        "INTERNAL MEMORANDUM"
+      ],
+      "block_types": [
+        "heading",
+        "paragraph",
+        "table"
+      ],
+      "n_chars": 369,
+      "n_tokens": 61,
+      "order": 1
+    }
+  ]
+}

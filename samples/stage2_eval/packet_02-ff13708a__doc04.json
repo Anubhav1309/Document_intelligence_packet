@@ -1,0 +1,420 @@
+{
+  "doc_id": "packet_02-ff13708a::doc04",
+  "packet_id": "packet_02-ff13708a",
+  "doc_type": "Email",
+  "topic": "Unknown",
+  "title": "From: mark@example.com",
+  "start_page": 7,
+  "end_page": 7,
+  "metadata": {
+    "kv_from": "mark@example.com",
+    "kv_to": "mark@example.com",
+    "kv_cc": "operations@example.com",
+    "kv_sent": "earlier the same week",
+    "kv_subject": "Q3 shipment delay",
+    "subject": "RE: Q3 shipment delay",
+    "email": "mark@example.com",
+    "first_date_mentioned": "4/28/2025",
+    "label": "Document D",
+    "n_pages": 1,
+    "boundary_confidence": 0.4425,
+    "type_confidence": 0.5527,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_02-ff13708a::doc04::s001",
+      "heading": "",
+      "level": 1,
+      "page_start": 7,
+      "page_end": 7,
+      "blocks": [
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_001",
+          "block_type": "key_value",
+          "text": "From: mark@example.com",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.07948233864524146,
+            0.3149019378462648,
+            0.09357321382773043
+          ],
+          "rows": null,
+          "key": "From",
+          "value": "mark@example.com",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_002",
+          "block_type": "key_value",
+          "text": "To: mark@example.com",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.09779041945332223,
+            0.29584966921338846,
+            0.1118812946358112
+          ],
+          "rows": null,
+          "key": "To",
+          "value": "mark@example.com",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_003",
+          "block_type": "key_value",
+          "text": "Cc: operations@example.com",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.11609850026140311,
+            0.33673202913571026,
+            0.13018937544389209
+          ],
+          "rows": null,
+          "key": "Cc",
+          "value": "operations@example.com",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_004",
+          "block_type": "key_value",
+          "text": "Sent: Wed 4/28/2025 14:14 AM",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.1344065810694839,
+            0.345637227974686,
+            0.14849745625197286
+          ],
+          "rows": null,
+          "key": "Sent",
+          "value": "Wed 4/28/2025 14:14 AM",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_005",
+          "block_type": "key_value",
+          "text": "Subject: RE: Q3 shipment delay",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.15271466187756466,
+            0.34923199422998363,
+            0.16680553706005363
+          ],
+          "rows": null,
+          "key": "Subject",
+          "value": "RE: Q3 shipment delay",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_006",
+          "block_type": "paragraph",
+          "text": "Hi Mark, Thanks for the update on the Q3 shipment delay. I have reviewed the figures and they look consistent with what we agreed last quarter. Could you please send the revised quote by Friday? Kind regards, Mark Kim",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.1900820491289852,
+            0.7270864848217933,
+            0.32654163090869637
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_007",
+          "block_type": "key_value",
+          "text": "From: mark@example.com",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.3586553323148477,
+            0.2951764873429841,
+            0.3713371199790878
+          ],
+          "rows": null,
+          "key": "From",
+          "value": "mark@example.com",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_008",
+          "block_type": "key_value",
+          "text": "Sent: earlier the same week",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.3751957055294153,
+            0.299911773282718,
+            0.3878774931936553
+          ],
+          "rows": null,
+          "key": "Sent",
+          "value": "earlier the same week",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_009",
+          "block_type": "key_value",
+          "text": "Subject: Q3 shipment delay",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.3916098469435566,
+            0.297470566494013,
+            0.4042916346077967
+          ],
+          "rows": null,
+          "key": "Subject",
+          "value": "Q3 shipment delay",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc04::p7_010",
+          "block_type": "paragraph",
+          "text": "Original message follows below.",
+          "page": 7,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.4081502586904199,
+            0.3276764364803539,
+            0.42083204635465987
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": []
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_001",
+      "block_type": "key_value",
+      "text": "From: mark@example.com",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.07948233864524146,
+        0.3149019378462648,
+        0.09357321382773043
+      ],
+      "rows": null,
+      "key": "From",
+      "value": "mark@example.com",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_002",
+      "block_type": "key_value",
+      "text": "To: mark@example.com",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.09779041945332223,
+        0.29584966921338846,
+        0.1118812946358112
+      ],
+      "rows": null,
+      "key": "To",
+      "value": "mark@example.com",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_003",
+      "block_type": "key_value",
+      "text": "Cc: operations@example.com",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.11609850026140311,
+        0.33673202913571026,
+        0.13018937544389209
+      ],
+      "rows": null,
+      "key": "Cc",
+      "value": "operations@example.com",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_004",
+      "block_type": "key_value",
+      "text": "Sent: Wed 4/28/2025 14:14 AM",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.1344065810694839,
+        0.345637227974686,
+        0.14849745625197286
+      ],
+      "rows": null,
+      "key": "Sent",
+      "value": "Wed 4/28/2025 14:14 AM",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_005",
+      "block_type": "key_value",
+      "text": "Subject: RE: Q3 shipment delay",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.15271466187756466,
+        0.34923199422998363,
+        0.16680553706005363
+      ],
+      "rows": null,
+      "key": "Subject",
+      "value": "RE: Q3 shipment delay",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_006",
+      "block_type": "paragraph",
+      "text": "Hi Mark, Thanks for the update on the Q3 shipment delay. I have reviewed the figures and they look consistent with what we agreed last quarter. Could you please send the revised quote by Friday? Kind regards, Mark Kim",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.1900820491289852,
+        0.7270864848217933,
+        0.32654163090869637
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_007",
+      "block_type": "key_value",
+      "text": "From: mark@example.com",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3586553323148477,
+        0.2951764873429841,
+        0.3713371199790878
+      ],
+      "rows": null,
+      "key": "From",
+      "value": "mark@example.com",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_008",
+      "block_type": "key_value",
+      "text": "Sent: earlier the same week",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3751957055294153,
+        0.299911773282718,
+        0.3878774931936553
+      ],
+      "rows": null,
+      "key": "Sent",
+      "value": "earlier the same week",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_009",
+      "block_type": "key_value",
+      "text": "Subject: Q3 shipment delay",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3916098469435566,
+        0.297470566494013,
+        0.4042916346077967
+      ],
+      "rows": null,
+      "key": "Subject",
+      "value": "Q3 shipment delay",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc04::p7_010",
+      "block_type": "paragraph",
+      "text": "Original message follows below.",
+      "page": 7,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.4081502586904199,
+        0.3276764364803539,
+        0.42083204635465987
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_02-ff13708a::doc04::c001",
+      "packet_id": "packet_02-ff13708a",
+      "doc_id": "packet_02-ff13708a::doc04",
+      "doc_type": "Email",
+      "text": "From: mark@example.com\nTo: mark@example.com\nCc: operations@example.com\nSent: Wed 4/28/2025 14:14 AM\nSubject: RE: Q3 shipment delay\nHi Mark, Thanks for the update on the Q3 shipment delay. I have reviewed the figures and they look consistent with what we agreed last quarter. Could you please send the revised quote by Friday? Kind regards, Mark Kim\nFrom: mark@example.com\nSent: earlier the same week\nSubject: Q3 shipment delay\nOriginal message follows below.",
+      "pages": [
+        7
+      ],
+      "heading_path": [],
+      "block_types": [
+        "key_value",
+        "paragraph"
+      ],
+      "n_chars": 458,
+      "n_tokens": 70,
+      "order": 1
+    }
+  ]
+}

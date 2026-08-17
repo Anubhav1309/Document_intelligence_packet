@@ -1,0 +1,308 @@
+Stage 3 returns evidence, not answers: the supporting text, the document it came
+from, its page reference, and a score. The last query is deliberately unanswerable
+-- note `likely no answer in corpus`, which comes from the ABSOLUTE query-chunk
+cosine. The fused score cannot detect it: min-max normalisation forces the top hit
+to 1.0 whether or not it is relevant.
+
+Query: "what is the total amount due on the invoice"
+(3 results in 44.3 ms)
+
+  [1] score 1.000   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Payment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.
+      lexical 6.73 | dense 0.866
+
+  [2] score 0.175   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      sofia.kim@example.com | +31 6 61233125
+      Curriculum Vitae
+      Backend and machine-learning engineer with ten years of experience building document processing systems at scale.
+      Work Experience
+      Senior Engineer, Harbour Freight Co, 2019-2025
+      - Led a team of s...
+      lexical 0.00 | dense 0.789
+
+  [3] score 0.156   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      Type / Type | P
+      Code / Code | NLD
+      Passport No. / Documentnummer | NZ2430477
+      Surname / Achternaam | ROSSI
+      Given names / Voornamen | DANIEL
+      Nationality / Nationaliteit | Netherlands
+      Date of birth / Geboortedatum | 09 MAR 1994
+      Sex / Geslacht |...
+      lexical 0.00 | dense 0.782
+
+==============================================================================
+Query: "which bank account should the payment be sent to"
+(3 results in 37.4 ms)
+
+  [1] score 1.000   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Late payment
+      lexical 1.93 | dense 0.846
+
+  [2] score 0.229   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      Type / Type | P
+      Code / Code | NLD
+      Passport No. / Documentnummer | NZ2430477
+      Surname / Achternaam | ROSSI
+      Given names / Voornamen | DANIEL
+      Nationality / Nationaliteit | Netherlands
+      Date of birth / Geboortedatum | 09 MAR 1994
+      Sex / Geslacht |...
+      lexical 0.00 | dense 0.796
+
+  [3] score 0.212   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      sofia.kim@example.com | +31 6 61233125
+      Curriculum Vitae
+      Backend and machine-learning engineer with ten years of experience building document processing systems at scale.
+      Work Experience
+      Senior Engineer, Harbour Freight Co, 2019-2025
+      - Led a team of s...
+      lexical 0.00 | dense 0.791
+
+==============================================================================
+Query: "what interest is charged on overdue payments"
+(3 results in 30.3 ms)
+
+  [1] score 1.000   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Late payment Overdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.
+      lexical 1.83 | dense 0.831
+
+  [2] score 0.160   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      sofia.kim@example.com | +31 6 61233125
+      Curriculum Vitae
+      Backend and machine-learning engineer with ten years of experience building document processing systems at scale.
+      Work Experience
+      Senior Engineer, Harbour Freight Co, 2019-2025
+      - Led a team of s...
+      lexical 0.00 | dense 0.775
+
+  [3] score 0.139   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      Type / Type | P
+      Code / Code | NLD
+      Passport No. / Documentnummer | NZ2430477
+      Surname / Achternaam | ROSSI
+      Given names / Voornamen | DANIEL
+      Nationality / Nationaliteit | Netherlands
+      Date of birth / Geboortedatum | 09 MAR 1994
+      Sex / Geslacht |...
+      lexical 0.00 | dense 0.770
+
+==============================================================================
+Query: "when does the passport expire"
+(3 results in 32.8 ms)
+
+  [1] score 1.000   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      lexical 2.17 | dense 0.863
+
+  [2] score 0.209   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Invoice number: 2025-5827
+      Invoice date: 14 January 2025
+      Due date: 18 June 2025
+      Customer reference: PO-16417
+      Bill to
+      Harbour Freight Co
+      Attn: Elena Yilmaz
+      Line items
+      Description | Qty | Unit price | Amount
+      Consulting services | 40 | 140.54 | 5,621.60
+      On...
+      lexical 0.00 | dense 0.808
+
+  [3] score 0.185   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      sofia.kim@example.com | +31 6 61233125
+      Curriculum Vitae
+      Backend and machine-learning engineer with ten years of experience building document processing systems at scale.
+      Work Experience
+      Senior Engineer, Harbour Freight Co, 2019-2025
+      - Led a team of s...
+      lexical 0.00 | dense 0.801
+
+==============================================================================
+Query: "what is the passport document number"
+(3 results in 31.6 ms)
+
+  [1] score 1.000   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      Passport No. / Documentnummer | NZ2430477
+      lexical 2.17 | dense 0.877
+
+  [2] score 0.617   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      - Led a team of six engineers on a document ingestion platform.
+      lexical 1.67 | dense 0.804
+
+  [3] score 0.550   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Invoice number: 2025-5827
+      lexical 1.41 | dense 0.806
+
+==============================================================================
+Query: "where did the candidate study and what degree do they hold"
+(3 results in 35.9 ms, likely no answer in corpus)
+
+  [1] score 0.400   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      sofia.kim@example.com | +31 6 61233125
+      Curriculum Vitae
+      Backend and machine-learning engineer with ten years of experience building document processing systems at scale.
+      Work Experience
+      Senior Engineer, Harbour Freight Co, 2019-2025
+      - Led a team of s...
+      lexical 0.00 | dense 0.793
+
+  [2] score 0.292   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Invoice number: 2025-5827
+      Invoice date: 14 January 2025
+      Due date: 18 June 2025
+      Customer reference: PO-16417
+      Bill to
+      Harbour Freight Co
+      Attn: Elena Yilmaz
+      Line items
+      Description | Qty | Unit price | Amount
+      Consulting services | 40 | 140.54 | 5,621.60
+      On...
+      lexical 0.00 | dense 0.771
+
+  [3] score 0.286   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      Type / Type | P
+      Code / Code | NLD
+      Passport No. / Documentnummer | NZ2430477
+      Surname / Achternaam | ROSSI
+      Given names / Voornamen | DANIEL
+      Nationality / Nationaliteit | Netherlands
+      Date of birth / Geboortedatum | 09 MAR 1994
+      Sex / Geslacht |...
+      lexical 0.00 | dense 0.770
+
+==============================================================================
+Query: "how many engineers did the candidate lead"
+(3 results in 30.5 ms)
+
+  [1] score 1.000   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      - Led a team of six engineers on a document ingestion platform.
+      lexical 1.15 | dense 0.827
+
+  [2] score 0.232   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Invoice number: 2025-5827
+      Invoice date: 14 January 2025
+      Due date: 18 June 2025
+      Customer reference: PO-16417
+      Bill to
+      Harbour Freight Co
+      Attn: Elena Yilmaz
+      Line items
+      Description | Qty | Unit price | Amount
+      Consulting services | 40 | 140.54 | 5,621.60
+      On...
+      lexical 0.00 | dense 0.781
+
+  [3] score 0.098   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      Type / Type | P
+      Code / Code | NLD
+      Passport No. / Documentnummer | NZ2430477
+      Surname / Achternaam | ROSSI
+      Given names / Voornamen | DANIEL
+      Nationality / Nationaliteit | Netherlands
+      Date of birth / Geboortedatum | 09 MAR 1994
+      Sex / Geslacht |...
+      lexical 0.00 | dense 0.745
+
+==============================================================================
+Query: "what is the recommended option in the feasibility study"
+(3 results in 32.9 ms, likely no answer in corpus)
+
+  [1] score 0.400   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Invoice number: 2025-5827
+      Invoice date: 14 January 2025
+      Due date: 18 June 2025
+      Customer reference: PO-16417
+      Bill to
+      Harbour Freight Co
+      Attn: Elena Yilmaz
+      Line items
+      Description | Qty | Unit price | Amount
+      Consulting services | 40 | 140.54 | 5,621.60
+      On...
+      lexical 0.00 | dense 0.794
+
+  [2] score 0.385   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      sofia.kim@example.com | +31 6 61233125
+      Curriculum Vitae
+      Backend and machine-learning engineer with ten years of experience building document processing systems at scale.
+      Work Experience
+      Senior Engineer, Harbour Freight Co, 2019-2025
+      - Led a team of s...
+      lexical 0.00 | dense 0.792
+
+  [3] score 0.160   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      Type / Type | P
+      Code / Code | NLD
+      Passport No. / Documentnummer | NZ2430477
+      Surname / Achternaam | ROSSI
+      Given names / Voornamen | DANIEL
+      Nationality / Nationaliteit | Netherlands
+      Date of birth / Geboortedatum | 09 MAR 1994
+      Sex / Geslacht |...
+      lexical 0.00 | dense 0.754
+
+==============================================================================
+Query: "what is the warranty period on the hydraulic press"
+(3 results in 31.4 ms, likely no answer in corpus)
+
+  [1] score 0.400   packet_01-43da00ae::doc01  pp.1-2   (Invoice)
+      INVOICE
+      Invoice number: 2025-5827
+      Invoice date: 14 January 2025
+      Due date: 18 June 2025
+      Customer reference: PO-16417
+      Bill to
+      Harbour Freight Co
+      Attn: Elena Yilmaz
+      Line items
+      Description | Qty | Unit price | Amount
+      Consulting services | 40 | 140.54 | 5,621.60
+      On...
+      lexical 0.00 | dense 0.805
+
+  [2] score 0.234   packet_01-43da00ae::doc02  p.3   (Resume)
+      Sofia Kim
+      sofia.kim@example.com | +31 6 61233125
+      Curriculum Vitae
+      Backend and machine-learning engineer with ten years of experience building document processing systems at scale.
+      Work Experience
+      Senior Engineer, Harbour Freight Co, 2019-2025
+      - Led a team of s...
+      lexical 0.00 | dense 0.776
+
+  [3] score 0.120   packet_01-43da00ae::doc03  p.4   (Passport)
+      PASSPORT / PASPOORT
+      Type / Type | P
+      Code / Code | NLD
+      Passport No. / Documentnummer | NZ2430477
+      Surname / Achternaam | ROSSI
+      Given names / Voornamen | DANIEL
+      Nationality / Nationaliteit | Netherlands
+      Date of birth / Geboortedatum | 09 MAR 1994
+      Sex / Geslacht |...
+      lexical 0.00 | dense 0.756

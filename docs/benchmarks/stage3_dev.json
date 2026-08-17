@@ -1,0 +1,6884 @@
+{
+  "corpus": {
+    "path": "data\\synthetic\\dev",
+    "split": "dev",
+    "mode": "native",
+    "n_documents": 26,
+    "n_chunks": 34
+  },
+  "query_set": {
+    "n_queries": 168,
+    "by_family": {
+      "fact": 68,
+      "paraphrase": 62,
+      "identifier": 28,
+      "unanswerable": 10
+    },
+    "mean_query_words": 8.6
+  },
+  "config": {
+    "dense_weight": 0.4,
+    "fusion": "norm",
+    "span_mode": "lexical",
+    "top_k": 5,
+    "fitted": null
+  },
+  "fusion_weight_sweep": [
+    {
+      "dense_weight": 0.0,
+      "recall@1": 0.7405,
+      "recall@3": 0.8924,
+      "mrr": 0.8284,
+      "ndcg@5": 0.8291
+    },
+    {
+      "dense_weight": 0.2,
+      "recall@1": 0.7468,
+      "recall@3": 0.8987,
+      "mrr": 0.8327,
+      "ndcg@5": 0.833
+    },
+    {
+      "dense_weight": 0.3,
+      "recall@1": 0.7405,
+      "recall@3": 0.9114,
+      "mrr": 0.8374,
+      "ndcg@5": 0.8425
+    },
+    {
+      "dense_weight": 0.4,
+      "recall@1": 0.7468,
+      "recall@3": 0.9241,
+      "mrr": 0.8438,
+      "ndcg@5": 0.8474
+    },
+    {
+      "dense_weight": 0.5,
+      "recall@1": 0.7405,
+      "recall@3": 0.9304,
+      "mrr": 0.8435,
+      "ndcg@5": 0.8488
+    },
+    {
+      "dense_weight": 0.6,
+      "recall@1": 0.7278,
+      "recall@3": 0.9367,
+      "mrr": 0.8371,
+      "ndcg@5": 0.8456
+    },
+    {
+      "dense_weight": 0.7,
+      "recall@1": 0.6962,
+      "recall@3": 0.9177,
+      "mrr": 0.8155,
+      "ndcg@5": 0.8249
+    },
+    {
+      "dense_weight": 0.8,
+      "recall@1": 0.6709,
+      "recall@3": 0.9051,
+      "mrr": 0.7924,
+      "ndcg@5": 0.803
+    },
+    {
+      "dense_weight": 1.0,
+      "recall@1": 0.6392,
+      "recall@3": 0.8734,
+      "mrr": 0.7629,
+      "ndcg@5": 0.7711
+    }
+  ],
+  "shipped": {
+    "overall": {
+      "n_queries": 158,
+      "n_scored": 158,
+      "n_unanswerable": 0,
+      "chunk": {
+        "recall@1": 0.7468,
+        "precision@1": 0.7468,
+        "ndcg@1": 0.7468,
+        "recall@3": 0.9241,
+        "precision@3": 0.3207,
+        "ndcg@3": 0.8204,
+        "recall@5": 0.981,
+        "precision@5": 0.2063,
+        "ndcg@5": 0.8474,
+        "mrr": 0.8438
+      },
+      "page": {
+        "recall@1": 0.8481,
+        "precision@1": 0.8481,
+        "ndcg@1": 0.8481,
+        "recall@3": 0.9747,
+        "precision@3": 0.4768,
+        "ndcg@3": 0.8683,
+        "recall@5": 1.0,
+        "precision@5": 0.347,
+        "ndcg@5": 0.9031,
+        "mrr": 0.9121
+      },
+      "latency_ms": {
+        "mean": 25.38,
+        "median": 25.15,
+        "p95": 31.52,
+        "max": 34.38
+      },
+      "answer_recoverable": 1.0
+    },
+    "fact": {
+      "n_queries": 68,
+      "n_scored": 68,
+      "n_unanswerable": 0,
+      "chunk": {
+        "recall@1": 0.8529,
+        "precision@1": 0.8529,
+        "ndcg@1": 0.8529,
+        "recall@3": 0.9706,
+        "precision@3": 0.3382,
+        "ndcg@3": 0.8861,
+        "recall@5": 0.9853,
+        "precision@5": 0.2088,
+        "ndcg@5": 0.896,
+        "mrr": 0.9154
+      },
+      "page": {
+        "recall@1": 0.9412,
+        "precision@1": 0.9412,
+        "ndcg@1": 0.9412,
+        "recall@3": 1.0,
+        "precision@3": 0.5098,
+        "ndcg@3": 0.9194,
+        "recall@5": 1.0,
+        "precision@5": 0.3608,
+        "ndcg@5": 0.9379,
+        "mrr": 0.9681
+      },
+      "latency_ms": {
+        "mean": 25.99,
+        "median": 25.9,
+        "p95": 31.97,
+        "max": 32.22
+      },
+      "answer_recoverable": 1.0
+    },
+    "identifier": {
+      "n_queries": 28,
+      "n_scored": 28,
+      "n_unanswerable": 0,
+      "chunk": {
+        "recall@1": 0.9643,
+        "precision@1": 0.9643,
+        "ndcg@1": 0.9643,
+        "recall@3": 1.0,
+        "precision@3": 0.3333,
+        "ndcg@3": 0.9868,
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "ndcg@5": 0.9868,
+        "mrr": 0.9821
+      },
+      "page": {
+        "recall@1": 0.9643,
+        "precision@1": 0.9643,
+        "ndcg@1": 0.9643,
+        "recall@3": 1.0,
+        "precision@3": 0.4286,
+        "ndcg@3": 0.9868,
+        "recall@5": 1.0,
+        "precision@5": 0.2661,
+        "ndcg@5": 0.9868,
+        "mrr": 0.9821
+      },
+      "latency_ms": {
+        "mean": 22.95,
+        "median": 22.61,
+        "p95": 28.4,
+        "max": 29.44
+      },
+      "answer_recoverable": 1.0
+    },
+    "paraphrase": {
+      "n_queries": 62,
+      "n_scored": 62,
+      "n_unanswerable": 0,
+      "chunk": {
+        "recall@1": 0.5323,
+        "precision@1": 0.5323,
+        "ndcg@1": 0.5323,
+        "recall@3": 0.8387,
+        "precision@3": 0.2957,
+        "ndcg@3": 0.6732,
+        "recall@5": 0.9677,
+        "precision@5": 0.2065,
+        "ndcg@5": 0.7312,
+        "mrr": 0.7027
+      },
+      "page": {
+        "recall@1": 0.6935,
+        "precision@1": 0.6935,
+        "ndcg@1": 0.6935,
+        "recall@3": 0.9355,
+        "precision@3": 0.4624,
+        "ndcg@3": 0.7587,
+        "recall@5": 1.0,
+        "precision@5": 0.3685,
+        "ndcg@5": 0.8271,
+        "mrr": 0.8191
+      },
+      "latency_ms": {
+        "mean": 25.81,
+        "median": 25.67,
+        "p95": 30.78,
+        "max": 34.38
+      },
+      "answer_recoverable": 1.0
+    }
+  },
+  "no_answer": {
+    "answerable_cosine_mean": 0.8596,
+    "unanswerable_cosine_mean": 0.797,
+    "separation": 0.0626,
+    "best_threshold": 0.8246,
+    "true_positive_rate": 0.7975,
+    "false_positive_rate": 0.0,
+    "auc": 0.9161
+  },
+  "ablation": {
+    "lexical only (BM25)": {
+      "overall": {
+        "n_queries": 158,
+        "n_scored": 158,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.7405,
+          "precision@1": 0.7405,
+          "ndcg@1": 0.7405,
+          "recall@3": 0.8924,
+          "precision@3": 0.3059,
+          "ndcg@3": 0.7942,
+          "recall@5": 0.962,
+          "precision@5": 0.2025,
+          "ndcg@5": 0.8291,
+          "mrr": 0.8284
+        },
+        "page": {
+          "recall@1": 0.8101,
+          "precision@1": 0.8101,
+          "ndcg@1": 0.8101,
+          "recall@3": 0.9494,
+          "precision@3": 0.462,
+          "ndcg@3": 0.836,
+          "recall@5": 0.9747,
+          "precision@5": 0.348,
+          "ndcg@5": 0.8793,
+          "mrr": 0.8752
+        },
+        "latency_ms": {
+          "mean": 29.15,
+          "median": 28.57,
+          "p95": 37.65,
+          "max": 43.09
+        },
+        "answer_recoverable": 1.0
+      },
+      "fact": {
+        "n_queries": 68,
+        "n_scored": 68,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.8382,
+          "precision@1": 0.8382,
+          "ndcg@1": 0.8382,
+          "recall@3": 0.9559,
+          "precision@3": 0.3284,
+          "ndcg@3": 0.8669,
+          "recall@5": 0.9853,
+          "precision@5": 0.2088,
+          "ndcg@5": 0.8859,
+          "mrr": 0.9037
+        },
+        "page": {
+          "recall@1": 0.9118,
+          "precision@1": 0.9118,
+          "ndcg@1": 0.9118,
+          "recall@3": 1.0,
+          "precision@3": 0.5,
+          "ndcg@3": 0.901,
+          "recall@5": 1.0,
+          "precision@5": 0.364,
+          "ndcg@5": 0.9299,
+          "mrr": 0.9461
+        },
+        "latency_ms": {
+          "mean": 29.57,
+          "median": 28.72,
+          "p95": 37.55,
+          "max": 43.09
+        },
+        "answer_recoverable": 1.0
+      },
+      "identifier": {
+        "n_queries": 28,
+        "n_scored": 28,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.9643,
+          "precision@1": 0.9643,
+          "ndcg@1": 0.9643,
+          "recall@3": 1.0,
+          "precision@3": 0.3333,
+          "ndcg@3": 0.9868,
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "ndcg@5": 0.9868,
+          "mrr": 0.9821
+        },
+        "page": {
+          "recall@1": 0.9643,
+          "precision@1": 0.9643,
+          "ndcg@1": 0.9643,
+          "recall@3": 1.0,
+          "precision@3": 0.4286,
+          "ndcg@3": 0.9868,
+          "recall@5": 1.0,
+          "precision@5": 0.2887,
+          "ndcg@5": 0.9868,
+          "mrr": 0.9821
+        },
+        "latency_ms": {
+          "mean": 27.03,
+          "median": 27.78,
+          "p95": 34.44,
+          "max": 35.52
+        },
+        "answer_recoverable": 1.0
+      },
+      "paraphrase": {
+        "n_queries": 62,
+        "n_scored": 62,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.5323,
+          "precision@1": 0.5323,
+          "ndcg@1": 0.5323,
+          "recall@3": 0.7742,
+          "precision@3": 0.2688,
+          "ndcg@3": 0.6274,
+          "recall@5": 0.9194,
+          "precision@5": 0.1968,
+          "ndcg@5": 0.6954,
+          "mrr": 0.6763
+        },
+        "page": {
+          "recall@1": 0.629,
+          "precision@1": 0.629,
+          "ndcg@1": 0.629,
+          "recall@3": 0.871,
+          "precision@3": 0.4355,
+          "ndcg@3": 0.6965,
+          "recall@5": 0.9355,
+          "precision@5": 0.3573,
+          "ndcg@5": 0.7753,
+          "mrr": 0.7492
+        },
+        "latency_ms": {
+          "mean": 29.63,
+          "median": 29.06,
+          "p95": 38.05,
+          "max": 39.99
+        },
+        "answer_recoverable": 1.0
+      }
+    },
+    "dense only (e5-small)": {
+      "overall": {
+        "n_queries": 158,
+        "n_scored": 158,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.6392,
+          "precision@1": 0.6392,
+          "ndcg@1": 0.6392,
+          "recall@3": 0.8734,
+          "precision@3": 0.3017,
+          "ndcg@3": 0.7452,
+          "recall@5": 0.9304,
+          "precision@5": 0.1937,
+          "ndcg@5": 0.7711,
+          "mrr": 0.7629
+        },
+        "page": {
+          "recall@1": 0.7595,
+          "precision@1": 0.7595,
+          "ndcg@1": 0.7595,
+          "recall@3": 0.9051,
+          "precision@3": 0.4589,
+          "ndcg@3": 0.7959,
+          "recall@5": 0.962,
+          "precision@5": 0.3504,
+          "ndcg@5": 0.8494,
+          "mrr": 0.843
+        },
+        "latency_ms": {
+          "mean": 31.92,
+          "median": 30.54,
+          "p95": 43.68,
+          "max": 146.08
+        },
+        "answer_recoverable": 1.0
+      },
+      "fact": {
+        "n_queries": 68,
+        "n_scored": 68,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.8088,
+          "precision@1": 0.8088,
+          "ndcg@1": 0.8088,
+          "recall@3": 0.9706,
+          "precision@3": 0.3382,
+          "ndcg@3": 0.866,
+          "recall@5": 1.0,
+          "precision@5": 0.2088,
+          "ndcg@5": 0.8787,
+          "mrr": 0.8922
+        },
+        "page": {
+          "recall@1": 0.9118,
+          "precision@1": 0.9118,
+          "ndcg@1": 0.9118,
+          "recall@3": 0.9706,
+          "precision@3": 0.4975,
+          "ndcg@3": 0.8888,
+          "recall@5": 1.0,
+          "precision@5": 0.3689,
+          "ndcg@5": 0.9288,
+          "mrr": 0.9461
+        },
+        "latency_ms": {
+          "mean": 33.07,
+          "median": 31.57,
+          "p95": 43.7,
+          "max": 146.08
+        },
+        "answer_recoverable": 1.0
+      },
+      "identifier": {
+        "n_queries": 28,
+        "n_scored": 28,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.3214,
+          "precision@1": 0.3214,
+          "ndcg@1": 0.3214,
+          "recall@3": 0.5357,
+          "precision@3": 0.1786,
+          "ndcg@3": 0.4473,
+          "recall@5": 0.6071,
+          "precision@5": 0.1214,
+          "ndcg@5": 0.478,
+          "mrr": 0.4345
+        },
+        "page": {
+          "recall@1": 0.3929,
+          "precision@1": 0.3929,
+          "ndcg@1": 0.3929,
+          "recall@3": 0.6786,
+          "precision@3": 0.3095,
+          "ndcg@3": 0.5636,
+          "recall@5": 0.7857,
+          "precision@5": 0.2232,
+          "ndcg@5": 0.6176,
+          "mrr": 0.5548
+        },
+        "latency_ms": {
+          "mean": 27.17,
+          "median": 27.21,
+          "p95": 37.83,
+          "max": 39.18
+        },
+        "answer_recoverable": 1.0
+      },
+      "paraphrase": {
+        "n_queries": 62,
+        "n_scored": 62,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.5968,
+          "precision@1": 0.5968,
+          "ndcg@1": 0.5968,
+          "recall@3": 0.9194,
+          "precision@3": 0.3172,
+          "ndcg@3": 0.7472,
+          "recall@5": 1.0,
+          "precision@5": 0.2097,
+          "ndcg@5": 0.7855,
+          "mrr": 0.7694
+        },
+        "page": {
+          "recall@1": 0.7581,
+          "precision@1": 0.7581,
+          "ndcg@1": 0.7581,
+          "recall@3": 0.9355,
+          "precision@3": 0.4839,
+          "ndcg@3": 0.799,
+          "recall@5": 1.0,
+          "precision@5": 0.3876,
+          "ndcg@5": 0.8671,
+          "mrr": 0.8602
+        },
+        "latency_ms": {
+          "mean": 32.8,
+          "median": 32.68,
+          "p95": 52.84,
+          "max": 68.95
+        },
+        "answer_recoverable": 1.0
+      }
+    },
+    "hybrid RRF": {
+      "overall": {
+        "n_queries": 158,
+        "n_scored": 158,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.7025,
+          "precision@1": 0.7025,
+          "ndcg@1": 0.7025,
+          "recall@3": 0.8987,
+          "precision@3": 0.308,
+          "ndcg@3": 0.7825,
+          "recall@5": 0.981,
+          "precision@5": 0.2063,
+          "ndcg@5": 0.8227,
+          "mrr": 0.8133
+        },
+        "page": {
+          "recall@1": 0.7532,
+          "precision@1": 0.7532,
+          "ndcg@1": 0.7532,
+          "recall@3": 0.943,
+          "precision@3": 0.4705,
+          "ndcg@3": 0.8191,
+          "recall@5": 0.981,
+          "precision@5": 0.3517,
+          "ndcg@5": 0.8625,
+          "mrr": 0.8422
+        },
+        "latency_ms": {
+          "mean": 25.25,
+          "median": 24.64,
+          "p95": 29.73,
+          "max": 83.96
+        },
+        "answer_recoverable": 1.0
+      },
+      "fact": {
+        "n_queries": 68,
+        "n_scored": 68,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.8529,
+          "precision@1": 0.8529,
+          "ndcg@1": 0.8529,
+          "recall@3": 0.9706,
+          "precision@3": 0.3333,
+          "ndcg@3": 0.8816,
+          "recall@5": 1.0,
+          "precision@5": 0.2118,
+          "ndcg@5": 0.9,
+          "mrr": 0.9176
+        },
+        "page": {
+          "recall@1": 0.8676,
+          "precision@1": 0.8676,
+          "ndcg@1": 0.8676,
+          "recall@3": 1.0,
+          "precision@3": 0.5049,
+          "ndcg@3": 0.8934,
+          "recall@5": 1.0,
+          "precision@5": 0.3713,
+          "ndcg@5": 0.922,
+          "mrr": 0.9216
+        },
+        "latency_ms": {
+          "mean": 26.32,
+          "median": 25.9,
+          "p95": 29.89,
+          "max": 83.96
+        },
+        "answer_recoverable": 1.0
+      },
+      "identifier": {
+        "n_queries": 28,
+        "n_scored": 28,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.5714,
+          "precision@1": 0.5714,
+          "ndcg@1": 0.5714,
+          "recall@3": 0.8214,
+          "precision@3": 0.2738,
+          "ndcg@3": 0.7245,
+          "recall@5": 0.9643,
+          "precision@5": 0.1929,
+          "ndcg@5": 0.7829,
+          "mrr": 0.7226
+        },
+        "page": {
+          "recall@1": 0.5714,
+          "precision@1": 0.5714,
+          "ndcg@1": 0.5714,
+          "recall@3": 0.8571,
+          "precision@3": 0.369,
+          "ndcg@3": 0.733,
+          "recall@5": 0.9286,
+          "precision@5": 0.2589,
+          "ndcg@5": 0.7716,
+          "mrr": 0.7185
+        },
+        "latency_ms": {
+          "mean": 22.35,
+          "median": 22.22,
+          "p95": 25.83,
+          "max": 27.39
+        },
+        "answer_recoverable": 1.0
+      },
+      "paraphrase": {
+        "n_queries": 62,
+        "n_scored": 62,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.5968,
+          "precision@1": 0.5968,
+          "ndcg@1": 0.5968,
+          "recall@3": 0.8548,
+          "precision@3": 0.2957,
+          "ndcg@3": 0.7,
+          "recall@5": 0.9677,
+          "precision@5": 0.2065,
+          "ndcg@5": 0.756,
+          "mrr": 0.7398
+        },
+        "page": {
+          "recall@1": 0.7097,
+          "precision@1": 0.7097,
+          "ndcg@1": 0.7097,
+          "recall@3": 0.9194,
+          "precision@3": 0.4785,
+          "ndcg@3": 0.7765,
+          "recall@5": 0.9839,
+          "precision@5": 0.372,
+          "ndcg@5": 0.8383,
+          "mrr": 0.811
+        },
+        "latency_ms": {
+          "mean": 25.39,
+          "median": 24.95,
+          "p95": 30.04,
+          "max": 31.52
+        },
+        "answer_recoverable": 1.0
+      }
+    },
+    "hybrid normalised (SHIPPED)": {
+      "overall": {
+        "n_queries": 158,
+        "n_scored": 158,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.7468,
+          "precision@1": 0.7468,
+          "ndcg@1": 0.7468,
+          "recall@3": 0.9241,
+          "precision@3": 0.3207,
+          "ndcg@3": 0.8204,
+          "recall@5": 0.981,
+          "precision@5": 0.2063,
+          "ndcg@5": 0.8474,
+          "mrr": 0.8438
+        },
+        "page": {
+          "recall@1": 0.8481,
+          "precision@1": 0.8481,
+          "ndcg@1": 0.8481,
+          "recall@3": 0.9747,
+          "precision@3": 0.4768,
+          "ndcg@3": 0.8683,
+          "recall@5": 1.0,
+          "precision@5": 0.347,
+          "ndcg@5": 0.9031,
+          "mrr": 0.9121
+        },
+        "latency_ms": {
+          "mean": 27.23,
+          "median": 26.16,
+          "p95": 32.18,
+          "max": 107.11
+        },
+        "answer_recoverable": 1.0
+      },
+      "fact": {
+        "n_queries": 68,
+        "n_scored": 68,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.8529,
+          "precision@1": 0.8529,
+          "ndcg@1": 0.8529,
+          "recall@3": 0.9706,
+          "precision@3": 0.3382,
+          "ndcg@3": 0.8861,
+          "recall@5": 0.9853,
+          "precision@5": 0.2088,
+          "ndcg@5": 0.896,
+          "mrr": 0.9154
+        },
+        "page": {
+          "recall@1": 0.9412,
+          "precision@1": 0.9412,
+          "ndcg@1": 0.9412,
+          "recall@3": 1.0,
+          "precision@3": 0.5098,
+          "ndcg@3": 0.9194,
+          "recall@5": 1.0,
+          "precision@5": 0.3608,
+          "ndcg@5": 0.9379,
+          "mrr": 0.9681
+        },
+        "latency_ms": {
+          "mean": 27.71,
+          "median": 26.65,
+          "p95": 33.07,
+          "max": 84.54
+        },
+        "answer_recoverable": 1.0
+      },
+      "identifier": {
+        "n_queries": 28,
+        "n_scored": 28,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.9643,
+          "precision@1": 0.9643,
+          "ndcg@1": 0.9643,
+          "recall@3": 1.0,
+          "precision@3": 0.3333,
+          "ndcg@3": 0.9868,
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "ndcg@5": 0.9868,
+          "mrr": 0.9821
+        },
+        "page": {
+          "recall@1": 0.9643,
+          "precision@1": 0.9643,
+          "ndcg@1": 0.9643,
+          "recall@3": 1.0,
+          "precision@3": 0.4286,
+          "ndcg@3": 0.9868,
+          "recall@5": 1.0,
+          "precision@5": 0.2661,
+          "ndcg@5": 0.9868,
+          "mrr": 0.9821
+        },
+        "latency_ms": {
+          "mean": 24.69,
+          "median": 25.06,
+          "p95": 28.72,
+          "max": 28.93
+        },
+        "answer_recoverable": 1.0
+      },
+      "paraphrase": {
+        "n_queries": 62,
+        "n_scored": 62,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.5323,
+          "precision@1": 0.5323,
+          "ndcg@1": 0.5323,
+          "recall@3": 0.8387,
+          "precision@3": 0.2957,
+          "ndcg@3": 0.6732,
+          "recall@5": 0.9677,
+          "precision@5": 0.2065,
+          "ndcg@5": 0.7312,
+          "mrr": 0.7027
+        },
+        "page": {
+          "recall@1": 0.6935,
+          "precision@1": 0.6935,
+          "ndcg@1": 0.6935,
+          "recall@3": 0.9355,
+          "precision@3": 0.4624,
+          "ndcg@3": 0.7587,
+          "recall@5": 1.0,
+          "precision@5": 0.3685,
+          "ndcg@5": 0.8271,
+          "mrr": 0.8191
+        },
+        "latency_ms": {
+          "mean": 27.85,
+          "median": 26.08,
+          "p95": 32.11,
+          "max": 107.11
+        },
+        "answer_recoverable": 1.0
+      }
+    },
+    "hybrid, no span selection": {
+      "overall": {
+        "n_queries": 158,
+        "n_scored": 158,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.7468,
+          "precision@1": 0.7468,
+          "ndcg@1": 0.7468,
+          "recall@3": 0.9241,
+          "precision@3": 0.3207,
+          "ndcg@3": 0.8204,
+          "recall@5": 0.981,
+          "precision@5": 0.2063,
+          "ndcg@5": 0.8474,
+          "mrr": 0.8438
+        },
+        "page": {
+          "recall@1": 0.8481,
+          "precision@1": 0.8481,
+          "ndcg@1": 0.8481,
+          "recall@3": 0.9747,
+          "precision@3": 0.4768,
+          "ndcg@3": 0.8683,
+          "recall@5": 1.0,
+          "precision@5": 0.347,
+          "ndcg@5": 0.9031,
+          "mrr": 0.9121
+        },
+        "latency_ms": {
+          "mean": 26.33,
+          "median": 25.47,
+          "p95": 31.56,
+          "max": 113.32
+        },
+        "answer_recoverable": 1.0
+      },
+      "fact": {
+        "n_queries": 68,
+        "n_scored": 68,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.8529,
+          "precision@1": 0.8529,
+          "ndcg@1": 0.8529,
+          "recall@3": 0.9706,
+          "precision@3": 0.3382,
+          "ndcg@3": 0.8861,
+          "recall@5": 0.9853,
+          "precision@5": 0.2088,
+          "ndcg@5": 0.896,
+          "mrr": 0.9154
+        },
+        "page": {
+          "recall@1": 0.9412,
+          "precision@1": 0.9412,
+          "ndcg@1": 0.9412,
+          "recall@3": 1.0,
+          "precision@3": 0.5098,
+          "ndcg@3": 0.9194,
+          "recall@5": 1.0,
+          "precision@5": 0.3608,
+          "ndcg@5": 0.9379,
+          "mrr": 0.9681
+        },
+        "latency_ms": {
+          "mean": 27.53,
+          "median": 26.8,
+          "p95": 31.23,
+          "max": 113.32
+        },
+        "answer_recoverable": 1.0
+      },
+      "identifier": {
+        "n_queries": 28,
+        "n_scored": 28,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.9643,
+          "precision@1": 0.9643,
+          "ndcg@1": 0.9643,
+          "recall@3": 1.0,
+          "precision@3": 0.3333,
+          "ndcg@3": 0.9868,
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "ndcg@5": 0.9868,
+          "mrr": 0.9821
+        },
+        "page": {
+          "recall@1": 0.9643,
+          "precision@1": 0.9643,
+          "ndcg@1": 0.9643,
+          "recall@3": 1.0,
+          "precision@3": 0.4286,
+          "ndcg@3": 0.9868,
+          "recall@5": 1.0,
+          "precision@5": 0.2661,
+          "ndcg@5": 0.9868,
+          "mrr": 0.9821
+        },
+        "latency_ms": {
+          "mean": 24.45,
+          "median": 24.08,
+          "p95": 31.63,
+          "max": 36.44
+        },
+        "answer_recoverable": 1.0
+      },
+      "paraphrase": {
+        "n_queries": 62,
+        "n_scored": 62,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.5323,
+          "precision@1": 0.5323,
+          "ndcg@1": 0.5323,
+          "recall@3": 0.8387,
+          "precision@3": 0.2957,
+          "ndcg@3": 0.6732,
+          "recall@5": 0.9677,
+          "precision@5": 0.2065,
+          "ndcg@5": 0.7312,
+          "mrr": 0.7027
+        },
+        "page": {
+          "recall@1": 0.6935,
+          "precision@1": 0.6935,
+          "ndcg@1": 0.6935,
+          "recall@3": 0.9355,
+          "precision@3": 0.4624,
+          "ndcg@3": 0.7587,
+          "recall@5": 1.0,
+          "precision@5": 0.3685,
+          "ndcg@5": 0.8271,
+          "mrr": 0.8191
+        },
+        "latency_ms": {
+          "mean": 25.87,
+          "median": 25.69,
+          "p95": 31.83,
+          "max": 41.44
+        },
+        "answer_recoverable": 1.0
+      }
+    },
+    "hybrid, dense span selection": {
+      "overall": {
+        "n_queries": 158,
+        "n_scored": 158,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.7468,
+          "precision@1": 0.7468,
+          "ndcg@1": 0.7468,
+          "recall@3": 0.9241,
+          "precision@3": 0.3207,
+          "ndcg@3": 0.8204,
+          "recall@5": 0.981,
+          "precision@5": 0.2063,
+          "ndcg@5": 0.8474,
+          "mrr": 0.8438
+        },
+        "page": {
+          "recall@1": 0.8481,
+          "precision@1": 0.8481,
+          "ndcg@1": 0.8481,
+          "recall@3": 0.9747,
+          "precision@3": 0.4768,
+          "ndcg@3": 0.8683,
+          "recall@5": 1.0,
+          "precision@5": 0.347,
+          "ndcg@5": 0.9031,
+          "mrr": 0.9121
+        },
+        "latency_ms": {
+          "mean": 1590.99,
+          "median": 1532.13,
+          "p95": 2537.04,
+          "max": 3037.32
+        },
+        "answer_recoverable": 1.0
+      },
+      "fact": {
+        "n_queries": 68,
+        "n_scored": 68,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.8529,
+          "precision@1": 0.8529,
+          "ndcg@1": 0.8529,
+          "recall@3": 0.9706,
+          "precision@3": 0.3382,
+          "ndcg@3": 0.8861,
+          "recall@5": 0.9853,
+          "precision@5": 0.2088,
+          "ndcg@5": 0.896,
+          "mrr": 0.9154
+        },
+        "page": {
+          "recall@1": 0.9412,
+          "precision@1": 0.9412,
+          "ndcg@1": 0.9412,
+          "recall@3": 1.0,
+          "precision@3": 0.5098,
+          "ndcg@3": 0.9194,
+          "recall@5": 1.0,
+          "precision@5": 0.3608,
+          "ndcg@5": 0.9379,
+          "mrr": 0.9681
+        },
+        "latency_ms": {
+          "mean": 1581.24,
+          "median": 1571.03,
+          "p95": 2242.0,
+          "max": 2860.99
+        },
+        "answer_recoverable": 1.0
+      },
+      "identifier": {
+        "n_queries": 28,
+        "n_scored": 28,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.9643,
+          "precision@1": 0.9643,
+          "ndcg@1": 0.9643,
+          "recall@3": 1.0,
+          "precision@3": 0.3333,
+          "ndcg@3": 0.9868,
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "ndcg@5": 0.9868,
+          "mrr": 0.9821
+        },
+        "page": {
+          "recall@1": 0.9643,
+          "precision@1": 0.9643,
+          "ndcg@1": 0.9643,
+          "recall@3": 1.0,
+          "precision@3": 0.4286,
+          "ndcg@3": 0.9868,
+          "recall@5": 1.0,
+          "precision@5": 0.2661,
+          "ndcg@5": 0.9868,
+          "mrr": 0.9821
+        },
+        "latency_ms": {
+          "mean": 1637.33,
+          "median": 1505.01,
+          "p95": 2442.14,
+          "max": 2581.24
+        },
+        "answer_recoverable": 1.0
+      },
+      "paraphrase": {
+        "n_queries": 62,
+        "n_scored": 62,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.5323,
+          "precision@1": 0.5323,
+          "ndcg@1": 0.5323,
+          "recall@3": 0.8387,
+          "precision@3": 0.2957,
+          "ndcg@3": 0.6732,
+          "recall@5": 0.9677,
+          "precision@5": 0.2065,
+          "ndcg@5": 0.7312,
+          "mrr": 0.7027
+        },
+        "page": {
+          "recall@1": 0.6935,
+          "precision@1": 0.6935,
+          "ndcg@1": 0.6935,
+          "recall@3": 0.9355,
+          "precision@3": 0.4624,
+          "ndcg@3": 0.7587,
+          "recall@5": 1.0,
+          "precision@5": 0.3685,
+          "ndcg@5": 0.8271,
+          "mrr": 0.8191
+        },
+        "latency_ms": {
+          "mean": 1580.75,
+          "median": 1519.03,
+          "p95": 2689.54,
+          "max": 3037.32
+        },
+        "answer_recoverable": 1.0
+      }
+    }
+  },
+  "chunker_comparison": {
+    "structured": {
+      "overall": {
+        "n_queries": 158,
+        "n_scored": 158,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.7468,
+          "precision@1": 0.7468,
+          "ndcg@1": 0.7468,
+          "recall@3": 0.9241,
+          "precision@3": 0.3207,
+          "ndcg@3": 0.8204,
+          "recall@5": 0.981,
+          "precision@5": 0.2063,
+          "ndcg@5": 0.8474,
+          "mrr": 0.8438
+        },
+        "page": {
+          "recall@1": 0.8481,
+          "precision@1": 0.8481,
+          "ndcg@1": 0.8481,
+          "recall@3": 0.9747,
+          "precision@3": 0.4768,
+          "ndcg@3": 0.8683,
+          "recall@5": 1.0,
+          "precision@5": 0.347,
+          "ndcg@5": 0.9031,
+          "mrr": 0.9121
+        },
+        "latency_ms": {
+          "mean": 37.23,
+          "median": 37.09,
+          "p95": 42.14,
+          "max": 76.19
+        },
+        "answer_recoverable": 1.0
+      },
+      "n_chunks": 34,
+      "index_stats": {
+        "n_chunks": 34,
+        "n_documents": 26,
+        "n_packets": 6,
+        "vocab_size": 574,
+        "encoder": "intfloat/multilingual-e5-small",
+        "dim": 384,
+        "index_ms_lexical": 9.8,
+        "index_ms_dense": 4874.6,
+        "index_ms_total": 4884.3,
+        "embedding_bytes": 52224
+      }
+    },
+    "fixed": {
+      "overall": {
+        "n_queries": 158,
+        "n_scored": 158,
+        "n_unanswerable": 0,
+        "chunk": {
+          "recall@1": 0.7911,
+          "precision@1": 0.7911,
+          "ndcg@1": 0.7911,
+          "recall@3": 0.962,
+          "precision@3": 0.3333,
+          "ndcg@3": 0.8607,
+          "recall@5": 0.9937,
+          "precision@5": 0.2101,
+          "ndcg@5": 0.8787,
+          "mrr": 0.88
+        },
+        "page": {
+          "recall@1": 0.8544,
+          "precision@1": 0.8544,
+          "ndcg@1": 0.8544,
+          "recall@3": 0.9873,
+          "precision@3": 0.4916,
+          "ndcg@3": 0.8858,
+          "recall@5": 1.0,
+          "precision@5": 0.3475,
+          "ndcg@5": 0.9124,
+          "mrr": 0.9174
+        },
+        "latency_ms": {
+          "mean": 36.6,
+          "median": 36.29,
+          "p95": 42.28,
+          "max": 69.96
+        },
+        "answer_recoverable": 1.0
+      },
+      "n_chunks": 26,
+      "index_stats": {
+        "n_chunks": 26,
+        "n_documents": 26,
+        "n_packets": 6,
+        "vocab_size": 574,
+        "encoder": "intfloat/multilingual-e5-small",
+        "dim": 384,
+        "index_ms_lexical": 7.1,
+        "index_ms_dense": 3718.9,
+        "index_ms_total": 3726.0,
+        "embedding_bytes": 39936
+      }
+    }
+  },
+  "index": {
+    "n_chunks": 34,
+    "n_documents": 26,
+    "n_packets": 6,
+    "vocab_size": 574,
+    "encoder": "intfloat/multilingual-e5-small",
+    "dim": 384,
+    "index_ms_lexical": 6.3,
+    "index_ms_dense": 3781.5,
+    "index_ms_total": 3787.8,
+    "embedding_bytes": 52224,
+    "index_wall_seconds": 3.79
+  },
+  "failure_analysis": {
+    "n_rank1_misses": 40,
+    "n_unrecoverable": 0,
+    "n_false_positives_unanswerable": 0,
+    "rank1_misses": [
+      {
+        "family": "paraphrase",
+        "query": "what is the sum owed in full on bill",
+        "answer": "13,840.86",
+        "doc_type": "Invoice",
+        "top_page": "p.5",
+        "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nFull name: | Tomas Yilmaz"
+      },
+      {
+        "family": "paraphrase",
+        "query": "which account for the transfer should bill be settled into",
+        "answer": "NL13BANK6969183373",
+        "doc_type": "Invoice",
+        "top_page": "pp.6-7",
+        "top_evidence": "INVOICE\nBill to"
+      },
+      {
+        "family": "fact",
+        "query": "what interest is charged on overdue payments for Acme Industrial BV",
+        "answer": "8 percent per annum",
+        "doc_type": "Invoice",
+        "top_page": "p.1",
+        "top_evidence": "Acme Industrial BV"
+      },
+      {
+        "family": "paraphrase",
+        "query": "what charge is charged on unsettled past the deadline settlements for Acme Industrial BV",
+        "answer": "8 percent per annum",
+        "doc_type": "Invoice",
+        "top_page": "p.1",
+        "top_evidence": "Acme Industrial BV"
+      },
+      {
+        "family": "paraphrase",
+        "query": "what is the figure for VAT was charged on bill",
+        "answer": "2,402.13",
+        "doc_type": "Invoice",
+        "top_page": "pp.6-7",
+        "top_evidence": "INVOICE\nBill to"
+      },
+      {
+        "family": "paraphrase",
+        "query": "what is the identity document reference of YILMAZ",
+        "answer": "NX9852152",
+        "doc_type": "Passport",
+        "top_page": "p.9",
+        "top_evidence": "tomas.yilmaz@example.com | +31 6 93029548 Curriculum Vitae Backend and machine-learning engineer with ten years of experience building document processing systems at scale."
+      },
+      {
+        "family": "fact",
+        "query": "who sent the email about onboarding checklist",
+        "answer": "lukas",
+        "doc_type": "Email",
+        "top_page": "p.1",
+        "top_evidence": "Sent: earlier the same week Subject: onboarding checklist"
+      },
+      {
+        "family": "paraphrase",
+        "query": "which person sent the email about onboarding checklist",
+        "answer": "lukas",
+        "doc_type": "Email",
+        "top_page": "p.1",
+        "top_evidence": "Sent: earlier the same week Subject: onboarding checklist"
+      },
+      {
+        "family": "fact",
+        "query": "what assumption was made about equipment life in the supplier consolidation study",
+        "answer": "twelve years",
+        "doc_type": "Report",
+        "top_page": "pp.1-3",
+        "top_evidence": "Feasibility Study: Supplier Consolidation"
+      },
+      {
+        "family": "paraphrase",
+        "query": "what is the sum owed in full on bill",
+        "answer": "4,970.43",
+        "doc_type": "Invoice",
+        "top_page": "p.5",
+        "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nFull name: | Tomas Yilmaz"
+      },
+      {
+        "family": "paraphrase",
+        "query": "which account for the transfer should bill be settled into",
+        "answer": "NL75BANK7486362032",
+        "doc_type": "Invoice",
+        "top_page": "pp.6-7",
+        "top_evidence": "INVOICE\nBill to"
+      },
+      {
+        "family": "fact",
+        "query": "what interest is charged on overdue payments for Kestrel Energy",
+        "answer": "8 percent per annum",
+        "doc_type": "Invoice",
+        "top_page": "p.6",
+        "top_evidence": "Kestrel Energy"
+      },
+      {
+        "family": "paraphrase",
+        "query": "what charge is charged on unsettled past the deadline settlements for Kestrel Energy",
+        "answer": "8 percent per annum",
+        "doc_type": "Invoice",
+        "top_page": "p.6",
+        "top_evidence": "Kestrel Energy"
+      },
+      {
+        "family": "paraphrase",
+        "query": "what is the figure for VAT was charged on bill",
+        "answer": "862.64",
+        "doc_type": "Invoice",
+        "top_page": "pp.6-7",
+        "top_evidence": "INVOICE\nBill to"
+      },
+      {
+        "family": "paraphrase",
+        "query": "what is the identity document reference of SILVA",
+        "answer": "NY7206817",
+        "doc_type": "Passport",
+        "top_page": "p.3",
+        "top_evidence": "tomas.silva@example.com | +31 6 39071478 Curriculum Vitae Backend and machine-learning engineer with ten years of experience building document processing systems at scale."
+      },
+      {
+        "family": "fact",
+        "query": "where was TOMAS SILVA born",
+        "answer": "DUBLIN",
+        "doc_type": "Passport",
+        "top_page": "p.3",
+        "top_evidence": "Tomas Silva"
+      },
+      {
+        "family": "paraphrase",
+        "query": "in which place was TOMAS SILVA birthplace of",
+        "answer": "DUBLIN",
+        "doc_type": "Passport",
+        "top_page": "p.3",
+        "top_evidence": "Tomas Silva"
+      },
+      {
+        "family": "paraphrase",
+        "query": "what is the identity document reference of HADDAD",
+        "answer": "NY4216932",
+        "doc_type": "Passport",
+        "top_page": "p.8",
+        "top_evidence": "Jane Haddad 154 Kerkstraat Berlin Our reference: REF/2025/968"
+      },
+      {
+        "family": "paraphrase",
+        "query": "how soon will shipment start under reference",
+        "answer": "2 weeks",
+        "doc_type": "Letter",
+        "top_page": "p.1",
+        "top_evidence": "Subject: Q3 shipment delay"
+      },
+      {
+        "family": "identifier",
+        "query": "9 February 2025",
+        "answer": "9 February 2025",
+        "doc_type": "Memo",
+        "top_page": "p.2",
+        "top_evidence": "INTERNAL MEMORANDUM\nDate: | 9 February 2025"
+      }
+    ],
+    "unrecoverable": []
+  },
+  "per_query": [
+    {
+      "family": "fact",
+      "query": "what is the total amount due on invoice 2023-2033",
+      "answer": "13,840.86",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        7,
+        8,
+        6,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.10199999960605,
+      "top_dense_cosine": 0.8867,
+      "top_evidence": "INVOICE\nPayment is due within 30 days of the invoice date, by 4 June 2025. Please transfer the total amount to IBAN NL13BANK6969183373. Quote invoice number 2023-2033 as the payment reference.",
+      "top_doc": "packet_01-4fb6de3f::doc01",
+      "top_page": "pp.1-2"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the sum owed in full on bill",
+      "answer": "13,840.86",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        6,
+        7,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.020500001730397,
+      "top_dense_cosine": 0.8074,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nFull name: | Tomas Yilmaz",
+      "top_doc": "packet_06-7a54b0d8::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "which bank account should invoice 2023-2033 be paid into",
+      "answer": "NL13BANK6969183373",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        7,
+        8,
+        6
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.41229999769712,
+      "top_dense_cosine": 0.8812,
+      "top_evidence": "INVOICE\nInvoice number: 2023-2033",
+      "top_doc": "packet_01-4fb6de3f::doc01",
+      "top_page": "pp.1-2"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which account for the transfer should bill be settled into",
+      "answer": "NL13BANK6969183373",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 21.737500006565824,
+      "top_dense_cosine": 0.8446,
+      "top_evidence": "INVOICE\nBill to",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "fact",
+      "query": "what interest is charged on overdue payments for Acme Industrial BV",
+      "answer": "8 percent per annum",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc01::c001",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        6,
+        7,
+        3,
+        9
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.145800002268516,
+      "top_dense_cosine": 0.8068,
+      "top_evidence": "Acme Industrial BV",
+      "top_doc": "packet_01-4fb6de3f::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what charge is charged on unsettled past the deadline settlements for Acme Industrial BV",
+      "answer": "8 percent per annum",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc01::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        9,
+        6,
+        7
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.845500004536007,
+      "top_dense_cosine": 0.7839,
+      "top_evidence": "Acme Industrial BV",
+      "top_doc": "packet_01-4fb6de3f::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "fact",
+      "query": "how much VAT was charged on invoice 2023-2033",
+      "answer": "2,402.13",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        7,
+        8,
+        6
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.888099997653626,
+      "top_dense_cosine": 0.8803,
+      "top_evidence": "INVOICE\nInvoice number: 2023-2033",
+      "top_doc": "packet_01-4fb6de3f::doc01",
+      "top_page": "pp.1-2"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the figure for VAT was charged on bill",
+      "answer": "2,402.13",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.32440000079805,
+      "top_dense_cosine": 0.8397,
+      "top_evidence": "INVOICE\nBill to",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "identifier",
+      "query": "2023-2033",
+      "answer": "2023-2033",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        7,
+        8,
+        5,
+        4
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.130700002482627,
+      "top_dense_cosine": 0.8246,
+      "top_evidence": "INVOICE\nInvoice number: 2023-2033",
+      "top_doc": "packet_01-4fb6de3f::doc01",
+      "top_page": "pp.1-2"
+    },
+    {
+      "family": "identifier",
+      "query": "4 June 2025",
+      "answer": "4 June 2025",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_03-df9903c5::doc04::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        6,
+        7,
+        8,
+        4
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.26479999849107,
+      "top_dense_cosine": 0.8249,
+      "top_evidence": "INVOICE\nDue date: 4 June 2025",
+      "top_doc": "packet_01-4fb6de3f::doc01",
+      "top_page": "pp.1-2"
+    },
+    {
+      "family": "fact",
+      "query": "where did Tomas Silva study and what degree was obtained",
+      "answer": "MSc Computer Science",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc02::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        1,
+        9,
+        2,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.84270000079414,
+      "top_dense_cosine": 0.8729,
+      "top_evidence": "Tomas Silva",
+      "top_doc": "packet_01-4fb6de3f::doc02",
+      "top_page": "p.3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "in which place did Tomas Silva degree and what degree was obtained",
+      "answer": "MSc Computer Science",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc02::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        1,
+        9,
+        5,
+        2
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.891400000546128,
+      "top_dense_cosine": 0.8709,
+      "top_evidence": "Tomas Silva",
+      "top_doc": "packet_01-4fb6de3f::doc02",
+      "top_page": "p.3"
+    },
+    {
+      "family": "fact",
+      "query": "how many engineers did Tomas Silva lead",
+      "answer": "team of six",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_03-df9903c5::doc05::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc02::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        9,
+        1,
+        5
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.803400000266265,
+      "top_dense_cosine": 0.8858,
+      "top_evidence": "tomas.silva@example.com | +31 6 39071478 Curriculum Vitae Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+      "top_doc": "packet_01-4fb6de3f::doc02",
+      "top_page": "p.3"
+    },
+    {
+      "family": "fact",
+      "query": "which programming languages and tools does Tomas Silva list",
+      "answer": "Python",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc02::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        1,
+        9,
+        5,
+        7,
+        8
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.73829999548616,
+      "top_dense_cosine": 0.8828,
+      "top_evidence": "Tomas Silva",
+      "top_doc": "packet_01-4fb6de3f::doc02",
+      "top_page": "p.3"
+    },
+    {
+      "family": "fact",
+      "query": "what is the passport number of YILMAZ",
+      "answer": "NX9852152",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.79240000603022,
+      "top_dense_cosine": 0.9019,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NX9852152 Surname / Achternaam | YILMAZ",
+      "top_doc": "packet_01-4fb6de3f::doc03",
+      "top_page": "p.4"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the identity document reference of YILMAZ",
+      "answer": "NX9852152",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "retrieved_pages": [
+        9,
+        4,
+        5,
+        3,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 21.1459999991348,
+      "top_dense_cosine": 0.8237,
+      "top_evidence": "tomas.yilmaz@example.com | +31 6 93029548 Curriculum Vitae Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+      "top_doc": "packet_06-7a54b0d8::doc08",
+      "top_page": "p.9"
+    },
+    {
+      "family": "fact",
+      "query": "when does the passport of ELENA YILMAZ expire",
+      "answer": "16 JUN 2029",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        1,
+        2,
+        9
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.25949999410659,
+      "top_dense_cosine": 0.8911,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NX9852152 Surname / Achternaam | YILMAZ Given names / Voornamen | ELENA",
+      "top_doc": "packet_01-4fb6de3f::doc03",
+      "top_page": "p.4"
+    },
+    {
+      "family": "paraphrase",
+      "query": "on what date does the passport of ELENA YILMAZ stop being valid",
+      "answer": "16 JUN 2029",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.820800000976305,
+      "top_dense_cosine": 0.8989,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NX9852152 Surname / Achternaam | YILMAZ Given names / Voornamen | ELENA",
+      "top_doc": "packet_01-4fb6de3f::doc03",
+      "top_page": "p.4"
+    },
+    {
+      "family": "fact",
+      "query": "where was ELENA YILMAZ born",
+      "answer": "BERLIN",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        9,
+        3,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.06020000105491,
+      "top_dense_cosine": 0.8512,
+      "top_evidence": "PASSPORT / PASPOORT\nSurname / Achternaam | YILMAZ Given names / Voornamen | ELENA",
+      "top_doc": "packet_01-4fb6de3f::doc03",
+      "top_page": "p.4"
+    },
+    {
+      "family": "paraphrase",
+      "query": "in which place was ELENA YILMAZ birthplace of",
+      "answer": "BERLIN",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        9,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.12529999774415,
+      "top_dense_cosine": 0.8459,
+      "top_evidence": "PASSPORT / PASPOORT\nSurname / Achternaam | YILMAZ Given names / Voornamen | ELENA",
+      "top_doc": "packet_01-4fb6de3f::doc03",
+      "top_page": "p.4"
+    },
+    {
+      "family": "identifier",
+      "query": "08 NOV 2000",
+      "answer": "08 NOV 2000",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        6,
+        7,
+        1,
+        2,
+        3
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 18.282400000316557,
+      "top_dense_cosine": 0.8065,
+      "top_evidence": "PASSPORT / PASPOORT\nDate of birth / Geboortedatum | 08 NOV 2000",
+      "top_doc": "packet_01-4fb6de3f::doc03",
+      "top_page": "p.4"
+    },
+    {
+      "family": "identifier",
+      "query": "16 JUN 2029",
+      "answer": "16 JUN 2029",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_03-df9903c5::doc02::c001",
+        "packet_03-df9903c5::doc01::c001"
+      ],
+      "relevant_chunks": [
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        2,
+        1
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 18.222099999547936,
+      "top_dense_cosine": 0.7926,
+      "top_evidence": "PASSPORT / PASPOORT\nDate of expiry / Geldig tot | 16 JUN 2029",
+      "top_doc": "packet_01-4fb6de3f::doc03",
+      "top_page": "p.4"
+    },
+    {
+      "family": "fact",
+      "query": "what action was requested in the email about onboarding checklist",
+      "answer": "circulate",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 21.773899999971036,
+      "top_dense_cosine": 0.8941,
+      "top_evidence": "Subject: onboarding checklist",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what action was asked for in the email about onboarding checklist",
+      "answer": "circulate",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.155599996447563,
+      "top_dense_cosine": 0.8946,
+      "top_evidence": "Subject: onboarding checklist",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "fact",
+      "query": "who sent the email about onboarding checklist",
+      "answer": "jane",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_04-ffd59f7e::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        6,
+        5
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.082699997758027,
+      "top_dense_cosine": 0.8885,
+      "top_evidence": "Sent: earlier the same week Subject: onboarding checklist",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which person sent the email about onboarding checklist",
+      "answer": "jane",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_04-ffd59f7e::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        6,
+        5
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.32959999673767,
+      "top_dense_cosine": 0.896,
+      "top_evidence": "Sent: earlier the same week Subject: onboarding checklist",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "identifier",
+      "query": "Wed 11/28/2025 12:26 AM",
+      "answer": "Wed 11/28/2025 12:26 AM",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        6,
+        7,
+        5,
+        4
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 21.3960999972187,
+      "top_dense_cosine": 0.7978,
+      "top_evidence": "Sent: Wed 11/28/2025 12:26 AM",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "fact",
+      "query": "what action was requested in the email about onboarding checklist",
+      "answer": "circulate",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.622599998721853,
+      "top_dense_cosine": 0.8941,
+      "top_evidence": "Subject: onboarding checklist",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what action was asked for in the email about onboarding checklist",
+      "answer": "circulate",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "relevant_pages": [
+        1,
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.67129999847384,
+      "top_dense_cosine": 0.8946,
+      "top_evidence": "Subject: onboarding checklist",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "fact",
+      "query": "who sent the email about onboarding checklist",
+      "answer": "lukas",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_04-ffd59f7e::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        6,
+        5
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.099200000520796,
+      "top_dense_cosine": 0.8885,
+      "top_evidence": "Sent: earlier the same week Subject: onboarding checklist",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which person sent the email about onboarding checklist",
+      "answer": "lukas",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_04-ffd59f7e::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        6,
+        5
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.2496000030078,
+      "top_dense_cosine": 0.896,
+      "top_evidence": "Sent: earlier the same week Subject: onboarding checklist",
+      "top_doc": "packet_02-a8332ebd::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "identifier",
+      "query": "Tue 11/13/2025 16:33 AM",
+      "answer": "Tue 11/13/2025 16:33 AM",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        7,
+        8,
+        6,
+        5
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 29.281100003572647,
+      "top_dense_cosine": 0.8097,
+      "top_evidence": "Sent: Tue 11/13/2025 16:33 AM",
+      "top_doc": "packet_02-a8332ebd::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "fact",
+      "query": "by how much would supplier consolidation reduce handling time",
+      "answer": "13 percent",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2,
+        8
+      ],
+      "relevant_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.250299994193483,
+      "top_dense_cosine": 0.9039,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nThis study assesses the feasibility of supplier consolidation across three sites. Implementation would reduce handling time by 13 percent within eighteen mont",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "by what is the figure for would supplier consolidation cut processing duration",
+      "answer": "13 percent",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2,
+        9
+      ],
+      "relevant_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.197000002663117,
+      "top_dense_cosine": 0.8878,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nThis study assesses the feasibility of supplier consolidation across three sites. Implementation would reduce handling time by 13 percent within eighteen mont",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "fact",
+      "query": "which option is recommended for the supplier consolidation study",
+      "answer": "option B",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2,
+        7,
+        8
+      ],
+      "relevant_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.374700002837926,
+      "top_dense_cosine": 0.9013,
+      "top_evidence": "Feasibility Study: Supplier Consolidation",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which option is advised for the supplier consolidation degree",
+      "answer": "option B",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.06339999672491,
+      "top_dense_cosine": 0.8856,
+      "top_evidence": "Feasibility Study: Supplier Consolidation",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "fact",
+      "query": "what is the payback period of full automation for supplier consolidation",
+      "answer": "7.1",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.019699995638803,
+      "top_dense_cosine": 0.8902,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nC: full automation | 6 | 7.1 | high Option B offers the best balance of payback period and delivery risk.",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the time to recover the cost of full automation for supplier consolidation",
+      "answer": "7.1",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.376799993566237,
+      "top_dense_cosine": 0.8928,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nThis study assesses the feasibility of supplier consolidation across three sites. Implementation would reduce handling time by 13 percent within eighteen mont",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "fact",
+      "query": "what assumption was made about equipment life in the supplier consolidation study",
+      "answer": "twelve years",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.96089999860851,
+      "top_dense_cosine": 0.8605,
+      "top_evidence": "Feasibility Study: Supplier Consolidation",
+      "top_doc": "packet_05-6e46908d::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what assumption was made about equipment life in the supplier consolidation degree",
+      "answer": "twelve years",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc01::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        3,
+        4,
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.014400001557078,
+      "top_dense_cosine": 0.8515,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nLabour cost is held flat in real terms across the appraisal period. Equipment life is assumed to be twelve years with no residual value.",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "fact",
+      "query": "what is the total amount due on invoice 2024-7226",
+      "answer": "4,970.43",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        1,
+        2,
+        8,
+        5
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.15649999602465,
+      "top_dense_cosine": 0.8707,
+      "top_evidence": "INVOICE\nPayment is due within 30 days of the invoice date, by 6 March 2025. Please transfer the total amount to IBAN NL75BANK7486362032. Quote invoice number 2024-7226 as the payment reference.",
+      "top_doc": "packet_02-a8332ebd::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the sum owed in full on bill",
+      "answer": "4,970.43",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        6,
+        7,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.17390000523301,
+      "top_dense_cosine": 0.8074,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nFull name: | Tomas Yilmaz",
+      "top_doc": "packet_06-7a54b0d8::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "which bank account should invoice 2024-7226 be paid into",
+      "answer": "NL75BANK7486362032",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        1,
+        2,
+        8,
+        5
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.022599999327213,
+      "top_dense_cosine": 0.8681,
+      "top_evidence": "INVOICE\nInvoice number: 2024-7226",
+      "top_doc": "packet_02-a8332ebd::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which account for the transfer should bill be settled into",
+      "answer": "NL75BANK7486362032",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.4384000042337,
+      "top_dense_cosine": 0.8446,
+      "top_evidence": "INVOICE\nBill to",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "fact",
+      "query": "what interest is charged on overdue payments for Kestrel Energy",
+      "answer": "8 percent per annum",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc04::c001",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        1,
+        2,
+        8
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.398000001790933,
+      "top_dense_cosine": 0.7761,
+      "top_evidence": "Kestrel Energy",
+      "top_doc": "packet_02-a8332ebd::doc04",
+      "top_page": "p.6"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what charge is charged on unsettled past the deadline settlements for Kestrel Energy",
+      "answer": "8 percent per annum",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc04::c001",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_03-df9903c5::doc05::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        9,
+        5,
+        7
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 31.61569999792846,
+      "top_dense_cosine": 0.76,
+      "top_evidence": "Kestrel Energy",
+      "top_doc": "packet_02-a8332ebd::doc04",
+      "top_page": "p.6"
+    },
+    {
+      "family": "fact",
+      "query": "how much VAT was charged on invoice 2024-7226",
+      "answer": "862.64",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        1,
+        2,
+        8,
+        5
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 29.64619999693241,
+      "top_dense_cosine": 0.8641,
+      "top_evidence": "INVOICE\nInvoice number: 2024-7226",
+      "top_doc": "packet_02-a8332ebd::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the figure for VAT was charged on bill",
+      "answer": "862.64",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2,
+        5
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.994900003250223,
+      "top_dense_cosine": 0.8397,
+      "top_evidence": "INVOICE\nBill to",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "identifier",
+      "query": "2024-7226",
+      "answer": "2024-7226",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_03-df9903c5::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        5,
+        4,
+        9
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.281400000385474,
+      "top_dense_cosine": 0.8184,
+      "top_evidence": "INVOICE\nInvoice number: 2024-7226",
+      "top_doc": "packet_02-a8332ebd::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "identifier",
+      "query": "6 March 2025",
+      "answer": "6 March 2025",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "relevant_chunks": [
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        4,
+        2,
+        8
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.367300000041723,
+      "top_dense_cosine": 0.82,
+      "top_evidence": "INVOICE\nDue date: 6 March 2025",
+      "top_doc": "packet_02-a8332ebd::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "fact",
+      "query": "what is the passport number of SILVA",
+      "answer": "NY7206817",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc01::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        4,
+        2,
+        3
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.068300001090392,
+      "top_dense_cosine": 0.8957,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NY7206817 Surname / Achternaam | SILVA",
+      "top_doc": "packet_03-df9903c5::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the identity document reference of SILVA",
+      "answer": "NY7206817",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_03-df9903c5::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "retrieved_pages": [
+        3,
+        1,
+        7,
+        8,
+        5,
+        9
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.967199999082368,
+      "top_dense_cosine": 0.8463,
+      "top_evidence": "tomas.silva@example.com | +31 6 39071478 Curriculum Vitae Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+      "top_doc": "packet_01-4fb6de3f::doc02",
+      "top_page": "p.3"
+    },
+    {
+      "family": "fact",
+      "query": "when does the passport of TOMAS SILVA expire",
+      "answer": "19 JUN 2027",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc01::c002",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.443700000527315,
+      "top_dense_cosine": 0.8794,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NY7206817 Surname / Achternaam | SILVA Given names / Voornamen | TOMAS",
+      "top_doc": "packet_03-df9903c5::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "on what date does the passport of TOMAS SILVA stop being valid",
+      "answer": "19 JUN 2027",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc01::c002",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.07519999926444,
+      "top_dense_cosine": 0.8841,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NY7206817 Surname / Achternaam | SILVA Given names / Voornamen | TOMAS",
+      "top_doc": "packet_03-df9903c5::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "fact",
+      "query": "where was TOMAS SILVA born",
+      "answer": "DUBLIN",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc01::c002",
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        1,
+        9,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.93260000483133,
+      "top_dense_cosine": 0.8738,
+      "top_evidence": "Tomas Silva",
+      "top_doc": "packet_01-4fb6de3f::doc02",
+      "top_page": "p.3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "in which place was TOMAS SILVA birthplace of",
+      "answer": "DUBLIN",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc01::c002",
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        1,
+        9,
+        2,
+        4
+      ],
+      "relevant_pages": [
+        1,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.814399998926092,
+      "top_dense_cosine": 0.8651,
+      "top_evidence": "Tomas Silva",
+      "top_doc": "packet_01-4fb6de3f::doc02",
+      "top_page": "p.3"
+    },
+    {
+      "family": "identifier",
+      "query": "19 JUN 2027",
+      "answer": "19 JUN 2027",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc01::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        4,
+        2,
+        5
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.399499997438397,
+      "top_dense_cosine": 0.7995,
+      "top_evidence": "PASSPORT / PASPOORT\nDate of expiry / Geldig tot | 19 JUN 2027",
+      "top_doc": "packet_03-df9903c5::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "identifier",
+      "query": "20 NOV 1990",
+      "answer": "20 NOV 1990",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc01::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        4,
+        3,
+        2,
+        9
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.099900000786874,
+      "top_dense_cosine": 0.8108,
+      "top_evidence": "PASSPORT / PASPOORT\nDate of birth / Geboortedatum | 20 NOV 1990",
+      "top_doc": "packet_03-df9903c5::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "fact",
+      "query": "what is the passport number of HADDAD",
+      "answer": "NY4216932",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        1,
+        8
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.84899999742629,
+      "top_dense_cosine": 0.9006,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NY4216932 Surname / Achternaam | HADDAD",
+      "top_doc": "packet_03-df9903c5::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the identity document reference of HADDAD",
+      "answer": "NY4216932",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "retrieved_pages": [
+        8,
+        2,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.206500005268026,
+      "top_dense_cosine": 0.8155,
+      "top_evidence": "Jane Haddad 154 Kerkstraat Berlin Our reference: REF/2025/968",
+      "top_doc": "packet_04-ffd59f7e::doc05",
+      "top_page": "p.8"
+    },
+    {
+      "family": "fact",
+      "query": "when does the passport of RAHUL HADDAD expire",
+      "answer": "27 JUN 2033",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc01::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        1
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.20010000100592,
+      "top_dense_cosine": 0.8748,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NY4216932 Surname / Achternaam | HADDAD Given names / Voornamen | RAHUL",
+      "top_doc": "packet_03-df9903c5::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "paraphrase",
+      "query": "on what date does the passport of RAHUL HADDAD stop being valid",
+      "answer": "27 JUN 2033",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        1,
+        8
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.44270000018878,
+      "top_dense_cosine": 0.8817,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NY4216932 Surname / Achternaam | HADDAD Given names / Voornamen | RAHUL",
+      "top_doc": "packet_03-df9903c5::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "fact",
+      "query": "where was RAHUL HADDAD born",
+      "answer": "LISBON",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        4,
+        8
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 21.718200005125254,
+      "top_dense_cosine": 0.8421,
+      "top_evidence": "PASSPORT / PASPOORT\nSurname / Achternaam | HADDAD Given names / Voornamen | RAHUL",
+      "top_doc": "packet_03-df9903c5::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "paraphrase",
+      "query": "in which place was RAHUL HADDAD birthplace of",
+      "answer": "LISBON",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        8,
+        1
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.278999996662606,
+      "top_dense_cosine": 0.8341,
+      "top_evidence": "PASSPORT / PASPOORT\nSurname / Achternaam | HADDAD Given names / Voornamen | RAHUL",
+      "top_doc": "packet_03-df9903c5::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "identifier",
+      "query": "23 NOV 1987",
+      "answer": "23 NOV 1987",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc02::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        1,
+        3
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 18.643499999598134,
+      "top_dense_cosine": 0.8024,
+      "top_evidence": "PASSPORT / PASPOORT\nDate of birth / Geboortedatum | 23 NOV 1987",
+      "top_doc": "packet_03-df9903c5::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "identifier",
+      "query": "27 JUN 2033",
+      "answer": "27 JUN 2033",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc02::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "retrieved_pages": [
+        2,
+        1,
+        4,
+        6,
+        7
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.694100000488106,
+      "top_dense_cosine": 0.7951,
+      "top_evidence": "PASSPORT / PASPOORT\nDate of expiry / Geldig tot | 27 JUN 2033",
+      "top_doc": "packet_03-df9903c5::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "fact",
+      "query": "how soon will delivery start under reference REF/2025/859",
+      "answer": "2 weeks",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        8,
+        6,
+        7,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.46209999511484,
+      "top_dense_cosine": 0.8854,
+      "top_evidence": "Our reference: REF/2025/859",
+      "top_doc": "packet_03-df9903c5::doc03",
+      "top_page": "p.3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "how soon will shipment start under reference",
+      "answer": "2 weeks",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        8,
+        2
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.509199996420648,
+      "top_dense_cosine": 0.8499,
+      "top_evidence": "Subject: Q3 shipment delay",
+      "top_doc": "packet_06-7a54b0d8::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "identifier",
+      "query": "REF/2025/859",
+      "answer": "REF/2025/859",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        8,
+        6,
+        7,
+        5
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.44279999670107,
+      "top_dense_cosine": 0.8172,
+      "top_evidence": "Our reference: REF/2025/859",
+      "top_doc": "packet_03-df9903c5::doc03",
+      "top_page": "p.3"
+    },
+    {
+      "family": "fact",
+      "query": "when do the revised travel policy changes take effect",
+      "answer": "1 March",
+      "doc_type": "Memo",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc04::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        2,
+        3,
+        5
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.275399999169167,
+      "top_dense_cosine": 0.9017,
+      "top_evidence": "INTERNAL MEMORANDUM\nThis memo sets out the changes to the revised travel policy, effective 1 March.",
+      "top_doc": "packet_03-df9903c5::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "paraphrase",
+      "query": "on what date do the revised travel policy changes come into force",
+      "answer": "1 March",
+      "doc_type": "Memo",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc04::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        2,
+        3,
+        8
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.367800004256424,
+      "top_dense_cosine": 0.9123,
+      "top_evidence": "INTERNAL MEMORANDUM\nThis memo sets out the changes to the revised travel policy, effective 1 March.",
+      "top_doc": "packet_03-df9903c5::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "identifier",
+      "query": "9 February 2025",
+      "answer": "9 February 2025",
+      "doc_type": "Memo",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc04::c001"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        6,
+        7,
+        5
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 21.075399999972433,
+      "top_dense_cosine": 0.8342,
+      "top_evidence": "INTERNAL MEMORANDUM\nDate: | 9 February 2025",
+      "top_doc": "packet_06-7a54b0d8::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "fact",
+      "query": "where did Aisha Bakker study and what degree was obtained",
+      "answer": "MSc Applied Mathematics",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc05::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc05::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        3,
+        1,
+        2,
+        8
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.0574000015622,
+      "top_dense_cosine": 0.854,
+      "top_evidence": "Aisha Bakker",
+      "top_doc": "packet_03-df9903c5::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "in which place did Aisha Bakker degree and what degree was obtained",
+      "answer": "MSc Applied Mathematics",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc05::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc02::c002"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc05::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        3,
+        8,
+        2
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 29.962000000523403,
+      "top_dense_cosine": 0.8596,
+      "top_evidence": "Aisha Bakker",
+      "top_doc": "packet_03-df9903c5::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "how many engineers did Aisha Bakker lead",
+      "answer": "team of six",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc05::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        9,
+        3,
+        4
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.721000005840324,
+      "top_dense_cosine": 0.8816,
+      "top_evidence": "aisha.bakker@example.com | +31 6 23080096 Curriculum Vitae Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+      "top_doc": "packet_03-df9903c5::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "which programming languages and tools does Aisha Bakker list",
+      "answer": "Go",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc05::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_03-df9903c5::doc05::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        8,
+        3
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 29.42590000020573,
+      "top_dense_cosine": 0.878,
+      "top_evidence": "Aisha Bakker",
+      "top_doc": "packet_03-df9903c5::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "by how much would cold chain logistics reduce handling time",
+      "answer": "30 percent",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.50629999616649,
+      "top_dense_cosine": 0.8922,
+      "top_evidence": "Feasibility Study: Cold Chain Logistics\nThis study assesses the feasibility of cold chain logistics across three sites. Implementation would reduce handling time by 30 percent within eighteen months, ",
+      "top_doc": "packet_04-ffd59f7e::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "by what is the figure for would cold chain logistics cut processing duration",
+      "answer": "30 percent",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.585799998836592,
+      "top_dense_cosine": 0.8798,
+      "top_evidence": "Feasibility Study: Cold Chain Logistics\nThis study assesses the feasibility of cold chain logistics across three sites. Implementation would reduce handling time by 30 percent within eighteen months, ",
+      "top_doc": "packet_04-ffd59f7e::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "fact",
+      "query": "which option is recommended for the cold chain logistics study",
+      "answer": "option B",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 32.06089999730466,
+      "top_dense_cosine": 0.8959,
+      "top_evidence": "Feasibility Study: Cold Chain Logistics",
+      "top_doc": "packet_04-ffd59f7e::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which option is advised for the cold chain logistics degree",
+      "answer": "option B",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.400200004398357,
+      "top_dense_cosine": 0.8811,
+      "top_evidence": "Feasibility Study: Cold Chain Logistics",
+      "top_doc": "packet_04-ffd59f7e::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "fact",
+      "query": "what is the payback period of full automation for cold chain logistics",
+      "answer": "7.1",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 30.3286999987904,
+      "top_dense_cosine": 0.8781,
+      "top_evidence": "Feasibility Study: Cold Chain Logistics\nC: full automation | 9 | 7.1 | high Option B offers the best balance of payback period and delivery risk.",
+      "top_doc": "packet_04-ffd59f7e::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the time to recover the cost of full automation for cold chain logistics",
+      "answer": "7.1",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.444799997785594,
+      "top_dense_cosine": 0.8817,
+      "top_evidence": "Feasibility Study: Cold Chain Logistics\nThis study assesses the feasibility of cold chain logistics across three sites. Implementation would reduce handling time by 30 percent within eighteen months, ",
+      "top_doc": "packet_04-ffd59f7e::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "fact",
+      "query": "what assumption was made about equipment life in the cold chain logistics study",
+      "answer": "twelve years",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 32.22129999630852,
+      "top_dense_cosine": 0.8474,
+      "top_evidence": "Feasibility Study: Cold Chain Logistics",
+      "top_doc": "packet_04-ffd59f7e::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what assumption was made about equipment life in the cold chain logistics degree",
+      "answer": "twelve years",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.316500003507826,
+      "top_dense_cosine": 0.8402,
+      "top_evidence": "Feasibility Study: Cold Chain Logistics",
+      "top_doc": "packet_04-ffd59f7e::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "fact",
+      "query": "how much was requested on allowance form AC-8845",
+      "answer": "2,596.36",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        7,
+        8,
+        1,
+        2,
+        3,
+        6
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.575400005327538,
+      "top_dense_cosine": 0.8653,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nForm EA-12 (rev. 2024) Section 1: Applicant details Reference number: | AC-8845",
+      "top_doc": "packet_04-ffd59f7e::doc02",
+      "top_page": "p.4"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the figure for was asked for on allowance form",
+      "answer": "2,596.36",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        7,
+        8,
+        6
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.641600001312327,
+      "top_dense_cosine": 0.852,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE Form EA-12 (rev. 2024)",
+      "top_doc": "packet_04-ffd59f7e::doc02",
+      "top_page": "p.4"
+    },
+    {
+      "family": "fact",
+      "query": "who submitted equipment allowance form AC-8845",
+      "answer": "Priya Visser",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.87339999829419,
+      "top_dense_cosine": 0.8758,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nForm EA-12 (rev. 2024) Section 1: Applicant details Reference number: | AC-8845",
+      "top_doc": "packet_04-ffd59f7e::doc02",
+      "top_page": "p.4"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which person filed equipment allowance form",
+      "answer": "Priya Visser",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.01680000143824,
+      "top_dense_cosine": 0.8841,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE Form EA-12 (rev. 2024)",
+      "top_doc": "packet_04-ffd59f7e::doc02",
+      "top_page": "p.4"
+    },
+    {
+      "family": "identifier",
+      "query": "AC-8845",
+      "answer": "AC-8845",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        1,
+        2,
+        3
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.59079999930691,
+      "top_dense_cosine": 0.815,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nReference number: | AC-8845",
+      "top_doc": "packet_04-ffd59f7e::doc02",
+      "top_page": "p.4"
+    },
+    {
+      "family": "fact",
+      "query": "what action was requested in the email about budget approval for the pilot",
+      "answer": "send",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc03::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        2
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.903899997705594,
+      "top_dense_cosine": 0.8973,
+      "top_evidence": "Subject: budget approval for the pilot",
+      "top_doc": "packet_04-ffd59f7e::doc03",
+      "top_page": "p.5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what action was asked for in the email about budget approval for the pilot",
+      "answer": "send",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc03::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        2
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 34.37890000350308,
+      "top_dense_cosine": 0.8995,
+      "top_evidence": "Subject: budget approval for the pilot",
+      "top_doc": "packet_04-ffd59f7e::doc03",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "who sent the email about budget approval for the pilot",
+      "answer": "jane",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        1,
+        4,
+        2
+      ],
+      "relevant_pages": [
+        5,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 31.847399994148873,
+      "top_dense_cosine": 0.8799,
+      "top_evidence": "Sent: earlier the same week Subject: budget approval for the pilot",
+      "top_doc": "packet_04-ffd59f7e::doc03",
+      "top_page": "p.5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which person sent the email about budget approval for the pilot",
+      "answer": "jane",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        1,
+        4,
+        2,
+        6
+      ],
+      "relevant_pages": [
+        5,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.836500001489185,
+      "top_dense_cosine": 0.8888,
+      "top_evidence": "Sent: earlier the same week Subject: budget approval for the pilot",
+      "top_doc": "packet_04-ffd59f7e::doc03",
+      "top_page": "p.5"
+    },
+    {
+      "family": "identifier",
+      "query": "Tue 3/27/2025 9:26 AM",
+      "answer": "Tue 3/27/2025 9:26 AM",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc03::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        6,
+        7,
+        4,
+        3
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.47259999846574,
+      "top_dense_cosine": 0.8055,
+      "top_evidence": "Sent: Tue 3/27/2025 9:26 AM",
+      "top_doc": "packet_04-ffd59f7e::doc03",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "what is the total amount due on invoice 2025-5264",
+      "answer": "11,855.97",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2,
+        5
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 32.0413000008557,
+      "top_dense_cosine": 0.8883,
+      "top_evidence": "INVOICE\nPayment is due within 30 days of the invoice date, by 28 June 2025. Please transfer the total amount to IBAN NL21BANK2068903724. Quote invoice number 2025-5264 as the payment reference.",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the sum owed in full on bill",
+      "answer": "11,855.97",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        6,
+        7,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.775699995690957,
+      "top_dense_cosine": 0.8074,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nFull name: | Tomas Yilmaz",
+      "top_doc": "packet_06-7a54b0d8::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "which bank account should invoice 2025-5264 be paid into",
+      "answer": "NL21BANK2068903724",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_03-df9903c5::doc04::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        1,
+        2,
+        8,
+        4
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 30.614700001024175,
+      "top_dense_cosine": 0.883,
+      "top_evidence": "INVOICE\nInvoice number: 2025-5264",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which account for the transfer should bill be settled into",
+      "answer": "NL21BANK2068903724",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 31.498600001214072,
+      "top_dense_cosine": 0.8446,
+      "top_evidence": "INVOICE\nBill to",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "fact",
+      "query": "what interest is charged on overdue payments for Northwind Logistics",
+      "answer": "8 percent per annum",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c001",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        3,
+        6,
+        7,
+        8
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 32.119200004672166,
+      "top_dense_cosine": 0.8526,
+      "top_evidence": "Northwind Logistics",
+      "top_doc": "packet_03-df9903c5::doc03",
+      "top_page": "p.3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what charge is charged on unsettled past the deadline settlements for Northwind Logistics",
+      "answer": "8 percent per annum",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        3,
+        6,
+        1,
+        2,
+        7
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.61989999655634,
+      "top_dense_cosine": 0.8445,
+      "top_evidence": "Northwind Logistics",
+      "top_doc": "packet_03-df9903c5::doc03",
+      "top_page": "p.3"
+    },
+    {
+      "family": "fact",
+      "query": "how much VAT was charged on invoice 2025-5264",
+      "answer": "2,057.65",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        1,
+        2,
+        8,
+        5
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.632100001326762,
+      "top_dense_cosine": 0.8842,
+      "top_evidence": "INVOICE\nInvoice number: 2025-5264",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the figure for VAT was charged on bill",
+      "answer": "2,057.65",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2,
+        5
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.472999994643033,
+      "top_dense_cosine": 0.8397,
+      "top_evidence": "INVOICE\nBill to",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "identifier",
+      "query": "2025-5264",
+      "answer": "2025-5264",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        5,
+        4,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.636900001496542,
+      "top_dense_cosine": 0.8359,
+      "top_evidence": "INVOICE\nInvoice number: 2025-5264",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "identifier",
+      "query": "28 June 2025",
+      "answer": "28 June 2025",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        1,
+        2,
+        8,
+        4,
+        3
+      ],
+      "relevant_pages": [
+        6,
+        7
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.009600005229004,
+      "top_dense_cosine": 0.8327,
+      "top_evidence": "INVOICE\nDue date: 28 June 2025",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "fact",
+      "query": "how soon will delivery start under reference REF/2025/968",
+      "answer": "5 weeks",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "retrieved_pages": [
+        8,
+        3,
+        1,
+        2,
+        6,
+        7
+      ],
+      "relevant_pages": [
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 30.198799999197945,
+      "top_dense_cosine": 0.8473,
+      "top_evidence": "Our reference: REF/2025/968",
+      "top_doc": "packet_04-ffd59f7e::doc05",
+      "top_page": "p.8"
+    },
+    {
+      "family": "paraphrase",
+      "query": "how soon will shipment start under reference",
+      "answer": "5 weeks",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        8,
+        2
+      ],
+      "relevant_pages": [
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.767000003019348,
+      "top_dense_cosine": 0.8499,
+      "top_evidence": "Subject: Q3 shipment delay",
+      "top_doc": "packet_06-7a54b0d8::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "identifier",
+      "query": "REF/2025/968",
+      "answer": "REF/2025/968",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001"
+      ],
+      "relevant_chunks": [
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "retrieved_pages": [
+        8,
+        3,
+        2,
+        4
+      ],
+      "relevant_pages": [
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.846799995633774,
+      "top_dense_cosine": 0.8047,
+      "top_evidence": "Our reference: REF/2025/968",
+      "top_doc": "packet_04-ffd59f7e::doc05",
+      "top_page": "p.8"
+    },
+    {
+      "family": "fact",
+      "query": "by how much would supplier consolidation reduce handling time",
+      "answer": "33 percent",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2,
+        8
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.398099998303223,
+      "top_dense_cosine": 0.9039,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nThis study assesses the feasibility of supplier consolidation across three sites. Implementation would reduce handling time by 13 percent within eighteen mont",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "by what is the figure for would supplier consolidation cut processing duration",
+      "answer": "33 percent",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "relevant_chunks": [
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2,
+        9
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.175699997111224,
+      "top_dense_cosine": 0.8878,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nThis study assesses the feasibility of supplier consolidation across three sites. Implementation would reduce handling time by 13 percent within eighteen mont",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "fact",
+      "query": "which option is recommended for the supplier consolidation study",
+      "answer": "option B",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "relevant_chunks": [
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2,
+        7,
+        8
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.731599998427555,
+      "top_dense_cosine": 0.9013,
+      "top_evidence": "Feasibility Study: Supplier Consolidation",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which option is advised for the supplier consolidation degree",
+      "answer": "option B",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.89610000338871,
+      "top_dense_cosine": 0.8856,
+      "top_evidence": "Feasibility Study: Supplier Consolidation",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "fact",
+      "query": "what is the payback period of full automation for supplier consolidation",
+      "answer": "7.1",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.418000000878237,
+      "top_dense_cosine": 0.8902,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nC: full automation | 6 | 7.1 | high Option B offers the best balance of payback period and delivery risk.",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the time to recover the cost of full automation for supplier consolidation",
+      "answer": "7.1",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 30.757699998503085,
+      "top_dense_cosine": 0.8928,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nThis study assesses the feasibility of supplier consolidation across three sites. Implementation would reduce handling time by 13 percent within eighteen mont",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "fact",
+      "query": "what assumption was made about equipment life in the supplier consolidation study",
+      "answer": "twelve years",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 29.526600003009662,
+      "top_dense_cosine": 0.8605,
+      "top_evidence": "Feasibility Study: Supplier Consolidation",
+      "top_doc": "packet_05-6e46908d::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what assumption was made about equipment life in the supplier consolidation degree",
+      "answer": "twelve years",
+      "doc_type": "Report",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc01::c001"
+      ],
+      "relevant_chunks": [
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        2,
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 28.13149999565212,
+      "top_dense_cosine": 0.8515,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nLabour cost is held flat in real terms across the appraisal period. Equipment life is assumed to be twelve years with no residual value.",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "fact",
+      "query": "what action was requested in the email about Q3 shipment delay",
+      "answer": "circulate",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        4,
+        5,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 30.54629999678582,
+      "top_dense_cosine": 0.8949,
+      "top_evidence": "Subject: Q3 shipment delay",
+      "top_doc": "packet_06-7a54b0d8::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what action was asked for in the email about Q3 shipment delay",
+      "answer": "circulate",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_05-6e46908d::doc01::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "relevant_pages": [
+        1,
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.52129999862518,
+      "top_dense_cosine": 0.8961,
+      "top_evidence": "Subject: Q3 shipment delay",
+      "top_doc": "packet_06-7a54b0d8::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "fact",
+      "query": "who sent the email about Q3 shipment delay",
+      "answer": "lukas",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        6,
+        5,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.971999998844694,
+      "top_dense_cosine": 0.889,
+      "top_evidence": "Sent: earlier the same week Subject: Q3 shipment delay",
+      "top_doc": "packet_06-7a54b0d8::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which person sent the email about Q3 shipment delay",
+      "answer": "lukas",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_02-a8332ebd::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        6,
+        5,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.132899998221546,
+      "top_dense_cosine": 0.8909,
+      "top_evidence": "Sent: earlier the same week Subject: Q3 shipment delay",
+      "top_doc": "packet_06-7a54b0d8::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "identifier",
+      "query": "Mon 3/22/2025 17:40 AM",
+      "answer": "Mon 3/22/2025 17:40 AM",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        7,
+        8,
+        4,
+        5,
+        6
+      ],
+      "relevant_pages": [
+        1
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.271000002045184,
+      "top_dense_cosine": 0.8213,
+      "top_evidence": "Sent: Mon 3/22/2025 17:40 AM",
+      "top_doc": "packet_06-7a54b0d8::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "fact",
+      "query": "when do the server room access changes take effect",
+      "answer": "1 March",
+      "doc_type": "Memo",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        8,
+        3
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 27.4929000006523,
+      "top_dense_cosine": 0.9032,
+      "top_evidence": "INTERNAL MEMORANDUM\nThis memo sets out the changes to the server room access, effective 1 March.",
+      "top_doc": "packet_06-7a54b0d8::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "paraphrase",
+      "query": "on what date do the server room access changes come into force",
+      "answer": "1 March",
+      "doc_type": "Memo",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        8,
+        3
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 29.54630000022007,
+      "top_dense_cosine": 0.9129,
+      "top_evidence": "INTERNAL MEMORANDUM\nThis memo sets out the changes to the server room access, effective 1 March.",
+      "top_doc": "packet_06-7a54b0d8::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "identifier",
+      "query": "9 February 2025",
+      "answer": "9 February 2025",
+      "doc_type": "Memo",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        6,
+        7,
+        5
+      ],
+      "relevant_pages": [
+        2
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.328300001798198,
+      "top_dense_cosine": 0.8342,
+      "top_evidence": "INTERNAL MEMORANDUM\nDate: | 9 February 2025",
+      "top_doc": "packet_06-7a54b0d8::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "fact",
+      "query": "how soon will delivery start under reference REF/2025/651",
+      "answer": "3 weeks",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        8,
+        6,
+        7,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.653000003832858,
+      "top_dense_cosine": 0.8539,
+      "top_evidence": "Our reference: REF/2025/651",
+      "top_doc": "packet_06-7a54b0d8::doc03",
+      "top_page": "p.3"
+    },
+    {
+      "family": "paraphrase",
+      "query": "how soon will shipment start under reference",
+      "answer": "3 weeks",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "retrieved_pages": [
+        1,
+        3,
+        8,
+        2
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.9583999979659,
+      "top_dense_cosine": 0.8499,
+      "top_evidence": "Subject: Q3 shipment delay",
+      "top_doc": "packet_06-7a54b0d8::doc01",
+      "top_page": "p.1"
+    },
+    {
+      "family": "identifier",
+      "query": "REF/2025/651",
+      "answer": "REF/2025/651",
+      "doc_type": "Letter",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "retrieved_pages": [
+        3,
+        8,
+        6,
+        7,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        3
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.93699999852106,
+      "top_dense_cosine": 0.8006,
+      "top_evidence": "Our reference: REF/2025/651",
+      "top_doc": "packet_06-7a54b0d8::doc03",
+      "top_page": "p.3"
+    },
+    {
+      "family": "fact",
+      "query": "what is the passport number of HADDAD",
+      "answer": "NX8125272",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "retrieved_pages": [
+        2,
+        4,
+        1,
+        8
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.298599993926473,
+      "top_dense_cosine": 0.9006,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NY4216932 Surname / Achternaam | HADDAD",
+      "top_doc": "packet_03-df9903c5::doc02",
+      "top_page": "p.2"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the identity document reference of HADDAD",
+      "answer": "NX8125272",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "retrieved_pages": [
+        8,
+        2,
+        4,
+        5
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.89770000061253,
+      "top_dense_cosine": 0.8155,
+      "top_evidence": "Jane Haddad 154 Kerkstraat Berlin Our reference: REF/2025/968",
+      "top_doc": "packet_04-ffd59f7e::doc05",
+      "top_page": "p.8"
+    },
+    {
+      "family": "fact",
+      "query": "when does the passport of OMAR HADDAD expire",
+      "answer": "26 JUN 2032",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        2,
+        1
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.750700001779478,
+      "top_dense_cosine": 0.8834,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NX8125272 Surname / Achternaam | HADDAD Given names / Voornamen | OMAR",
+      "top_doc": "packet_06-7a54b0d8::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "paraphrase",
+      "query": "on what date does the passport of OMAR HADDAD stop being valid",
+      "answer": "26 JUN 2032",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        2,
+        1
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.28500000637723,
+      "top_dense_cosine": 0.8872,
+      "top_evidence": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NX8125272 Surname / Achternaam | HADDAD Given names / Voornamen | OMAR",
+      "top_doc": "packet_06-7a54b0d8::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "fact",
+      "query": "where was OMAR HADDAD born",
+      "answer": "BERLIN",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        2,
+        8,
+        3
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.97230000194395,
+      "top_dense_cosine": 0.8461,
+      "top_evidence": "PASSPORT / PASPOORT\nSurname / Achternaam | HADDAD Given names / Voornamen | OMAR",
+      "top_doc": "packet_06-7a54b0d8::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "paraphrase",
+      "query": "in which place was OMAR HADDAD birthplace of",
+      "answer": "BERLIN",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_01-4fb6de3f::doc03::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        2,
+        8
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.50290000019595,
+      "top_dense_cosine": 0.8374,
+      "top_evidence": "PASSPORT / PASPOORT\nSurname / Achternaam | HADDAD Given names / Voornamen | OMAR",
+      "top_doc": "packet_06-7a54b0d8::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "identifier",
+      "query": "11 JAN 1981",
+      "answer": "11 JAN 1981",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        6,
+        7,
+        8,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.19160000095144,
+      "top_dense_cosine": 0.8116,
+      "top_evidence": "PASSPORT / PASPOORT\nDate of birth / Geboortedatum | 11 JAN 1981",
+      "top_doc": "packet_06-7a54b0d8::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "identifier",
+      "query": "26 JUN 2032",
+      "answer": "26 JUN 2032",
+      "doc_type": "Passport",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc04::c002",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc04::c002"
+      ],
+      "retrieved_pages": [
+        4,
+        2,
+        6,
+        7,
+        1
+      ],
+      "relevant_pages": [
+        4
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.766700000735,
+      "top_dense_cosine": 0.7941,
+      "top_evidence": "PASSPORT / PASPOORT\nDate of expiry / Geldig tot | 26 JUN 2032",
+      "top_doc": "packet_06-7a54b0d8::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "fact",
+      "query": "how much was requested on allowance form AC-2536",
+      "answer": "16,238.05",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        7,
+        8,
+        1,
+        2,
+        6
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.95559999847319,
+      "top_dense_cosine": 0.8735,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nForm EA-12 (rev. 2024) Section 1: Applicant details Reference number: | AC-2536",
+      "top_doc": "packet_06-7a54b0d8::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the figure for was asked for on allowance form",
+      "answer": "16,238.05",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_04-ffd59f7e::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        7,
+        8,
+        6
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.51469999848632,
+      "top_dense_cosine": 0.852,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE Form EA-12 (rev. 2024)",
+      "top_doc": "packet_04-ffd59f7e::doc02",
+      "top_page": "p.4"
+    },
+    {
+      "family": "fact",
+      "query": "who submitted equipment allowance form AC-2536",
+      "answer": "Tomas Yilmaz",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        1,
+        2,
+        6,
+        7,
+        8
+      ],
+      "relevant_pages": [
+        3,
+        5,
+        9
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.748599999933504,
+      "top_dense_cosine": 0.8857,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nForm EA-12 (rev. 2024) Section 1: Applicant details Reference number: | AC-2536",
+      "top_doc": "packet_06-7a54b0d8::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which person filed equipment allowance form",
+      "answer": "Tomas Yilmaz",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_02-a8332ebd::doc04::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "retrieved_pages": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "relevant_pages": [
+        3,
+        5,
+        9
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.737300001608673,
+      "top_dense_cosine": 0.8841,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE Form EA-12 (rev. 2024)",
+      "top_doc": "packet_04-ffd59f7e::doc02",
+      "top_page": "p.4"
+    },
+    {
+      "family": "identifier",
+      "query": "AC-2536",
+      "answer": "AC-2536",
+      "doc_type": "Form",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_03-df9903c5::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_01-4fb6de3f::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        9,
+        3
+      ],
+      "relevant_pages": [
+        5
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 21.30599999509286,
+      "top_dense_cosine": 0.815,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nReference number: | AC-2536",
+      "top_doc": "packet_06-7a54b0d8::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "what action was requested in the email about site visit schedule",
+      "answer": "circulate",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        6,
+        4,
+        2,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.838699999439996,
+      "top_dense_cosine": 0.8885,
+      "top_evidence": "Subject: site visit schedule",
+      "top_doc": "packet_06-7a54b0d8::doc06",
+      "top_page": "p.6"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what action was asked for in the email about site visit schedule",
+      "answer": "circulate",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        6,
+        4,
+        2,
+        1,
+        3,
+        5
+      ],
+      "relevant_pages": [
+        1,
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.4990999995498,
+      "top_dense_cosine": 0.8889,
+      "top_evidence": "Subject: site visit schedule",
+      "top_doc": "packet_06-7a54b0d8::doc06",
+      "top_page": "p.6"
+    },
+    {
+      "family": "fact",
+      "query": "who sent the email about site visit schedule",
+      "answer": "lukas",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc01::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        6,
+        1,
+        5,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.508800004899967,
+      "top_dense_cosine": 0.8783,
+      "top_evidence": "Sent: earlier the same week Subject: site visit schedule",
+      "top_doc": "packet_06-7a54b0d8::doc06",
+      "top_page": "p.6"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which person sent the email about site visit schedule",
+      "answer": "lukas",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_02-a8332ebd::doc01::c001",
+        "packet_04-ffd59f7e::doc03::c001",
+        "packet_02-a8332ebd::doc02::c001",
+        "packet_06-7a54b0d8::doc01::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc01::c001",
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        6,
+        1,
+        5,
+        2
+      ],
+      "relevant_pages": [
+        1,
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 30.77649999613641,
+      "top_dense_cosine": 0.8821,
+      "top_evidence": "Sent: earlier the same week Subject: site visit schedule",
+      "top_doc": "packet_06-7a54b0d8::doc06",
+      "top_page": "p.6"
+    },
+    {
+      "family": "identifier",
+      "query": "Mon 9/19/2025 16:11 AM",
+      "answer": "Mon 9/19/2025 16:11 AM",
+      "doc_type": "Email",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc06::c001",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_03-df9903c5::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc06::c001"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        5,
+        3
+      ],
+      "relevant_pages": [
+        6
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 29.437699995469302,
+      "top_dense_cosine": 0.8231,
+      "top_evidence": "Sent: Mon 9/19/2025 16:11 AM",
+      "top_doc": "packet_06-7a54b0d8::doc06",
+      "top_page": "p.6"
+    },
+    {
+      "family": "fact",
+      "query": "what is the total amount due on invoice 2023-8040",
+      "answer": "6,463.44",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        7,
+        8,
+        1,
+        2,
+        6,
+        5
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 31.828199993469752,
+      "top_dense_cosine": 0.8756,
+      "top_evidence": "INVOICE\nPayment is due within 30 days of the invoice date, by 22 June 2025. Please transfer the total amount to IBAN NL49BANK4088095828. Quote invoice number 2023-8040 as the payment reference.",
+      "top_doc": "packet_06-7a54b0d8::doc07",
+      "top_page": "pp.7-8"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the sum owed in full on bill",
+      "answer": "6,463.44",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        5,
+        4,
+        6,
+        7,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.615400001290254,
+      "top_dense_cosine": 0.8074,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE\nFull name: | Tomas Yilmaz",
+      "top_doc": "packet_06-7a54b0d8::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "fact",
+      "query": "which bank account should invoice 2023-8040 be paid into",
+      "answer": "NL49BANK4088095828",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        7,
+        8,
+        1,
+        2,
+        6
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.095599994121585,
+      "top_dense_cosine": 0.8685,
+      "top_evidence": "INVOICE\nInvoice number: 2023-8040",
+      "top_doc": "packet_06-7a54b0d8::doc07",
+      "top_page": "pp.7-8"
+    },
+    {
+      "family": "paraphrase",
+      "query": "which account for the transfer should bill be settled into",
+      "answer": "NL49BANK4088095828",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 29.00420000514714,
+      "top_dense_cosine": 0.8446,
+      "top_evidence": "INVOICE\nBill to",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "fact",
+      "query": "what interest is charged on overdue payments for Vertex Analytics Ltd",
+      "answer": "8 percent per annum",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc07::c001",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        7,
+        8,
+        6,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.764500001561828,
+      "top_dense_cosine": 0.8813,
+      "top_evidence": "INVOICE\nLate payment Overdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.",
+      "top_doc": "packet_06-7a54b0d8::doc07",
+      "top_page": "pp.7-8"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what charge is charged on unsettled past the deadline settlements for Vertex Analytics Ltd",
+      "answer": "8 percent per annum",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_06-7a54b0d8::doc07::c001",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_01-4fb6de3f::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        8,
+        7,
+        6,
+        1,
+        2
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 26.621199998771772,
+      "top_dense_cosine": 0.8517,
+      "top_evidence": "Vertex Analytics Ltd",
+      "top_doc": "packet_04-ffd59f7e::doc05",
+      "top_page": "p.8"
+    },
+    {
+      "family": "fact",
+      "query": "how much VAT was charged on invoice 2023-8040",
+      "answer": "1,121.75",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        7,
+        8,
+        1,
+        2,
+        6,
+        5
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.298500003875233,
+      "top_dense_cosine": 0.8731,
+      "top_evidence": "INVOICE\nInvoice number: 2023-8040",
+      "top_doc": "packet_06-7a54b0d8::doc07",
+      "top_page": "pp.7-8"
+    },
+    {
+      "family": "paraphrase",
+      "query": "what is the figure for VAT was charged on bill",
+      "answer": "1,121.75",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        6,
+        7,
+        8,
+        1,
+        2,
+        5
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 25.323900001239963,
+      "top_dense_cosine": 0.8397,
+      "top_evidence": "INVOICE\nBill to",
+      "top_doc": "packet_04-ffd59f7e::doc04",
+      "top_page": "pp.6-7"
+    },
+    {
+      "family": "identifier",
+      "query": "2023-8040",
+      "answer": "2023-8040",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001",
+        "packet_01-4fb6de3f::doc02::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        7,
+        8,
+        1,
+        2,
+        5,
+        4,
+        3
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 22.62209999753395,
+      "top_dense_cosine": 0.8264,
+      "top_evidence": "INVOICE\nInvoice number: 2023-8040",
+      "top_doc": "packet_06-7a54b0d8::doc07",
+      "top_page": "pp.7-8"
+    },
+    {
+      "family": "identifier",
+      "query": "22 June 2025",
+      "answer": "22 June 2025",
+      "doc_type": "Invoice",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_04-ffd59f7e::doc04::c002",
+        "packet_01-4fb6de3f::doc01::c002",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "retrieved_pages": [
+        7,
+        8,
+        6,
+        1,
+        2,
+        3
+      ],
+      "relevant_pages": [
+        7,
+        8
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 20.583600002282765,
+      "top_dense_cosine": 0.8193,
+      "top_evidence": "INVOICE\nDue date: 22 June 2025",
+      "top_doc": "packet_06-7a54b0d8::doc07",
+      "top_page": "pp.7-8"
+    },
+    {
+      "family": "fact",
+      "query": "where did Tomas Yilmaz study and what degree was obtained",
+      "answer": "BSc Electrical Engineering",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "retrieved_pages": [
+        9,
+        3,
+        5,
+        4
+      ],
+      "relevant_pages": [
+        9
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 24.279900004330557,
+      "top_dense_cosine": 0.8685,
+      "top_evidence": "Tomas Yilmaz",
+      "top_doc": "packet_06-7a54b0d8::doc08",
+      "top_page": "p.9"
+    },
+    {
+      "family": "paraphrase",
+      "query": "in which place did Tomas Yilmaz degree and what degree was obtained",
+      "answer": "BSc Electrical Engineering",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_01-4fb6de3f::doc03::c002",
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "retrieved_pages": [
+        9,
+        3,
+        5,
+        4,
+        1
+      ],
+      "relevant_pages": [
+        9
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.641499996301718,
+      "top_dense_cosine": 0.8665,
+      "top_evidence": "Tomas Yilmaz",
+      "top_doc": "packet_06-7a54b0d8::doc08",
+      "top_page": "p.9"
+    },
+    {
+      "family": "fact",
+      "query": "how many engineers did Tomas Yilmaz lead",
+      "answer": "team of six",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_03-df9903c5::doc05::c001"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "retrieved_pages": [
+        9,
+        3,
+        5
+      ],
+      "relevant_pages": [
+        9
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 21.19779999338789,
+      "top_dense_cosine": 0.8886,
+      "top_evidence": "tomas.yilmaz@example.com | +31 6 93029548 Curriculum Vitae Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+      "top_doc": "packet_06-7a54b0d8::doc08",
+      "top_page": "p.9"
+    },
+    {
+      "family": "fact",
+      "query": "which programming languages and tools does Tomas Yilmaz list",
+      "answer": "Kubernetes",
+      "doc_type": "Resume",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc01::c002"
+      ],
+      "relevant_chunks": [
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "retrieved_pages": [
+        9,
+        3,
+        5,
+        1
+      ],
+      "relevant_pages": [
+        9
+      ],
+      "answer_recoverable": true,
+      "latency_ms": 23.34079999855021,
+      "top_dense_cosine": 0.883,
+      "top_evidence": "Tomas Yilmaz",
+      "top_doc": "packet_06-7a54b0d8::doc08",
+      "top_page": "p.9"
+    },
+    {
+      "family": "unanswerable",
+      "query": "what is the warranty period on the hydraulic press",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_03-df9903c5::doc03::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        3,
+        4,
+        5,
+        1,
+        2
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 22.930200000701007,
+      "top_dense_cosine": 0.8133,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nOption B offers the best balance of payback period and delivery risk.",
+      "top_doc": "packet_02-a8332ebd::doc03",
+      "top_page": "pp.3-5"
+    },
+    {
+      "family": "unanswerable",
+      "query": "which airline operates the Reykjavik to Osaka route",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc04::c001",
+        "packet_03-df9903c5::doc05::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_06-7a54b0d8::doc08::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        9
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 23.728200001642108,
+      "top_dense_cosine": 0.7626,
+      "top_evidence": "INTERNAL MEMORANDUM\nFrom: | Aisha Doe, Head of Operations",
+      "top_doc": "packet_03-df9903c5::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "unanswerable",
+      "query": "what dosage of amoxicillin is recommended for children",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc07::c002"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        3,
+        6,
+        7,
+        4,
+        8
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 22.62460000201827,
+      "top_dense_cosine": 0.8238,
+      "top_evidence": "Brightline Medical\n25 Havenstraat, Dublin\nTomas Yilmaz 142 Kerkstraat Warsaw\nOur reference: REF/2025/651\nDate: 21 January 2025\nDear Yilmaz, Thank you for your enquiry regarding the supply agreement. W",
+      "top_doc": "packet_06-7a54b0d8::doc03",
+      "top_page": "p.3"
+    },
+    {
+      "family": "unanswerable",
+      "query": "when does the tenancy agreement for the Lisbon office expire",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_06-7a54b0d8::doc07::c001",
+        "packet_03-df9903c5::doc02::c002",
+        "packet_04-ffd59f7e::doc04::c001",
+        "packet_06-7a54b0d8::doc03::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        8,
+        7,
+        2,
+        6,
+        3
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 22.995400002400856,
+      "top_dense_cosine": 0.8118,
+      "top_evidence": "Dear Haddad, Thank you for your enquiry regarding the supply agreement.",
+      "top_doc": "packet_04-ffd59f7e::doc05",
+      "top_page": "p.8"
+    },
+    {
+      "family": "unanswerable",
+      "query": "what is the melting point of the alloy used in the casing",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 26.606499995978083,
+      "top_dense_cosine": 0.7913,
+      "top_evidence": "APPLICATION FOR EQUIPMENT ALLOWANCE",
+      "top_doc": "packet_06-7a54b0d8::doc05",
+      "top_page": "p.5"
+    },
+    {
+      "family": "unanswerable",
+      "query": "how many goals were scored in the second half",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc05::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        9,
+        3,
+        4,
+        5,
+        8
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 24.286100000608712,
+      "top_dense_cosine": 0.7769,
+      "top_evidence": "Tomas Yilmaz\ntomas.yilmaz@example.com | +31 6 93029548\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experienc",
+      "top_doc": "packet_06-7a54b0d8::doc08",
+      "top_page": "p.9"
+    },
+    {
+      "family": "unanswerable",
+      "query": "what is the refund policy for cancelled language courses",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc04::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_06-7a54b0d8::doc07::c002",
+        "packet_05-6e46908d::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        4,
+        1,
+        2,
+        3,
+        7,
+        8,
+        5
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 22.938299996894784,
+      "top_dense_cosine": 0.8108,
+      "top_evidence": "INTERNAL MEMORANDUM\nSubject: | Revised Travel Policy",
+      "top_doc": "packet_03-df9903c5::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "unanswerable",
+      "query": "which vaccine batch was recalled in March",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc04::c001",
+        "packet_06-7a54b0d8::doc02::c001",
+        "packet_02-a8332ebd::doc04::c002",
+        "packet_06-7a54b0d8::doc03::c001",
+        "packet_03-df9903c5::doc05::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        4,
+        2,
+        6,
+        7,
+        3,
+        5
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 22.14980000280775,
+      "top_dense_cosine": 0.802,
+      "top_evidence": "INTERNAL MEMORANDUM\nThis memo sets out the changes to the revised travel policy, effective 1 March.",
+      "top_doc": "packet_03-df9903c5::doc04",
+      "top_page": "p.4"
+    },
+    {
+      "family": "unanswerable",
+      "query": "what is the maximum towing capacity of the vehicle",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_05-6e46908d::doc01::c001",
+        "packet_04-ffd59f7e::doc01::c001",
+        "packet_02-a8332ebd::doc03::c001",
+        "packet_06-7a54b0d8::doc05::c001",
+        "packet_04-ffd59f7e::doc02::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 23.272499995073304,
+      "top_dense_cosine": 0.8151,
+      "top_evidence": "Feasibility Study: Supplier Consolidation\nRising throughput has exceeded the capacity of the current layout. Three options were evaluated against cost, risk and lead time.",
+      "top_doc": "packet_05-6e46908d::doc01",
+      "top_page": "pp.1-3"
+    },
+    {
+      "family": "unanswerable",
+      "query": "who won the architecture competition for the new library",
+      "answer": "",
+      "doc_type": "",
+      "retrieved_chunks": [
+        "packet_03-df9903c5::doc05::c001",
+        "packet_06-7a54b0d8::doc08::c001",
+        "packet_01-4fb6de3f::doc02::c001",
+        "packet_04-ffd59f7e::doc05::c001",
+        "packet_03-df9903c5::doc02::c001"
+      ],
+      "relevant_chunks": [],
+      "retrieved_pages": [
+        5,
+        9,
+        3,
+        8,
+        2
+      ],
+      "relevant_pages": [],
+      "answer_recoverable": null,
+      "latency_ms": 23.58230000390904,
+      "top_dense_cosine": 0.7623,
+      "top_evidence": "Aisha Bakker\naisha.bakker@example.com | +31 6 23080096\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experienc",
+      "top_doc": "packet_03-df9903c5::doc05",
+      "top_page": "p.5"
+    }
+  ]
+}

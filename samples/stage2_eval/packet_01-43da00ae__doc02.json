@@ -1,0 +1,567 @@
+{
+  "doc_id": "packet_01-43da00ae::doc02",
+  "packet_id": "packet_01-43da00ae",
+  "doc_type": "Resume",
+  "topic": "Personal record",
+  "title": "Sofia Kim",
+  "start_page": 3,
+  "end_page": 3,
+  "metadata": {
+    "email": "sofia.kim@example.com",
+    "label": "Document B",
+    "n_pages": 1,
+    "boundary_confidence": 0.5897,
+    "type_confidence": 0.3192,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_01-43da00ae::doc02::s001",
+      "heading": "Sofia Kim",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3,
+      "blocks": [
+        {
+          "block_id": "packet_01-43da00ae::doc02::p3_002",
+          "block_type": "paragraph",
+          "text": "sofia.kim@example.com | +31 6 61233125",
+          "page": 3,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.12090278394294507,
+            0.40491171444163604,
+            0.13358461013948075
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": [
+        {
+          "section_id": "packet_01-43da00ae::doc02::s002",
+          "heading": "Curriculum Vitae",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "blocks": [
+            {
+              "block_id": "packet_01-43da00ae::doc02::p3_004",
+              "block_type": "paragraph",
+              "text": "Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.1841476902817235,
+                0.6691028370576746,
+                0.21984971171677714
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_01-43da00ae::doc02::s003",
+          "heading": "Work Experience",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "blocks": [],
+          "children": [
+            {
+              "section_id": "packet_01-43da00ae::doc02::s004",
+              "heading": "Senior Engineer, Harbour Freight Co, 2019-2025",
+              "level": 4,
+              "page_start": 3,
+              "page_end": 3,
+              "blocks": [
+                {
+                  "block_id": "packet_01-43da00ae::doc02::p3_007",
+                  "block_type": "list_item",
+                  "text": "Led a team of six engineers on a document ingestion platform.",
+                  "page": 3,
+                  "level": 0,
+                  "bbox": [
+                    0.11764705882352941,
+                    0.2933712583599668,
+                    0.5790194841771344,
+                    0.3074621335424558
+                  ],
+                  "rows": null,
+                  "key": null,
+                  "value": null,
+                  "marker": "-",
+                  "confidence": 1.0
+                },
+                {
+                  "block_id": "packet_01-43da00ae::doc02::p3_008",
+                  "block_type": "list_item",
+                  "text": "Reduced end-to-end processing latency by 60 percent.",
+                  "page": 3,
+                  "level": 0,
+                  "bbox": [
+                    0.11764705882352941,
+                    0.3116793391680477,
+                    0.5245261098824295,
+                    0.32577021435053666
+                  ],
+                  "rows": null,
+                  "key": null,
+                  "value": null,
+                  "marker": "-",
+                  "confidence": 1.0
+                }
+              ],
+              "children": []
+            },
+            {
+              "section_id": "packet_01-43da00ae::doc02::s005",
+              "heading": "Software Engineer, Kestrel Energy, 2014-2019",
+              "level": 4,
+              "page_start": 3,
+              "page_end": 3,
+              "blocks": [
+                {
+                  "block_id": "packet_01-43da00ae::doc02::p3_010",
+                  "block_type": "list_item",
+                  "text": "Built the OCR quality monitoring pipeline.",
+                  "page": 3,
+                  "level": 0,
+                  "bbox": [
+                    0.11764705882352941,
+                    0.3501893631135574,
+                    0.42549018610536665,
+                    0.36428027682834196
+                  ],
+                  "rows": null,
+                  "key": null,
+                  "value": null,
+                  "marker": "-",
+                  "confidence": 1.0
+                },
+                {
+                  "block_id": "packet_01-43da00ae::doc02::p3_011",
+                  "block_type": "list_item",
+                  "text": "Migrated the search index from Solr to a vector store.",
+                  "page": 3,
+                  "level": 0,
+                  "bbox": [
+                    0.11764705882352941,
+                    0.3684974824539339,
+                    0.5126797046536714,
+                    0.38258835763642285
+                  ],
+                  "rows": null,
+                  "key": null,
+                  "value": null,
+                  "marker": "-",
+                  "confidence": 1.0
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "section_id": "packet_01-43da00ae::doc02::s006",
+          "heading": "Education",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "blocks": [
+            {
+              "block_id": "packet_01-43da00ae::doc02::p3_013",
+              "block_type": "paragraph",
+              "text": "BSc Electrical Engineering, Delft University of Technology, 2014",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.43326391354955807,
+                0.6281045153250102,
+                0.4487639147825916
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_01-43da00ae::doc02::s007",
+          "heading": "Skills",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "blocks": [
+            {
+              "block_id": "packet_01-43da00ae::doc02::p3_015",
+              "block_type": "list_item",
+              "text": "Go, Kubernetes, PostgreSQL",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.502209595959596,
+                0.34016338672513274,
+                0.5163004711420849
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": "-",
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_01-43da00ae::doc02::p3_016",
+              "block_type": "list_item",
+              "text": "distributed systems, Terraform",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.5205176767676767,
+                0.34826797285890265,
+                0.5346085519501658
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": "-",
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_001",
+      "block_type": "title",
+      "text": "Sofia Kim",
+      "page": 3,
+      "level": 1,
+      "bbox": [
+        0.11764705882352941,
+        0.06577023592862219,
+        0.28343791587679995,
+        0.09677023839468912
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_002",
+      "block_type": "paragraph",
+      "text": "sofia.kim@example.com | +31 6 61233125",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.12090278394294507,
+        0.40491171444163604,
+        0.13358461013948075
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_003",
+      "block_type": "heading",
+      "text": "Curriculum Vitae",
+      "page": 3,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.15294824465356693,
+        0.28762415966956445,
+        0.17126642092309818
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_004",
+      "block_type": "paragraph",
+      "text": "Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.1841476902817235,
+        0.6691028370576746,
+        0.21984971171677714
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_005",
+      "block_type": "heading",
+      "text": "Work Experience",
+      "page": 3,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.23500631313131315,
+        0.3165196188135085,
+        0.2561426644373421
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_006",
+      "block_type": "heading",
+      "text": "Senior Engineer, Harbour Freight Co, 2019-2025",
+      "page": 3,
+      "level": 4,
+      "bbox": [
+        0.11764705882352941,
+        0.27215275619969226,
+        0.5261747572157118,
+        0.28765275743272567
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_007",
+      "block_type": "list_item",
+      "text": "Led a team of six engineers on a document ingestion platform.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.2933712583599668,
+        0.5790194841771344,
+        0.3074621335424558
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_008",
+      "block_type": "list_item",
+      "text": "Reduced end-to-end processing latency by 60 percent.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3116793391680477,
+        0.5245261098824295,
+        0.32577021435053666
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_009",
+      "block_type": "heading",
+      "text": "Software Engineer, Kestrel Energy, 2014-2019",
+      "page": 3,
+      "level": 4,
+      "bbox": [
+        0.11764705882352941,
+        0.3288447062174479,
+        0.5082368539049734,
+        0.3443447074504814
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_010",
+      "block_type": "list_item",
+      "text": "Built the OCR quality monitoring pipeline.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3501893631135574,
+        0.42549018610536665,
+        0.36428027682834196
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_011",
+      "block_type": "list_item",
+      "text": "Migrated the search index from Solr to a vector store.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3684974824539339,
+        0.5126797046536714,
+        0.38258835763642285
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_012",
+      "block_type": "heading",
+      "text": "Education",
+      "page": 3,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.3962436637493095,
+        0.23612746693729575,
+        0.4173800535876342
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_013",
+      "block_type": "paragraph",
+      "text": "BSc Electrical Engineering, Delft University of Technology, 2014",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.43326391354955807,
+        0.6281045153250102,
+        0.4487639147825916
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_014",
+      "block_type": "heading",
+      "text": "Skills",
+      "page": 3,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.46404670946525806,
+        0.18169118843826593,
+        0.4851830993035827
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_015",
+      "block_type": "list_item",
+      "text": "Go, Kubernetes, PostgreSQL",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.502209595959596,
+        0.34016338672513274,
+        0.5163004711420849
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc02::p3_016",
+      "block_type": "list_item",
+      "text": "distributed systems, Terraform",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.5205176767676767,
+        0.34826797285890265,
+        0.5346085519501658
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_01-43da00ae::doc02::c001",
+      "packet_id": "packet_01-43da00ae",
+      "doc_id": "packet_01-43da00ae::doc02",
+      "doc_type": "Resume",
+      "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform",
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "Sofia Kim"
+      ],
+      "block_types": [
+        "heading",
+        "list_item",
+        "paragraph"
+      ],
+      "n_chars": 652,
+      "n_tokens": 93,
+      "order": 1
+    }
+  ]
+}

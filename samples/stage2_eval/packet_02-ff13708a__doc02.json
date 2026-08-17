@@ -1,0 +1,730 @@
+{
+  "doc_id": "packet_02-ff13708a::doc02",
+  "packet_id": "packet_02-ff13708a",
+  "doc_type": "Invoice",
+  "topic": "Financial",
+  "title": "INVOICE",
+  "start_page": 3,
+  "end_page": 4,
+  "metadata": {
+    "kv_invoice_number": "2024-2454",
+    "kv_invoice_date": "14 January 2025",
+    "kv_due_date": "16 October 2025",
+    "kv_customer_reference": "PO-64230",
+    "kv_attn": "Lukas Kim",
+    "invoice_number": "2024-2454",
+    "total_amount": "2,304.51",
+    "vat_amount": "399.96",
+    "iban": "NL29BANK2348693827",
+    "due_date": "16 October 2025",
+    "document_number": "PO-64230",
+    "first_date_mentioned": "14 January 2025",
+    "label": "Document B",
+    "n_pages": 2,
+    "boundary_confidence": 0.6455,
+    "type_confidence": 0.5545,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_02-ff13708a::doc02::s001",
+      "heading": "Harbour Freight Co",
+      "level": 2,
+      "page_start": 3,
+      "page_end": 3,
+      "blocks": [
+        {
+          "block_id": "packet_02-ff13708a::doc02::p3_002",
+          "block_type": "paragraph",
+          "text": "130 Industrieweg, Lisbon",
+          "page": 3,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.10991792004517831,
+            0.2811323677013123,
+            0.12259974624171399
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": []
+    },
+    {
+      "section_id": "packet_02-ff13708a::doc02::s002",
+      "heading": "INVOICE",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 4,
+      "blocks": [
+        {
+          "block_id": "packet_02-ff13708a::doc02::p3_004",
+          "block_type": "key_value",
+          "text": "Invoice number: 2024-2454",
+          "page": 3,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.19096590292574178,
+            0.3364427853253932,
+            0.2064659041587753
+          ],
+          "rows": null,
+          "key": "Invoice number",
+          "value": "2024-2454",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc02::p3_005",
+          "block_type": "key_value",
+          "text": "Invoice date: 14 January 2025",
+          "page": 3,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.211167923127762,
+            0.3584427677727992,
+            0.22666792436079541
+          ],
+          "rows": null,
+          "key": "Invoice date",
+          "value": "14 January 2025",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc02::p3_006",
+          "block_type": "key_value",
+          "text": "Due date: 16 October 2025",
+          "page": 3,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.23136994332978222,
+            0.3344656501720154,
+            0.24686994456281564
+          ],
+          "rows": null,
+          "key": "Due date",
+          "value": "16 October 2025",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_02-ff13708a::doc02::p3_007",
+          "block_type": "key_value",
+          "text": "Customer reference: PO-64230",
+          "page": 3,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.25144565466678503,
+            0.3683823230219822,
+            0.26694565589981845
+          ],
+          "rows": null,
+          "key": "Customer reference",
+          "value": "PO-64230",
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": [
+        {
+          "section_id": "packet_02-ff13708a::doc02::s003",
+          "heading": "Bill to",
+          "level": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "blocks": [
+            {
+              "block_id": "packet_02-ff13708a::doc02::p3_009",
+              "block_type": "paragraph",
+              "text": "Kestrel Energy",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.3080113728841146,
+                0.23551960864098243,
+                0.32351137411714803
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_02-ff13708a::doc02::p3_010",
+              "block_type": "key_value",
+              "text": "Attn: Lukas Kim",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.32821339308613473,
+                0.24351795670253779,
+                0.34371339431916825
+              ],
+              "rows": null,
+              "key": "Attn",
+              "value": "Lukas Kim",
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_02-ff13708a::doc02::s004",
+          "heading": "Line items",
+          "level": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "blocks": [
+            {
+              "block_id": "packet_02-ff13708a::doc02::p3_012",
+              "block_type": "table",
+              "text": "Description | Qty | Unit price | Amount\nConsulting services | 4 | 177.07 | 708.28\nOn-site installation | 1 | 212.75 | 212.75\nAnnual support licence | 1 | 983.52 | 983.52\nSubtotal | 1,904.55\nVAT 21% | 399.96\nTotal due EUR | 2,304.51",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.3960227580985638,
+                0.8479084688074449,
+                0.5490025221699416
+              ],
+              "rows": [
+                [
+                  "Description",
+                  "Qty",
+                  "Unit price",
+                  "Amount"
+                ],
+                [
+                  "Consulting services",
+                  "4",
+                  "177.07",
+                  "708.28"
+                ],
+                [
+                  "On-site installation",
+                  "1",
+                  "212.75",
+                  "212.75"
+                ],
+                [
+                  "Annual support licence",
+                  "1",
+                  "983.52",
+                  "983.52"
+                ],
+                [
+                  "Subtotal",
+                  "",
+                  "",
+                  "1,904.55"
+                ],
+                [
+                  "VAT 21%",
+                  "",
+                  "",
+                  "399.96"
+                ],
+                [
+                  "Total due EUR",
+                  "",
+                  "",
+                  "2,304.51"
+                ]
+              ],
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 0.8
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_02-ff13708a::doc02::s005",
+          "heading": "Payment terms",
+          "level": 3,
+          "page_start": 4,
+          "page_end": 4,
+          "blocks": [
+            {
+              "block_id": "packet_02-ff13708a::doc02::p4_002",
+              "block_type": "paragraph",
+              "text": "Payment is due within 30 days of the invoice date, by 16 October 2025. Please transfer the total amount to IBAN NL29BANK2348693827. Quote invoice number 2024-2454 as the payment reference.",
+              "page": 4,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.10902142765546086,
+                0.6841291041156046,
+                0.16479923749210856
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_02-ff13708a::doc02::s006",
+          "heading": "Late payment",
+          "level": 3,
+          "page_start": 4,
+          "page_end": 4,
+          "blocks": [
+            {
+              "block_id": "packet_02-ff13708a::doc02::p4_004",
+              "block_type": "paragraph",
+              "text": "Overdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.",
+              "page": 4,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.2128093218562579,
+                0.6531241423164318,
+                0.24838511149088538
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_02-ff13708a::doc02::p4_005",
+              "block_type": "paragraph",
+              "text": "Page 2 of 2",
+              "page": 4,
+              "level": 0,
+              "bbox": [
+                0.4411764705882353,
+                0.28681822497435294,
+                0.5080391877616932,
+                0.2980909251203441
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_001",
+      "block_type": "heading",
+      "text": "Harbour Freight Co",
+      "page": 3,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.07262628728693177,
+        0.35730720968807445,
+        0.09517168757891414
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_002",
+      "block_type": "paragraph",
+      "text": "130 Industrieweg, Lisbon",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.10991792004517831,
+        0.2811323677013123,
+        0.12259974624171399
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_003",
+      "block_type": "title",
+      "text": "INVOICE",
+      "page": 3,
+      "level": 1,
+      "bbox": [
+        0.11764705882352941,
+        0.13648994522865376,
+        0.25202612783394607,
+        0.1646716955936316
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_004",
+      "block_type": "key_value",
+      "text": "Invoice number: 2024-2454",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.19096590292574178,
+        0.3364427853253932,
+        0.2064659041587753
+      ],
+      "rows": null,
+      "key": "Invoice number",
+      "value": "2024-2454",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_005",
+      "block_type": "key_value",
+      "text": "Invoice date: 14 January 2025",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.211167923127762,
+        0.3584427677727992,
+        0.22666792436079541
+      ],
+      "rows": null,
+      "key": "Invoice date",
+      "value": "14 January 2025",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_006",
+      "block_type": "key_value",
+      "text": "Due date: 16 October 2025",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.23136994332978222,
+        0.3344656501720154,
+        0.24686994456281564
+      ],
+      "rows": null,
+      "key": "Due date",
+      "value": "16 October 2025",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_007",
+      "block_type": "key_value",
+      "text": "Customer reference: PO-64230",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.25144565466678503,
+        0.3683823230219822,
+        0.26694565589981845
+      ],
+      "rows": null,
+      "key": "Customer reference",
+      "value": "PO-64230",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_008",
+      "block_type": "heading",
+      "text": "Bill to",
+      "page": 3,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.281988587042298,
+        0.17665687261843213,
+        0.30030676331182926
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_009",
+      "block_type": "paragraph",
+      "text": "Kestrel Energy",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3080113728841146,
+        0.23551960864098243,
+        0.32351137411714803
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_010",
+      "block_type": "key_value",
+      "text": "Attn: Lukas Kim",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.32821339308613473,
+        0.24351795670253779,
+        0.34371339431916825
+      ],
+      "rows": null,
+      "key": "Attn",
+      "value": "Lukas Kim",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_011",
+      "block_type": "heading",
+      "text": "Line items",
+      "page": 3,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.3636805216471354,
+        0.2227091571084814,
+        0.3819987364489623
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p3_012",
+      "block_type": "table",
+      "text": "Description | Qty | Unit price | Amount\nConsulting services | 4 | 177.07 | 708.28\nOn-site installation | 1 | 212.75 | 212.75\nAnnual support licence | 1 | 983.52 | 983.52\nSubtotal | 1,904.55\nVAT 21% | 399.96\nTotal due EUR | 2,304.51",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3960227580985638,
+        0.8479084688074449,
+        0.5490025221699416
+      ],
+      "rows": [
+        [
+          "Description",
+          "Qty",
+          "Unit price",
+          "Amount"
+        ],
+        [
+          "Consulting services",
+          "4",
+          "177.07",
+          "708.28"
+        ],
+        [
+          "On-site installation",
+          "1",
+          "212.75",
+          "212.75"
+        ],
+        [
+          "Annual support licence",
+          "1",
+          "983.52",
+          "983.52"
+        ],
+        [
+          "Subtotal",
+          "",
+          "",
+          "1,904.55"
+        ],
+        [
+          "VAT 21%",
+          "",
+          "",
+          "399.96"
+        ],
+        [
+          "Total due EUR",
+          "",
+          "",
+          "2,304.51"
+        ]
+      ],
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 0.8
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p4_001",
+      "block_type": "heading",
+      "text": "Payment terms",
+      "page": 4,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.07491163773970166,
+        0.2816437864615247,
+        0.0946388629951862
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p4_002",
+      "block_type": "paragraph",
+      "text": "Payment is due within 30 days of the invoice date, by 16 October 2025. Please transfer the total amount to IBAN NL29BANK2348693827. Quote invoice number 2024-2454 as the payment reference.",
+      "page": 4,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.10902142765546086,
+        0.6841291041156046,
+        0.16479923749210856
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p4_003",
+      "block_type": "heading",
+      "text": "Late payment",
+      "page": 4,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.1786995319404987,
+        0.26510458054885366,
+        0.19842675719598324
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p4_004",
+      "block_type": "paragraph",
+      "text": "Overdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.",
+      "page": 4,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.2128093218562579,
+        0.6531241423164318,
+        0.24838511149088538
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_02-ff13708a::doc02::p4_005",
+      "block_type": "paragraph",
+      "text": "Page 2 of 2",
+      "page": 4,
+      "level": 0,
+      "bbox": [
+        0.4411764705882353,
+        0.28681822497435294,
+        0.5080391877616932,
+        0.2980909251203441
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_02-ff13708a::doc02::c001",
+      "packet_id": "packet_02-ff13708a",
+      "doc_id": "packet_02-ff13708a::doc02",
+      "doc_type": "Invoice",
+      "text": "Harbour Freight Co\n130 Industrieweg, Lisbon",
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "Harbour Freight Co"
+      ],
+      "block_types": [
+        "heading",
+        "paragraph"
+      ],
+      "n_chars": 43,
+      "n_tokens": 6,
+      "order": 1
+    },
+    {
+      "chunk_id": "packet_02-ff13708a::doc02::c002",
+      "packet_id": "packet_02-ff13708a",
+      "doc_id": "packet_02-ff13708a::doc02",
+      "doc_type": "Invoice",
+      "text": "INVOICE\nInvoice number: 2024-2454\nInvoice date: 14 January 2025\nDue date: 16 October 2025\nCustomer reference: PO-64230\nBill to\nKestrel Energy\nAttn: Lukas Kim\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 4 | 177.07 | 708.28\nOn-site installation | 1 | 212.75 | 212.75\nAnnual support licence | 1 | 983.52 | 983.52\nSubtotal | 1,904.55\nVAT 21% | 399.96\nTotal due EUR | 2,304.51\nPayment terms\nPayment is due within 30 days of the invoice date, by 16 October 2025. Please transfer the total amount to IBAN NL29BANK2348693827. Quote invoice number 2024-2454 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2",
+      "pages": [
+        3,
+        4
+      ],
+      "heading_path": [
+        "INVOICE"
+      ],
+      "block_types": [
+        "heading",
+        "key_value",
+        "paragraph",
+        "table"
+      ],
+      "n_chars": 756,
+      "n_tokens": 130,
+      "order": 2
+    }
+  ]
+}

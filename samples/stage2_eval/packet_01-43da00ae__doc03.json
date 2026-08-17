@@ -1,0 +1,331 @@
+{
+  "doc_id": "packet_01-43da00ae::doc03",
+  "packet_id": "packet_01-43da00ae",
+  "doc_type": "Passport",
+  "topic": "Personal record",
+  "title": "PASSPORT / PASPOORT",
+  "start_page": 4,
+  "end_page": 4,
+  "metadata": {
+    "document_number": "NZ2430477",
+    "date_of_birth": "09 MAR 1994",
+    "expiry_date": "24 JUN 2033",
+    "nationality": "Netherlands",
+    "first_date_mentioned": "09 MAR 1994",
+    "label": "Document C",
+    "n_pages": 1,
+    "boundary_confidence": 0.5897,
+    "type_confidence": 0.6096,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_01-43da00ae::doc03::s001",
+      "heading": "KINGDOM OF THE NETHERLANDS",
+      "level": 2,
+      "page_start": 4,
+      "page_end": 4,
+      "blocks": [
+        {
+          "block_id": "packet_01-43da00ae::doc03::p4_002",
+          "block_type": "paragraph",
+          "text": "KONINKRIJK DER NEDERLANDEN",
+          "page": 4,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.10334600583471432,
+            0.38274510701497394,
+            0.11743688101720329
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": []
+    },
+    {
+      "section_id": "packet_01-43da00ae::doc03::s002",
+      "heading": "PASSPORT / PASPOORT",
+      "level": 1,
+      "page_start": 4,
+      "page_end": 4,
+      "blocks": [
+        {
+          "block_id": "packet_01-43da00ae::doc03::p4_004",
+          "block_type": "table",
+          "text": "Type / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+          "page": 4,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.18743688409978698,
+            0.6464051888659109,
+            0.4098610926156092
+          ],
+          "rows": [
+            [
+              "Type / Type",
+              "P"
+            ],
+            [
+              "Code / Code",
+              "NLD"
+            ],
+            [
+              "Passport No. / Documentnummer",
+              "NZ2430477"
+            ],
+            [
+              "Surname / Achternaam",
+              "ROSSI"
+            ],
+            [
+              "Given names / Voornamen",
+              "DANIEL"
+            ],
+            [
+              "Nationality / Nationaliteit",
+              "Netherlands"
+            ],
+            [
+              "Date of birth / Geboortedatum",
+              "09 MAR 1994"
+            ],
+            [
+              "Sex / Geslacht",
+              "M"
+            ],
+            [
+              "Place of birth / Geboorteplaats",
+              "AMSTERDAM"
+            ],
+            [
+              "Date of issue / Datum van afgifte",
+              "12 JUN 2021"
+            ],
+            [
+              "Date of expiry / Geldig tot",
+              "24 JUN 2033"
+            ],
+            [
+              "Authority / Autoriteit",
+              "Burgemeester van Amsterdam"
+            ]
+          ],
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 0.8
+        }
+      ],
+      "children": []
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_01-43da00ae::doc03::p4_001",
+      "block_type": "heading",
+      "text": "KINGDOM OF THE NETHERLANDS",
+      "page": 4,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.07605427443379098,
+        0.4704950868693832,
+        0.09437245070332223
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc03::p4_002",
+      "block_type": "paragraph",
+      "text": "KONINKRIJK DER NEDERLANDEN",
+      "page": 4,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.10334600583471432,
+        0.38274510701497394,
+        0.11743688101720329
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc03::p4_003",
+      "block_type": "title",
+      "text": "PASSPORT / PASPOORT",
+      "page": 4,
+      "level": 1,
+      "bbox": [
+        0.11764705882352941,
+        0.13271470503373584,
+        0.46902934554355596,
+        0.15807828036221594
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc03::p4_004",
+      "block_type": "table",
+      "text": "Type / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+      "page": 4,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.18743688409978698,
+        0.6464051888659109,
+        0.4098610926156092
+      ],
+      "rows": [
+        [
+          "Type / Type",
+          "P"
+        ],
+        [
+          "Code / Code",
+          "NLD"
+        ],
+        [
+          "Passport No. / Documentnummer",
+          "NZ2430477"
+        ],
+        [
+          "Surname / Achternaam",
+          "ROSSI"
+        ],
+        [
+          "Given names / Voornamen",
+          "DANIEL"
+        ],
+        [
+          "Nationality / Nationaliteit",
+          "Netherlands"
+        ],
+        [
+          "Date of birth / Geboortedatum",
+          "09 MAR 1994"
+        ],
+        [
+          "Sex / Geslacht",
+          "M"
+        ],
+        [
+          "Place of birth / Geboorteplaats",
+          "AMSTERDAM"
+        ],
+        [
+          "Date of issue / Datum van afgifte",
+          "12 JUN 2021"
+        ],
+        [
+          "Date of expiry / Geldig tot",
+          "24 JUN 2033"
+        ],
+        [
+          "Authority / Autoriteit",
+          "Burgemeester van Amsterdam"
+        ]
+      ],
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 0.8
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc03::p4_005",
+      "block_type": "machine_readable",
+      "text": "P<NLDROSSI<<DANIEL<<<<<<<<<<<<",
+      "page": 4,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.4358207240249171,
+        0.4117647058823529,
+        0.4501136240333018
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc03::p4_006",
+      "block_type": "machine_readable",
+      "text": "NZ24304771NLD09MAR1994<<<<<<<<<<<<<<02",
+      "page": 4,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.454128804832998,
+        0.49019607843137253,
+        0.46842170484138257
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_01-43da00ae::doc03::c001",
+      "packet_id": "packet_01-43da00ae",
+      "doc_id": "packet_01-43da00ae::doc03",
+      "doc_type": "Passport",
+      "text": "KINGDOM OF THE NETHERLANDS\nKONINKRIJK DER NEDERLANDEN",
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "KINGDOM OF THE NETHERLANDS"
+      ],
+      "block_types": [
+        "heading",
+        "paragraph"
+      ],
+      "n_chars": 53,
+      "n_tokens": 7,
+      "order": 1
+    },
+    {
+      "chunk_id": "packet_01-43da00ae::doc03::c002",
+      "packet_id": "packet_01-43da00ae",
+      "doc_id": "packet_01-43da00ae::doc03",
+      "doc_type": "Passport",
+      "text": "PASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "PASSPORT / PASPOORT"
+      ],
+      "block_types": [
+        "heading",
+        "table"
+      ],
+      "n_chars": 448,
+      "n_tokens": 84,
+      "order": 2
+    }
+  ]
+}

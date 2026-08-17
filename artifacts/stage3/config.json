@@ -1,0 +1,10 @@
+{
+  "dense_weight": 0.4,
+  "fusion": "norm",
+  "span_mode": "lexical",
+  "no_answer_cosine": 0.8246,
+  "_encoder": "intfloat/multilingual-e5-small",
+  "fitted_on": "data/synthetic/dev",
+  "no_answer_tpr": 0.7975,
+  "no_answer_fpr": 0.0
+}

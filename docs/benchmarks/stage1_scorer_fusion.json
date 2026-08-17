@@ -1,0 +1,80 @@
+{
+  "synthetic_dev": {
+    "gbm": {
+      "segment_f1": 0.6925,
+      "boundary_f1": 0.875
+    },
+    "cascade": {
+      "segment_f1": 1.0,
+      "boundary_f1": 1.0
+    },
+    "max": {
+      "segment_f1": 0.9445,
+      "boundary_f1": 0.9811
+    },
+    "logit_mean": {
+      "segment_f1": 1.0,
+      "boundary_f1": 1.0
+    },
+    "cascade_override": {
+      "segment_f1": 0.748,
+      "boundary_f1": 0.8936
+    }
+  },
+  "openpss_subsample": {
+    "gbm": {
+      "segment_f1": 0.3147,
+      "boundary_f1": 0.7235
+    },
+    "cascade": {
+      "segment_f1": 0.1296,
+      "boundary_f1": 0.5031
+    },
+    "max": {
+      "segment_f1": 0.1817,
+      "boundary_f1": 0.6063
+    },
+    "logit_mean": {
+      "segment_f1": 0.2135,
+      "boundary_f1": 0.6372
+    },
+    "cascade_override": {
+      "segment_f1": 0.3147,
+      "boundary_f1": 0.7235
+    }
+  },
+  "openpss_streams": 6,
+  "emb_max_chars": 512,
+  "ranked_by_harmonic_mean": [
+    {
+      "strategy": "cascade_override",
+      "harmonic_mean": 0.7996,
+      "synthetic_boundary_f1": 0.8936,
+      "openpss_boundary_f1": 0.7235
+    },
+    {
+      "strategy": "gbm",
+      "harmonic_mean": 0.7921,
+      "synthetic_boundary_f1": 0.875,
+      "openpss_boundary_f1": 0.7235
+    },
+    {
+      "strategy": "logit_mean",
+      "harmonic_mean": 0.7784,
+      "synthetic_boundary_f1": 1.0,
+      "openpss_boundary_f1": 0.6372
+    },
+    {
+      "strategy": "max",
+      "harmonic_mean": 0.7495,
+      "synthetic_boundary_f1": 0.9811,
+      "openpss_boundary_f1": 0.6063
+    },
+    {
+      "strategy": "cascade",
+      "harmonic_mean": 0.6694,
+      "synthetic_boundary_f1": 1.0,
+      "openpss_boundary_f1": 0.5031
+    }
+  ]
+}

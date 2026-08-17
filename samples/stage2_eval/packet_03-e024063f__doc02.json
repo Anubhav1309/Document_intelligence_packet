@@ -1,0 +1,567 @@
+{
+  "doc_id": "packet_03-e024063f::doc02",
+  "packet_id": "packet_03-e024063f",
+  "doc_type": "Unknown",
+  "topic": "Technical",
+  "title": "Lukas Bakker",
+  "start_page": 2,
+  "end_page": 2,
+  "metadata": {
+    "email": "lukas.bakker@example.com",
+    "label": "Document B",
+    "n_pages": 1,
+    "boundary_confidence": 0.6638,
+    "type_confidence": 0.2497,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_03-e024063f::doc02::s001",
+      "heading": "Lukas Bakker",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 2,
+      "blocks": [
+        {
+          "block_id": "packet_03-e024063f::doc02::p2_002",
+          "block_type": "paragraph",
+          "text": "lukas.bakker@example.com | +31 6 83314376",
+          "page": 2,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.12090278394294507,
+            0.429441115435432,
+            0.13358461013948075
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": [
+        {
+          "section_id": "packet_03-e024063f::doc02::s002",
+          "heading": "Curriculum Vitae",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "blocks": [
+            {
+              "block_id": "packet_03-e024063f::doc02::p2_004",
+              "block_type": "paragraph",
+              "text": "Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.1841476902817235,
+                0.6691028370576746,
+                0.21984971171677714
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_03-e024063f::doc02::s003",
+          "heading": "Work Experience",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "blocks": [],
+          "children": [
+            {
+              "section_id": "packet_03-e024063f::doc02::s004",
+              "heading": "Senior Engineer, Kestrel Energy, 2019-2025",
+              "level": 4,
+              "page_start": 2,
+              "page_end": 2,
+              "blocks": [
+                {
+                  "block_id": "packet_03-e024063f::doc02::p2_007",
+                  "block_type": "list_item",
+                  "text": "Led a team of six engineers on a document ingestion platform.",
+                  "page": 2,
+                  "level": 0,
+                  "bbox": [
+                    0.11764705882352941,
+                    0.2933712583599668,
+                    0.5790194841771344,
+                    0.3074621335424558
+                  ],
+                  "rows": null,
+                  "key": null,
+                  "value": null,
+                  "marker": "-",
+                  "confidence": 1.0
+                },
+                {
+                  "block_id": "packet_03-e024063f::doc02::p2_008",
+                  "block_type": "list_item",
+                  "text": "Reduced end-to-end processing latency by 60 percent.",
+                  "page": 2,
+                  "level": 0,
+                  "bbox": [
+                    0.11764705882352941,
+                    0.3116793391680477,
+                    0.5245261098824295,
+                    0.32577021435053666
+                  ],
+                  "rows": null,
+                  "key": null,
+                  "value": null,
+                  "marker": "-",
+                  "confidence": 1.0
+                }
+              ],
+              "children": []
+            },
+            {
+              "section_id": "packet_03-e024063f::doc02::s005",
+              "heading": "Software Engineer, Brightline Medical, 2013-2019",
+              "level": 4,
+              "page_start": 2,
+              "page_end": 2,
+              "blocks": [
+                {
+                  "block_id": "packet_03-e024063f::doc02::p2_010",
+                  "block_type": "list_item",
+                  "text": "Built the OCR quality monitoring pipeline.",
+                  "page": 2,
+                  "level": 0,
+                  "bbox": [
+                    0.11764705882352941,
+                    0.3501893631135574,
+                    0.42549018610536665,
+                    0.36428027682834196
+                  ],
+                  "rows": null,
+                  "key": null,
+                  "value": null,
+                  "marker": "-",
+                  "confidence": 1.0
+                },
+                {
+                  "block_id": "packet_03-e024063f::doc02::p2_011",
+                  "block_type": "list_item",
+                  "text": "Migrated the search index from Solr to a vector store.",
+                  "page": 2,
+                  "level": 0,
+                  "bbox": [
+                    0.11764705882352941,
+                    0.3684974824539339,
+                    0.5126797046536714,
+                    0.38258835763642285
+                  ],
+                  "rows": null,
+                  "key": null,
+                  "value": null,
+                  "marker": "-",
+                  "confidence": 1.0
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "section_id": "packet_03-e024063f::doc02::s006",
+          "heading": "Education",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "blocks": [
+            {
+              "block_id": "packet_03-e024063f::doc02::p2_013",
+              "block_type": "paragraph",
+              "text": "MSc Applied Mathematics, TU Munich, 2013",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.43326391354955807,
+                0.4722531885882608,
+                0.4487639147825916
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_03-e024063f::doc02::s007",
+          "heading": "Skills",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "blocks": [
+            {
+              "block_id": "packet_03-e024063f::doc02::p2_015",
+              "block_type": "list_item",
+              "text": "signal processing, Go, distributed systems",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.502209595959596,
+                0.4336600708805658,
+                0.5163004711420849
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": "-",
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_03-e024063f::doc02::p2_016",
+              "block_type": "list_item",
+              "text": "Terraform, PostgreSQL",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.5205176767676767,
+                0.297434613595601,
+                0.5346085519501658
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": "-",
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_001",
+      "block_type": "title",
+      "text": "Lukas Bakker",
+      "page": 2,
+      "level": 1,
+      "bbox": [
+        0.11764705882352941,
+        0.06577023592862219,
+        0.35188236111908955,
+        0.09677023839468912
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_002",
+      "block_type": "paragraph",
+      "text": "lukas.bakker@example.com | +31 6 83314376",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.12090278394294507,
+        0.429441115435432,
+        0.13358461013948075
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_003",
+      "block_type": "heading",
+      "text": "Curriculum Vitae",
+      "page": 2,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.15294824465356693,
+        0.28762415966956445,
+        0.17126642092309818
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_004",
+      "block_type": "paragraph",
+      "text": "Backend and machine-learning engineer with ten years of experience building document processing systems at scale.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.1841476902817235,
+        0.6691028370576746,
+        0.21984971171677714
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_005",
+      "block_type": "heading",
+      "text": "Work Experience",
+      "page": 2,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.23500631313131315,
+        0.3165196188135085,
+        0.2561426644373421
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_006",
+      "block_type": "heading",
+      "text": "Senior Engineer, Kestrel Energy, 2019-2025",
+      "page": 2,
+      "level": 4,
+      "bbox": [
+        0.11764705882352941,
+        0.27215275619969226,
+        0.4882678860932394,
+        0.28765275743272567
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_007",
+      "block_type": "list_item",
+      "text": "Led a team of six engineers on a document ingestion platform.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.2933712583599668,
+        0.5790194841771344,
+        0.3074621335424558
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_008",
+      "block_type": "list_item",
+      "text": "Reduced end-to-end processing latency by 60 percent.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3116793391680477,
+        0.5245261098824295,
+        0.32577021435053666
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_009",
+      "block_type": "heading",
+      "text": "Software Engineer, Brightline Medical, 2013-2019",
+      "page": 2,
+      "level": 4,
+      "bbox": [
+        0.11764705882352941,
+        0.3288447062174479,
+        0.5361861185310712,
+        0.3443447074504814
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_010",
+      "block_type": "list_item",
+      "text": "Built the OCR quality monitoring pipeline.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3501893631135574,
+        0.42549018610536665,
+        0.36428027682834196
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_011",
+      "block_type": "list_item",
+      "text": "Migrated the search index from Solr to a vector store.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3684974824539339,
+        0.5126797046536714,
+        0.38258835763642285
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_012",
+      "block_type": "heading",
+      "text": "Education",
+      "page": 2,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.3962436637493095,
+        0.23612746693729575,
+        0.4173800535876342
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_013",
+      "block_type": "paragraph",
+      "text": "MSc Applied Mathematics, TU Munich, 2013",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.43326391354955807,
+        0.4722531885882608,
+        0.4487639147825916
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_014",
+      "block_type": "heading",
+      "text": "Skills",
+      "page": 2,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.46404670946525806,
+        0.18169118843826593,
+        0.4851830993035827
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_015",
+      "block_type": "list_item",
+      "text": "signal processing, Go, distributed systems",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.502209595959596,
+        0.4336600708805658,
+        0.5163004711420849
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc02::p2_016",
+      "block_type": "list_item",
+      "text": "Terraform, PostgreSQL",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.5205176767676767,
+        0.297434613595601,
+        0.5346085519501658
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "-",
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_03-e024063f::doc02::c001",
+      "packet_id": "packet_03-e024063f",
+      "doc_id": "packet_03-e024063f::doc02",
+      "doc_type": "Unknown",
+      "text": "Lukas Bakker\nlukas.bakker@example.com | +31 6 83314376\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Kestrel Energy, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Brightline Medical, 2013-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nMSc Applied Mathematics, TU Munich, 2013\nSkills\n- signal processing, Go, distributed systems\n- Terraform, PostgreSQL",
+      "pages": [
+        2
+      ],
+      "heading_path": [
+        "Lukas Bakker"
+      ],
+      "block_types": [
+        "heading",
+        "list_item",
+        "paragraph"
+      ],
+      "n_chars": 641,
+      "n_tokens": 91,
+      "order": 1
+    }
+  ]
+}

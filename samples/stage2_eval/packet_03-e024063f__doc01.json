@@ -1,0 +1,410 @@
+{
+  "doc_id": "packet_03-e024063f::doc01",
+  "packet_id": "packet_03-e024063f",
+  "doc_type": "Form",
+  "topic": "Technical",
+  "title": "APPLICATION FOR EQUIPMENT ALLOWANCE",
+  "start_page": 1,
+  "end_page": 1,
+  "metadata": {
+    "kv_signature": "______________________ Date: ______________",
+    "document_number": "AC-3612",
+    "first_date_mentioned": "3 February 2025",
+    "label": "Document A",
+    "n_pages": 1,
+    "boundary_confidence": 0.6638,
+    "type_confidence": 0.6133,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_03-e024063f::doc01::s001",
+      "heading": "APPLICATION FOR EQUIPMENT ALLOWANCE",
+      "level": 2,
+      "page_start": 1,
+      "page_end": 1,
+      "blocks": [
+        {
+          "block_id": "packet_03-e024063f::doc01::p1_002",
+          "block_type": "paragraph",
+          "text": "Form EA-12 (rev. 2024)",
+          "page": 1,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.10991792004517831,
+            0.2721029543409161,
+            0.12259974624171399
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": [
+        {
+          "section_id": "packet_03-e024063f::doc01::s002",
+          "heading": "Section 1: Applicant details",
+          "level": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "blocks": [
+            {
+              "block_id": "packet_03-e024063f::doc01::p1_004",
+              "block_type": "table",
+              "text": "Reference number: | AC-3612\nFull name: | Omar Rossi\nDepartment: | Facilities\nEmployee number: | 703412\nDate of request: | 3 February 2025",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.17821333143446183,
+                0.5893905240725847,
+                0.2770466660008286
+              ],
+              "rows": [
+                [
+                  "Reference number:",
+                  "AC-3612"
+                ],
+                [
+                  "Full name:",
+                  "Omar Rossi"
+                ],
+                [
+                  "Department:",
+                  "Facilities"
+                ],
+                [
+                  "Employee number:",
+                  "703412"
+                ],
+                [
+                  "Date of request:",
+                  "3 February 2025"
+                ]
+              ],
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 0.8
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_03-e024063f::doc01::s003",
+          "heading": "Section 2: Amount requested",
+          "level": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "blocks": [
+            {
+              "block_id": "packet_03-e024063f::doc01::p1_006",
+              "block_type": "table",
+              "text": "Amount requested EUR: | 7,840.15\nCost centre: | CC-856\nApproval required: | Yes",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.32392043296736905,
+                0.5274705575182547,
+                0.3810871393993648
+              ],
+              "rows": [
+                [
+                  "Amount requested EUR:",
+                  "7,840.15"
+                ],
+                [
+                  "Cost centre:",
+                  "CC-856"
+                ],
+                [
+                  "Approval required:",
+                  "Yes"
+                ]
+              ],
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 0.8
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_03-e024063f::doc01::s004",
+          "heading": "Section 3: Declaration",
+          "level": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "blocks": [
+            {
+              "block_id": "packet_03-e024063f::doc01::p1_008",
+              "block_type": "paragraph",
+              "text": "I confirm the information given above is complete and correct.",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.4278345975008878,
+                0.6081355973785999,
+                0.4433345987339212
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_03-e024063f::doc01::p1_009",
+              "block_type": "key_value",
+              "text": "Signature: ______________________ Date: ______________",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.44803661770290804,
+                0.6274753146701388,
+                0.46353661893594145
+              ],
+              "rows": null,
+              "key": "Signature",
+              "value": "______________________ Date: ______________",
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_001",
+      "block_type": "heading",
+      "text": "APPLICATION FOR EQUIPMENT ALLOWANCE",
+      "page": 1,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.07262628728693177,
+        0.6971764658011642,
+        0.09517168757891414
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_002",
+      "block_type": "paragraph",
+      "text": "Form EA-12 (rev. 2024)",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.10991792004517831,
+        0.2721029543409161,
+        0.12259974624171399
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_003",
+      "block_type": "heading",
+      "text": "Section 1: Applicant details",
+      "page": 1,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.14701388580630526,
+        0.39504406498927697,
+        0.1653320620758365
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_004",
+      "block_type": "table",
+      "text": "Reference number: | AC-3612\nFull name: | Omar Rossi\nDepartment: | Facilities\nEmployee number: | 703412\nDate of request: | 3 February 2025",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.17821333143446183,
+        0.5893905240725847,
+        0.2770466660008286
+      ],
+      "rows": [
+        [
+          "Reference number:",
+          "AC-3612"
+        ],
+        [
+          "Full name:",
+          "Omar Rossi"
+        ],
+        [
+          "Department:",
+          "Facilities"
+        ],
+        [
+          "Employee number:",
+          "703412"
+        ],
+        [
+          "Date of request:",
+          "3 February 2025"
+        ]
+      ],
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 0.8
+    },
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_005",
+      "block_type": "heading",
+      "text": "Section 2: Amount requested",
+      "page": 1,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.2927209102746212,
+        0.4127172582289752,
+        0.31103908654415247
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_006",
+      "block_type": "table",
+      "text": "Amount requested EUR: | 7,840.15\nCost centre: | CC-856\nApproval required: | Yes",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.32392043296736905,
+        0.5274705575182547,
+        0.3810871393993648
+      ],
+      "rows": [
+        [
+          "Amount requested EUR:",
+          "7,840.15"
+        ],
+        [
+          "Cost centre:",
+          "CC-856"
+        ],
+        [
+          "Approval required:",
+          "Yes"
+        ]
+      ],
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 0.8
+    },
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_007",
+      "block_type": "heading",
+      "text": "Section 3: Declaration",
+      "page": 1,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.3967613451408617,
+        0.34074995252821183,
+        0.41507955994268864
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_008",
+      "block_type": "paragraph",
+      "text": "I confirm the information given above is complete and correct.",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.4278345975008878,
+        0.6081355973785999,
+        0.4433345987339212
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_03-e024063f::doc01::p1_009",
+      "block_type": "key_value",
+      "text": "Signature: ______________________ Date: ______________",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.44803661770290804,
+        0.6274753146701388,
+        0.46353661893594145
+      ],
+      "rows": null,
+      "key": "Signature",
+      "value": "______________________ Date: ______________",
+      "marker": null,
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_03-e024063f::doc01::c001",
+      "packet_id": "packet_03-e024063f",
+      "doc_id": "packet_03-e024063f::doc01",
+      "doc_type": "Form",
+      "text": "APPLICATION FOR EQUIPMENT ALLOWANCE\nForm EA-12 (rev. 2024)\nSection 1: Applicant details\nReference number: | AC-3612\nFull name: | Omar Rossi\nDepartment: | Facilities\nEmployee number: | 703412\nDate of request: | 3 February 2025\nSection 2: Amount requested\nAmount requested EUR: | 7,840.15\nCost centre: | CC-856\nApproval required: | Yes\nSection 3: Declaration\nI confirm the information given above is complete and correct.\nSignature: ______________________ Date: ______________",
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "APPLICATION FOR EQUIPMENT ALLOWANCE"
+      ],
+      "block_types": [
+        "heading",
+        "key_value",
+        "paragraph",
+        "table"
+      ],
+      "n_chars": 474,
+      "n_tokens": 69,
+      "order": 1
+    }
+  ]
+}

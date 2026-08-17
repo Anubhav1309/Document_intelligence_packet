@@ -1,0 +1,179 @@
+{
+  "input": "data\\synthetic\\eval\\packet_01.pdf",
+  "extraction_mode": "both",
+  "packet": {
+    "packet_id": "packet_01-43da00ae",
+    "n_pages": 4,
+    "n_documents": 3,
+    "n_chunks": 5
+  },
+  "documents": [
+    {
+      "label": "Document A",
+      "doc_id": "packet_01-43da00ae::doc01",
+      "pages": [
+        1,
+        2
+      ],
+      "type": "Invoice",
+      "topic": "Financial",
+      "title": "INVOICE"
+    },
+    {
+      "label": "Document B",
+      "doc_id": "packet_01-43da00ae::doc02",
+      "pages": [
+        3,
+        3
+      ],
+      "type": "Resume",
+      "topic": "Personal record",
+      "title": "Sofia Kim"
+    },
+    {
+      "label": "Document C",
+      "doc_id": "packet_01-43da00ae::doc03",
+      "pages": [
+        4,
+        4
+      ],
+      "type": "Passport",
+      "topic": "Personal record",
+      "title": "PASSPORT / PASPOORT"
+    }
+  ],
+  "timing_ms": {
+    "ingest": 4041.1,
+    "stage1": 628.4,
+    "stage2": 3.1,
+    "total": 5413.5
+  },
+  "pipeline": {
+    "workspace": "artifacts\\sample_ws",
+    "encoder": "intfloat/multilingual-e5-small",
+    "boundary_scorer": "ensemble(lightgbm+cascade)",
+    "chunker": "structured",
+    "n_documents": 3,
+    "n_chunks": 5,
+    "retrieval_config": {
+      "dense_weight": 0.4,
+      "fusion": "norm",
+      "span_mode": "lexical",
+      "no_answer_cosine": 0.8246,
+      "_encoder": "intfloat/multilingual-e5-small"
+    },
+    "index": {
+      "n_chunks": 5,
+      "n_documents": 3,
+      "n_packets": 1,
+      "vocab_size": 196,
+      "encoder": "intfloat/multilingual-e5-small",
+      "dim": 384,
+      "index_ms_lexical": 2.0,
+      "index_ms_dense": 694.2,
+      "index_ms_total": 696.1,
+      "embedding_bytes": 7680
+    }
+  },
+  "queries": [
+    {
+      "query": "what is the total amount due on the invoice",
+      "latency_ms": 44.29,
+      "likely_no_answer": false,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc01",
+        "page": "pp.1-2",
+        "score": 1.0,
+        "text": "INVOICE\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 20"
+      }
+    },
+    {
+      "query": "which bank account should the payment be sent to",
+      "latency_ms": 37.4,
+      "likely_no_answer": false,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc01",
+        "page": "pp.1-2",
+        "score": 1.0,
+        "text": "INVOICE\nLate payment"
+      }
+    },
+    {
+      "query": "what interest is charged on overdue payments",
+      "latency_ms": 30.35,
+      "likely_no_answer": false,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc01",
+        "page": "pp.1-2",
+        "score": 1.0,
+        "text": "INVOICE\nLate payment Overdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt."
+      }
+    },
+    {
+      "query": "when does the passport expire",
+      "latency_ms": 32.81,
+      "likely_no_answer": false,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc03",
+        "page": "p.4",
+        "score": 1.0,
+        "text": "PASSPORT / PASPOORT"
+      }
+    },
+    {
+      "query": "what is the passport document number",
+      "latency_ms": 31.59,
+      "likely_no_answer": false,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc03",
+        "page": "p.4",
+        "score": 1.0,
+        "text": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NZ2430477"
+      }
+    },
+    {
+      "query": "where did the candidate study and what degree do they hold",
+      "latency_ms": 35.91,
+      "likely_no_answer": true,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc02",
+        "page": "p.3",
+        "score": 0.4,
+        "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processin"
+      }
+    },
+    {
+      "query": "how many engineers did the candidate lead",
+      "latency_ms": 30.53,
+      "likely_no_answer": false,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc02",
+        "page": "p.3",
+        "score": 1.0,
+        "text": "- Led a team of six engineers on a document ingestion platform."
+      }
+    },
+    {
+      "query": "what is the recommended option in the feasibility study",
+      "latency_ms": 32.87,
+      "likely_no_answer": true,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc01",
+        "page": "pp.1-2",
+        "score": 0.4,
+        "text": "INVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilma"
+      }
+    },
+    {
+      "query": "what is the warranty period on the hydraulic press",
+      "latency_ms": 31.38,
+      "likely_no_answer": true,
+      "top": {
+        "doc_id": "packet_01-43da00ae::doc01",
+        "page": "pp.1-2",
+        "score": 0.4,
+        "text": "INVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilma"
+      }
+    }
+  ]
+}

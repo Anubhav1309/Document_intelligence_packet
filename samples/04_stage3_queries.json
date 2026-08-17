@@ -1,0 +1,758 @@
+[
+  {
+    "query": "what is the total amount due on the invoice",
+    "n_results": 3,
+    "latency_ms": 44.29,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 1.0,
+        "text": "INVOICE\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 6.7287,
+          "dense_cosine": 0.8662,
+          "span_score": 1.0,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      },
+      {
+        "rank": 2,
+        "score": 0.1753,
+        "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7891,
+          "span_score": 0.0,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      },
+      {
+        "rank": 3,
+        "score": 0.1557,
+        "text": "PASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7824,
+          "span_score": 0.0,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.8662,
+      "likely_no_answer": false,
+      "no_answer_cosine": 0.8246
+    }
+  },
+  {
+    "query": "which bank account should the payment be sent to",
+    "n_results": 3,
+    "latency_ms": 37.4,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 1.0,
+        "text": "INVOICE\nLate payment",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 1.9267,
+          "dense_cosine": 0.8458,
+          "span_score": 0.1845,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      },
+      {
+        "rank": 2,
+        "score": 0.2294,
+        "text": "PASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7963,
+          "span_score": 0.0,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      },
+      {
+        "rank": 3,
+        "score": 0.2121,
+        "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7913,
+          "span_score": 0.0,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.8458,
+      "likely_no_answer": false,
+      "no_answer_cosine": 0.8246
+    }
+  },
+  {
+    "query": "what interest is charged on overdue payments",
+    "n_results": 3,
+    "latency_ms": 30.35,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 1.0,
+        "text": "INVOICE\nLate payment Overdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 1.8308,
+          "dense_cosine": 0.8309,
+          "span_score": 0.625,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      },
+      {
+        "rank": 2,
+        "score": 0.16,
+        "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7747,
+          "span_score": 0.0,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      },
+      {
+        "rank": 3,
+        "score": 0.1393,
+        "text": "PASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7698,
+          "span_score": 0.0,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.8309,
+      "likely_no_answer": false,
+      "no_answer_cosine": 0.8246
+    }
+  },
+  {
+    "query": "when does the passport expire",
+    "n_results": 3,
+    "latency_ms": 32.81,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 1.0,
+        "text": "PASSPORT / PASPOORT",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 2.175,
+          "dense_cosine": 0.8634,
+          "span_score": 0.3158,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      },
+      {
+        "rank": 2,
+        "score": 0.2094,
+        "text": "INVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.8085,
+          "span_score": 0.0,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      },
+      {
+        "rank": 3,
+        "score": 0.1848,
+        "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.8015,
+          "span_score": 0.0,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.8634,
+      "likely_no_answer": false,
+      "no_answer_cosine": 0.8246
+    }
+  },
+  {
+    "query": "what is the passport document number",
+    "n_results": 3,
+    "latency_ms": 31.59,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 1.0,
+        "text": "PASSPORT / PASPOORT\nPassport No. / Documentnummer | NZ2430477",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 2.175,
+          "dense_cosine": 0.8768,
+          "span_score": 0.4868,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      },
+      {
+        "rank": 2,
+        "score": 0.6168,
+        "text": "- Led a team of six engineers on a document ingestion platform.",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 1.6742,
+          "dense_cosine": 0.8042,
+          "span_score": 0.3191,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      },
+      {
+        "rank": 3,
+        "score": 0.5503,
+        "text": "INVOICE\nInvoice number: 2025-5827",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 1.4081,
+          "dense_cosine": 0.8062,
+          "span_score": 0.3226,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.8768,
+      "likely_no_answer": false,
+      "no_answer_cosine": 0.8246
+    }
+  },
+  {
+    "query": "where did the candidate study and what degree do they hold",
+    "n_results": 3,
+    "latency_ms": 35.91,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 0.4,
+        "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7934,
+          "span_score": 0.0,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      },
+      {
+        "rank": 2,
+        "score": 0.2916,
+        "text": "INVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7713,
+          "span_score": 0.0,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      },
+      {
+        "rank": 3,
+        "score": 0.2864,
+        "text": "PASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7703,
+          "span_score": 0.0,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.7934,
+      "likely_no_answer": true,
+      "no_answer_cosine": 0.8246
+    }
+  },
+  {
+    "query": "how many engineers did the candidate lead",
+    "n_results": 3,
+    "latency_ms": 30.53,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 1.0,
+        "text": "- Led a team of six engineers on a document ingestion platform.",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 1.1538,
+          "dense_cosine": 0.8271,
+          "span_score": 0.2,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      },
+      {
+        "rank": 2,
+        "score": 0.2318,
+        "text": "INVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7811,
+          "span_score": 0.0,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      },
+      {
+        "rank": 3,
+        "score": 0.0978,
+        "text": "PASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7445,
+          "span_score": 0.0,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.8271,
+      "likely_no_answer": false,
+      "no_answer_cosine": 0.8246
+    }
+  },
+  {
+    "query": "what is the recommended option in the feasibility study",
+    "n_results": 3,
+    "latency_ms": 32.87,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 0.4,
+        "text": "INVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7945,
+          "span_score": 0.0,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      },
+      {
+        "rank": 2,
+        "score": 0.3852,
+        "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.792,
+          "span_score": 0.0,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      },
+      {
+        "rank": 3,
+        "score": 0.1595,
+        "text": "PASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7545,
+          "span_score": 0.0,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.7945,
+      "likely_no_answer": true,
+      "no_answer_cosine": 0.8246
+    }
+  },
+  {
+    "query": "what is the warranty period on the hydraulic press",
+    "n_results": 3,
+    "latency_ms": 31.38,
+    "evidence": [
+      {
+        "rank": 1,
+        "score": 0.4,
+        "text": "INVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2",
+        "chunk_id": "packet_01-43da00ae::doc01::c002",
+        "doc_id": "packet_01-43da00ae::doc01",
+        "doc_type": "Invoice",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          1,
+          2
+        ],
+        "heading_path": [
+          "INVOICE"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.8054,
+          "span_score": 0.0,
+          "chunk_text": "INVOICE\nINVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2"
+        },
+        "page_reference": "pp.1-2"
+      },
+      {
+        "rank": 2,
+        "score": 0.2342,
+        "text": "Sofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform",
+        "chunk_id": "packet_01-43da00ae::doc02::c001",
+        "doc_id": "packet_01-43da00ae::doc02",
+        "doc_type": "Resume",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          3
+        ],
+        "heading_path": [
+          "Sofia Kim"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7763,
+          "span_score": 0.0,
+          "chunk_text": "Sofia Kim\nSofia Kim\nsofia.kim@example.com | +31 6 61233125\nCurriculum Vitae\nBackend and machine-learning engineer with ten years of experience building document processing systems at scale.\nWork Experience\nSenior Engineer, Harbour Freight Co, 2019-2025\n- Led a team of six engineers on a document ingestion platform.\n- Reduced end-to-end processing latency by 60 percent.\nSoftware Engineer, Kestrel Energy, 2014-2019\n- Built the OCR quality monitoring pipeline.\n- Migrated the search index from Solr to a vector store.\nEducation\nBSc Electrical Engineering, Delft University of Technology, 2014\nSkills\n- Go, Kubernetes, PostgreSQL\n- distributed systems, Terraform"
+        },
+        "page_reference": "p.3"
+      },
+      {
+        "rank": 3,
+        "score": 0.1205,
+        "text": "PASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam",
+        "chunk_id": "packet_01-43da00ae::doc03::c002",
+        "doc_id": "packet_01-43da00ae::doc03",
+        "doc_type": "Passport",
+        "packet_id": "packet_01-43da00ae",
+        "pages": [
+          4
+        ],
+        "heading_path": [
+          "PASSPORT / PASPOORT"
+        ],
+        "components": {
+          "lexical_bm25": 0.0,
+          "dense_cosine": 0.7563,
+          "span_score": 0.0,
+          "chunk_text": "PASSPORT / PASPOORT\nPASSPORT / PASPOORT\nType / Type | P\nCode / Code | NLD\nPassport No. / Documentnummer | NZ2430477\nSurname / Achternaam | ROSSI\nGiven names / Voornamen | DANIEL\nNationality / Nationaliteit | Netherlands\nDate of birth / Geboortedatum | 09 MAR 1994\nSex / Geslacht | M\nPlace of birth / Geboorteplaats | AMSTERDAM\nDate of issue / Datum van afgifte | 12 JUN 2021\nDate of expiry / Geldig tot | 24 JUN 2033\nAuthority / Autoriteit | Burgemeester van Amsterdam"
+        },
+        "page_reference": "p.4"
+      }
+    ],
+    "meta": {
+      "fusion": "norm",
+      "dense_weight": 0.4,
+      "span_mode": "lexical",
+      "candidates_ranked": 5,
+      "n_chunks": 5,
+      "top_dense_cosine": 0.8054,
+      "likely_no_answer": true,
+      "no_answer_cosine": 0.8246
+    }
+  }
+]

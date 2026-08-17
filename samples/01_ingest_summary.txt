@@ -1,0 +1,9 @@
+Per-page ingestion. `router.rule` records WHY each page's text source was chosen;
+`router.agreement` is bag-of-words F1 between the two extractors, which is the
+cheapest available proxy for extraction quality on a page with no ground truth.
+
+ page  source  words   conf  lines      ink      ms  router
+    1  native     62      -     18   0.0215   979.2  native text layer is present and clean  agree=1.0
+    2  native     59      -      8   0.0149   909.6  native text layer is present and clean  agree=1.0
+    3  native     93      -     17   0.0294   946.6  native text layer is present and clean  agree=1.0
+    4  native     81      -     17   0.0237   930.6  native text layer is present and clean  agree=0.979

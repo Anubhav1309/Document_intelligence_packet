@@ -1,0 +1,27 @@
+# Downloaded corpora and generated fixtures
+data/openpss/
+data/synthetic/
+
+# Stage outputs, caches and indexes -- all regenerable
+artifacts/workspace/
+artifacts/bench_cache/
+artifacts/cache/
+artifacts/ws_test/
+artifacts/ws_cli/
+artifacts/sample_ws/
+artifacts/stage1_smoke/
+artifacts/tmp.json
+logs/
+
+# Model artifacts ARE committed (under 1 MB total) so the pipeline works on a fresh clone
+# without a 60-minute training run. Everything else regenerates.
+!artifacts/stage1/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+'GenAI Assignment.pdf' 

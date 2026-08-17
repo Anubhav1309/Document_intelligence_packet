@@ -1,0 +1,14 @@
+-r requirements.txt
+
+# Training on OpenPSS: parquet column pruning + the HF download.
+huggingface-hub>=0.23
+pyarrow>=15.0
+# Benchmark resource measurement.
+psutil>=5.9
+# Optional HTTP surface. python-multipart is not optional if /inject is used: FastAPI raises at
+# import time when a route declares UploadFile without it.
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+# Tests.
+pytest>=8.0

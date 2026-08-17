@@ -1,0 +1,28 @@
+Packet: packet_01-43da00ae   (4 pages, 3 documents)
+
+Document A
+  Pages      : 1-2  (2pp)
+  Type       : Invoice        (confidence 0.49, margin 0.95z)
+  Topic      : Financial      (confidence 0.58)
+  Boundary   : 0.70
+
+Document B
+  Pages      : 3  (1pp)
+  Type       : Resume         (confidence 0.32, margin 0.69z)
+  Topic      : Personal record (confidence 0.38)
+  Boundary   : 0.59
+
+Document C
+  Pages      : 4  (1pp)
+  Type       : Passport       (confidence 0.61, margin 2.00z)
+  Topic      : Personal record (confidence 0.59)
+  Boundary   : 0.59
+
+per-page P(this page starts a document):
+  1.00 0.06 0.70 0.59
+
+The two confidences answer different questions and have different statistical
+status. `boundary_confidence` is a CALIBRATED probability. `type_confidence` is a
+softmax over cosine similarities and is NOT calibrated -- it is a relative score,
+so 0.6 does not mean 60% correct. `type_margin` is the more interpretable number:
+how many standard deviations the winning class is clear of the runner-up.

@@ -1,0 +1,51 @@
+services:
+  # One-shot CLI. Put PDFs in ./data and run:
+  #   docker compose run --rm dpi inject /data/packet_01.pdf
+  #   docker compose run --rm dpi query "how much is owed on the invoice"
+  dpi:
+    build: .
+    image: dpi:1.0.0
+    volumes:
+      - ./data:/data:rw
+      - ./artifacts:/app/artifacts:rw
+      - ./docs:/app/docs:rw
+    environment:
+      DPI_WORKSPACE: /data/workspace
+      # The encoder is CPU-bound and torch will otherwise grab every core, which makes
+      # latency measurements on a shared host meaningless.
+      OMP_NUM_THREADS: "4"
+
+  # HTTP surface: POST /inject, POST /query. http://localhost:8000/docs for the schema.
+  api:
+    build: .
+    image: dpi:1.0.0
+    entrypoint: ["python", "-m", "dpi.api"]
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/data:rw
+      - ./artifacts:/app/artifacts:ro
+    environment:
+      DPI_WORKSPACE: /data/workspace
+      OMP_NUM_THREADS: "4"
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 10s
+      # The encoder takes ~20 s to load, so an aggressive start period would report the
+      # container unhealthy while it is merely starting.
+      start_period: 90s
+      retries: 3
+
+  # Reproduce the benchmark suite end to end.
+  bench:
+    build: .
+    image: dpi:1.0.0
+    entrypoint: ["bash", "scripts/run_benchmarks.sh"]
+    volumes:
+      - ./data:/data:rw
+      - ./artifacts:/app/artifacts:rw
+      - ./docs:/app/docs:rw
+    environment:
+      OMP_NUM_THREADS: "4"

@@ -1,0 +1,23 @@
+# Corpora and downloads -- regenerated or re-fetched inside the container.
+data/
+
+# Regenerable stage outputs, caches and indexes. artifacts/stage1 and artifacts/stage3 are
+# deliberately NOT excluded: they hold the fitted model and configuration, together under 1 MB,
+# and copying them is what lets the image run without a 60-minute training step.
+artifacts/workspace/
+artifacts/bench_cache/
+artifacts/cache/
+artifacts/*_ws/
+artifacts/ws_*/
+artifacts/stage1_smoke/
+artifacts/tmp.json
+logs/
+samples/
+
+**/__pycache__/
+*.py[cod]
+.git/
+.gitignore
+.pytest_cache/
+.ruff_cache/
+*.egg-info/

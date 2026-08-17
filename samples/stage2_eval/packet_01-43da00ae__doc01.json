@@ -1,0 +1,730 @@
+{
+  "doc_id": "packet_01-43da00ae::doc01",
+  "packet_id": "packet_01-43da00ae",
+  "doc_type": "Invoice",
+  "topic": "Financial",
+  "title": "INVOICE",
+  "start_page": 1,
+  "end_page": 2,
+  "metadata": {
+    "kv_invoice_number": "2025-5827",
+    "kv_invoice_date": "14 January 2025",
+    "kv_due_date": "18 June 2025",
+    "kv_customer_reference": "PO-16417",
+    "kv_attn": "Elena Yilmaz",
+    "invoice_number": "2025-5827",
+    "total_amount": "10,374.75",
+    "vat_amount": "1,800.58",
+    "iban": "NL69BANK4189933032",
+    "due_date": "18 June 2025",
+    "document_number": "PO-16417",
+    "first_date_mentioned": "14 January 2025",
+    "label": "Document A",
+    "n_pages": 2,
+    "boundary_confidence": 0.7032,
+    "type_confidence": 0.4855,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_01-43da00ae::doc01::s001",
+      "heading": "Brightline Medical",
+      "level": 2,
+      "page_start": 1,
+      "page_end": 1,
+      "blocks": [
+        {
+          "block_id": "packet_01-43da00ae::doc01::p1_002",
+          "block_type": "paragraph",
+          "text": "99 Industrieweg, Lisbon",
+          "page": 1,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.10991792004517831,
+            0.2729559007033803,
+            0.12259974624171399
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": []
+    },
+    {
+      "section_id": "packet_01-43da00ae::doc01::s002",
+      "heading": "INVOICE",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 2,
+      "blocks": [
+        {
+          "block_id": "packet_01-43da00ae::doc01::p1_004",
+          "block_type": "key_value",
+          "text": "Invoice number: 2025-5827",
+          "page": 1,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.19096590292574178,
+            0.3364427853253932,
+            0.2064659041587753
+          ],
+          "rows": null,
+          "key": "Invoice number",
+          "value": "2025-5827",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_01-43da00ae::doc01::p1_005",
+          "block_type": "key_value",
+          "text": "Invoice date: 14 January 2025",
+          "page": 1,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.211167923127762,
+            0.3584427677727992,
+            0.22666792436079541
+          ],
+          "rows": null,
+          "key": "Invoice date",
+          "value": "14 January 2025",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_01-43da00ae::doc01::p1_006",
+          "block_type": "key_value",
+          "text": "Due date: 18 June 2025",
+          "page": 1,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.23136994332978222,
+            0.30949995252821183,
+            0.24686994456281564
+          ],
+          "rows": null,
+          "key": "Due date",
+          "value": "18 June 2025",
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_01-43da00ae::doc01::p1_007",
+          "block_type": "key_value",
+          "text": "Customer reference: PO-16417",
+          "page": 1,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.25144565466678503,
+            0.3683823230219822,
+            0.26694565589981845
+          ],
+          "rows": null,
+          "key": "Customer reference",
+          "value": "PO-16417",
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": [
+        {
+          "section_id": "packet_01-43da00ae::doc01::s003",
+          "heading": "Bill to",
+          "level": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "blocks": [
+            {
+              "block_id": "packet_01-43da00ae::doc01::p1_009",
+              "block_type": "paragraph",
+              "text": "Harbour Freight Co",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.3080113728841146,
+                0.27146732105928306,
+                0.32351137411714803
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_01-43da00ae::doc01::p1_010",
+              "block_type": "key_value",
+              "text": "Attn: Elena Yilmaz",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.32821339308613473,
+                0.26449348100649767,
+                0.34371339431916825
+              ],
+              "rows": null,
+              "key": "Attn",
+              "value": "Elena Yilmaz",
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_01-43da00ae::doc01::s004",
+          "heading": "Line items",
+          "level": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "blocks": [
+            {
+              "block_id": "packet_01-43da00ae::doc01::p1_012",
+              "block_type": "table",
+              "text": "Description | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.3960227580985638,
+                0.8569934321384803,
+                0.5490025221699416
+              ],
+              "rows": [
+                [
+                  "Description",
+                  "Qty",
+                  "Unit price",
+                  "Amount"
+                ],
+                [
+                  "Consulting services",
+                  "40",
+                  "140.54",
+                  "5,621.60"
+                ],
+                [
+                  "On-site installation",
+                  "1",
+                  "276.48",
+                  "276.48"
+                ],
+                [
+                  "Annual support licence",
+                  "1",
+                  "2,676.09",
+                  "2,676.09"
+                ],
+                [
+                  "Subtotal",
+                  "",
+                  "",
+                  "8,574.17"
+                ],
+                [
+                  "VAT 21%",
+                  "",
+                  "",
+                  "1,800.58"
+                ],
+                [
+                  "Total due EUR",
+                  "",
+                  "",
+                  "10,374.75"
+                ]
+              ],
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 0.8
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_01-43da00ae::doc01::s005",
+          "heading": "Payment terms",
+          "level": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "blocks": [
+            {
+              "block_id": "packet_01-43da00ae::doc01::p2_002",
+              "block_type": "paragraph",
+              "text": "Payment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.10902142765546086,
+                0.6591633815391391,
+                0.16479923749210856
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_01-43da00ae::doc01::s006",
+          "heading": "Late payment",
+          "level": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "blocks": [
+            {
+              "block_id": "packet_01-43da00ae::doc01::p2_004",
+              "block_type": "paragraph",
+              "text": "Overdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.2128093218562579,
+                0.6531241423164318,
+                0.24838511149088538
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_01-43da00ae::doc01::p2_005",
+              "block_type": "paragraph",
+              "text": "Page 2 of 2",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.4411764705882353,
+                0.28681822497435294,
+                0.5080391877616932,
+                0.2980909251203441
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_001",
+      "block_type": "heading",
+      "text": "Brightline Medical",
+      "page": 1,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.07262628728693177,
+        0.3428235022850286,
+        0.09517168757891414
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_002",
+      "block_type": "paragraph",
+      "text": "99 Industrieweg, Lisbon",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.10991792004517831,
+        0.2729559007033803,
+        0.12259974624171399
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_003",
+      "block_type": "title",
+      "text": "INVOICE",
+      "page": 1,
+      "level": 1,
+      "bbox": [
+        0.11764705882352941,
+        0.13648994522865376,
+        0.25202612783394607,
+        0.1646716955936316
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_004",
+      "block_type": "key_value",
+      "text": "Invoice number: 2025-5827",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.19096590292574178,
+        0.3364427853253932,
+        0.2064659041587753
+      ],
+      "rows": null,
+      "key": "Invoice number",
+      "value": "2025-5827",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_005",
+      "block_type": "key_value",
+      "text": "Invoice date: 14 January 2025",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.211167923127762,
+        0.3584427677727992,
+        0.22666792436079541
+      ],
+      "rows": null,
+      "key": "Invoice date",
+      "value": "14 January 2025",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_006",
+      "block_type": "key_value",
+      "text": "Due date: 18 June 2025",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.23136994332978222,
+        0.30949995252821183,
+        0.24686994456281564
+      ],
+      "rows": null,
+      "key": "Due date",
+      "value": "18 June 2025",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_007",
+      "block_type": "key_value",
+      "text": "Customer reference: PO-16417",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.25144565466678503,
+        0.3683823230219822,
+        0.26694565589981845
+      ],
+      "rows": null,
+      "key": "Customer reference",
+      "value": "PO-16417",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_008",
+      "block_type": "heading",
+      "text": "Bill to",
+      "page": 1,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.281988587042298,
+        0.17665687261843213,
+        0.30030676331182926
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_009",
+      "block_type": "paragraph",
+      "text": "Harbour Freight Co",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3080113728841146,
+        0.27146732105928306,
+        0.32351137411714803
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_010",
+      "block_type": "key_value",
+      "text": "Attn: Elena Yilmaz",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.32821339308613473,
+        0.26449348100649767,
+        0.34371339431916825
+      ],
+      "rows": null,
+      "key": "Attn",
+      "value": "Elena Yilmaz",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_011",
+      "block_type": "heading",
+      "text": "Line items",
+      "page": 1,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.3636805216471354,
+        0.2227091571084814,
+        0.3819987364489623
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p1_012",
+      "block_type": "table",
+      "text": "Description | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3960227580985638,
+        0.8569934321384803,
+        0.5490025221699416
+      ],
+      "rows": [
+        [
+          "Description",
+          "Qty",
+          "Unit price",
+          "Amount"
+        ],
+        [
+          "Consulting services",
+          "40",
+          "140.54",
+          "5,621.60"
+        ],
+        [
+          "On-site installation",
+          "1",
+          "276.48",
+          "276.48"
+        ],
+        [
+          "Annual support licence",
+          "1",
+          "2,676.09",
+          "2,676.09"
+        ],
+        [
+          "Subtotal",
+          "",
+          "",
+          "8,574.17"
+        ],
+        [
+          "VAT 21%",
+          "",
+          "",
+          "1,800.58"
+        ],
+        [
+          "Total due EUR",
+          "",
+          "",
+          "10,374.75"
+        ]
+      ],
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 0.8
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p2_001",
+      "block_type": "heading",
+      "text": "Payment terms",
+      "page": 2,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.07491163773970166,
+        0.2816437864615247,
+        0.0946388629951862
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p2_002",
+      "block_type": "paragraph",
+      "text": "Payment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.10902142765546086,
+        0.6591633815391391,
+        0.16479923749210856
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p2_003",
+      "block_type": "heading",
+      "text": "Late payment",
+      "page": 2,
+      "level": 3,
+      "bbox": [
+        0.11764705882352941,
+        0.1786995319404987,
+        0.26510458054885366,
+        0.19842675719598324
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p2_004",
+      "block_type": "paragraph",
+      "text": "Overdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.2128093218562579,
+        0.6531241423164318,
+        0.24838511149088538
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_01-43da00ae::doc01::p2_005",
+      "block_type": "paragraph",
+      "text": "Page 2 of 2",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.4411764705882353,
+        0.28681822497435294,
+        0.5080391877616932,
+        0.2980909251203441
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_01-43da00ae::doc01::c001",
+      "packet_id": "packet_01-43da00ae",
+      "doc_id": "packet_01-43da00ae::doc01",
+      "doc_type": "Invoice",
+      "text": "Brightline Medical\n99 Industrieweg, Lisbon",
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "Brightline Medical"
+      ],
+      "block_types": [
+        "heading",
+        "paragraph"
+      ],
+      "n_chars": 42,
+      "n_tokens": 5,
+      "order": 1
+    },
+    {
+      "chunk_id": "packet_01-43da00ae::doc01::c002",
+      "packet_id": "packet_01-43da00ae",
+      "doc_id": "packet_01-43da00ae::doc01",
+      "doc_type": "Invoice",
+      "text": "INVOICE\nInvoice number: 2025-5827\nInvoice date: 14 January 2025\nDue date: 18 June 2025\nCustomer reference: PO-16417\nBill to\nHarbour Freight Co\nAttn: Elena Yilmaz\nLine items\nDescription | Qty | Unit price | Amount\nConsulting services | 40 | 140.54 | 5,621.60\nOn-site installation | 1 | 276.48 | 276.48\nAnnual support licence | 1 | 2,676.09 | 2,676.09\nSubtotal | 8,574.17\nVAT 21% | 1,800.58\nTotal due EUR | 10,374.75\nPayment terms\nPayment is due within 30 days of the invoice date, by 18 June 2025. Please transfer the total amount to IBAN NL69BANK4189933032. Quote invoice number 2025-5827 as the payment reference.\nLate payment\nOverdue amounts accrue statutory interest at 8 percent per annum. Disputes must be raised in writing within 14 days of receipt.\nPage 2 of 2",
+      "pages": [
+        1,
+        2
+      ],
+      "heading_path": [
+        "INVOICE"
+      ],
+      "block_types": [
+        "heading",
+        "key_value",
+        "paragraph",
+        "table"
+      ],
+      "n_chars": 767,
+      "n_tokens": 131,
+      "order": 2
+    }
+  ]
+}

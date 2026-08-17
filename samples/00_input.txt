@@ -1,0 +1,7 @@
+input      : data\synthetic\eval\packet_01.pdf
+pages      : 4
+extraction : mode=both
+packet id  : packet_01-43da00ae
+
+A single PDF containing several independent documents concatenated together.
+Nothing downstream is told how many documents there are or where they start.

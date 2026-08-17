@@ -1,0 +1,24 @@
+# Runtime dependencies, pinned to major/minor.
+#
+# The list is deliberately short. Every entry earns its place:
+#   pypdfium2  Apache/BSD-licensed PDF render + text extraction (PyMuPDF is AGPL)
+#   pytesseract  thin wrapper over the tesseract SYSTEM binary (see Dockerfile)
+#   pillow     bitmap handling for the layout features
+#   numpy      every numeric path
+#   lightgbm   the boundary model (~0.4 MB artifact)
+#   scikit-learn  isotonic calibration at TRAIN time only; inference replays stored knots
+#   sentence-transformers / torch  the shared e5-small encoder
+#
+# Not present, and deliberately: faiss / hnswlib / a vector database (a flat numpy matmul is
+# exact and faster below ~10^6 vectors), rank-bm25 (BM25 is fifty lines and owning it keeps the
+# tokeniser consistent), langchain (this pipeline is the orchestration), pandas (not needed at
+# runtime).
+
+numpy>=1.26,<3
+pillow>=10.0,<13
+pypdfium2>=4.25,<6
+pytesseract>=0.3.10,<0.4
+lightgbm>=4.1,<5
+scikit-learn>=1.3,<2
+sentence-transformers>=3.0,<7
+torch>=2.2

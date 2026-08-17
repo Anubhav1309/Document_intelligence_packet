@@ -1,0 +1,812 @@
+{
+  "doc_id": "packet_06-ccb763d6::doc01",
+  "packet_id": "packet_06-ccb763d6",
+  "doc_type": "Report",
+  "topic": "Planning & logistics",
+  "title": "Feasibility Study: Cold Chain Logistics",
+  "start_page": 1,
+  "end_page": 3,
+  "metadata": {
+    "kv_report_reference": "FS-626",
+    "document_number": "FS-626",
+    "label": "Document A",
+    "n_pages": 3,
+    "boundary_confidence": 0.7032,
+    "type_confidence": 0.2909,
+    "extraction_sources": [
+      "native"
+    ]
+  },
+  "sections": [
+    {
+      "section_id": "packet_06-ccb763d6::doc01::s001",
+      "heading": "Feasibility Study: Cold Chain Logistics",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 3,
+      "blocks": [
+        {
+          "block_id": "packet_06-ccb763d6::doc01::p1_002",
+          "block_type": "paragraph",
+          "text": "Prepared for Harbour Freight Co",
+          "page": 1,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.11495578650272253,
+            0.37636271956699346,
+            0.13045578773575595
+          ],
+          "rows": null,
+          "key": null,
+          "value": null,
+          "marker": null,
+          "confidence": 1.0
+        },
+        {
+          "block_id": "packet_06-ccb763d6::doc01::p1_003",
+          "block_type": "key_value",
+          "text": "Report reference: FS-626",
+          "page": 1,
+          "level": 0,
+          "bbox": [
+            0.11764705882352941,
+            0.13744315715751265,
+            0.2843823401756536,
+            0.15012498335404834
+          ],
+          "rows": null,
+          "key": "Report reference",
+          "value": "FS-626",
+          "marker": null,
+          "confidence": 1.0
+        }
+      ],
+      "children": [
+        {
+          "section_id": "packet_06-ccb763d6::doc01::s002",
+          "heading": "Executive summary",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "blocks": [
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p1_005",
+              "block_type": "paragraph",
+              "text": "This study assesses the feasibility of cold chain logistics across three sites. Implementation would reduce handling time by 20 percent within eighteen months, at an estimated capital cost of 3 million euro.",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.20182445795849113,
+                0.7140016742781097,
+                0.25760226779513884
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_06-ccb763d6::doc01::s003",
+          "heading": "Introduction",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "blocks": [
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p1_007",
+              "block_type": "paragraph",
+              "text": "Rising throughput has exceeded the capacity of the current layout. Three options were evaluated against cost, risk and lead time.",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.30738005975280147,
+                0.6451616972879647,
+                0.3429557723228378
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_06-ccb763d6::doc01::s004",
+          "heading": "Method",
+          "level": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "blocks": [
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p1_009",
+              "block_type": "paragraph",
+              "text": "Site visits were combined with twelve months of throughput telemetry. A discrete-event model was calibrated against observed queue lengths.",
+              "page": 1,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.3927336028127959,
+                0.6860881630891289,
+                0.42843562424784964
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_06-ccb763d6::doc01::s005",
+          "heading": "Findings",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "blocks": [
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p2_002",
+              "block_type": "paragraph",
+              "text": "Queueing at inbound dominates total handling time. Peak-hour congestion accounts for two thirds of the delay.",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.1109153670494003,
+                0.580204134673075,
+                0.1464911566840278
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_06-ccb763d6::doc01::s006",
+          "heading": "Cost analysis",
+          "level": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "blocks": [
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p2_004",
+              "block_type": "table",
+              "text": "Option | Capex EUR m | Payback years | Risk\nA: manual reorganisation | 0.4 | 1.2 | low\nB: partial automation | 3 | 3.4 | medium\nC: full automation | 9 | 7.1 | high",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.19993691492562338,
+                0.8424182966643688,
+                0.28347223455255677
+              ],
+              "rows": [
+                [
+                  "Option",
+                  "Capex EUR m",
+                  "Payback years",
+                  "Risk"
+                ],
+                [
+                  "A: manual reorganisation",
+                  "0.4",
+                  "1.2",
+                  "low"
+                ],
+                [
+                  "B: partial automation",
+                  "3",
+                  "3.4",
+                  "medium"
+                ],
+                [
+                  "C: full automation",
+                  "9",
+                  "7.1",
+                  "high"
+                ]
+              ],
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 0.8
+            },
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p2_005",
+              "block_type": "paragraph",
+              "text": "Option B offers the best balance of payback period and delivery risk.",
+              "page": 2,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.3023295547022964,
+                0.6611224405126634,
+                0.3178295559353299
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_06-ccb763d6::doc01::s007",
+          "heading": "Recommendations",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "blocks": [
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p3_002",
+              "block_type": "list_item",
+              "text": "Proceed with option B at the Rotterdam site as a pilot.",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.1109153670494003,
+                0.5662205016690921,
+                0.12641536828243372
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": "1.",
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p3_003",
+              "block_type": "list_item",
+              "text": "Defer the remaining sites until pilot throughput is verified.",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.13099115545099427,
+                0.5901616913041258,
+                0.1464911566840278
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": "2.",
+              "confidence": 1.0
+            },
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p3_004",
+              "block_type": "list_item",
+              "text": "Renegotiate the inbound carrier contract before installation.",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.1511931756530145,
+                0.6091779322406046,
+                0.166693176886048
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": "3.",
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        },
+        {
+          "section_id": "packet_06-ccb763d6::doc01::s008",
+          "heading": "Appendix A: assumptions",
+          "level": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "blocks": [
+            {
+              "block_id": "packet_06-ccb763d6::doc01::p3_006",
+              "block_type": "paragraph",
+              "text": "Labour cost is held flat in real terms across the appraisal period. Equipment life is assumed to be twelve years with no residual value.",
+              "page": 3,
+              "level": 0,
+              "bbox": [
+                0.11764705882352941,
+                0.21899622136896302,
+                0.6600799560546875,
+                0.25457193393899935
+              ],
+              "rows": null,
+              "key": null,
+              "value": null,
+              "marker": null,
+              "confidence": 1.0
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_001",
+      "block_type": "title",
+      "text": "Feasibility Study: Cold Chain Logistics",
+      "page": 1,
+      "level": 1,
+      "bbox": [
+        0.11764705882352941,
+        0.06805558638139209,
+        0.7223529192357282,
+        0.09623733674636992
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_002",
+      "block_type": "paragraph",
+      "text": "Prepared for Harbour Freight Co",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.11495578650272253,
+        0.37636271956699346,
+        0.13045578773575595
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_003",
+      "block_type": "key_value",
+      "text": "Report reference: FS-626",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.13744315715751265,
+        0.2843823401756536,
+        0.15012498335404834
+      ],
+      "rows": null,
+      "key": "Report reference",
+      "value": "FS-626",
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_004",
+      "block_type": "heading",
+      "text": "Executive summary",
+      "page": 1,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.16467801489011202,
+        0.34786765403996883,
+        0.1858143661961411
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_005",
+      "block_type": "paragraph",
+      "text": "This study assesses the feasibility of cold chain logistics across three sites. Implementation would reduce handling time by 20 percent within eighteen months, at an estimated capital cost of 3 million euro.",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.20182445795849113,
+        0.7140016742781097,
+        0.25760226779513884
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_006",
+      "block_type": "heading",
+      "text": "Introduction",
+      "page": 1,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.2702335396198311,
+        0.26061273711958743,
+        0.2913698909258602
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_007",
+      "block_type": "paragraph",
+      "text": "Rising throughput has exceeded the capacity of the current layout. Three options were evaluated against cost, risk and lead time.",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.30738005975280147,
+        0.6451616972879647,
+        0.3429557723228378
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_008",
+      "block_type": "heading",
+      "text": "Method",
+      "page": 1,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.35571335301254736,
+        0.20477941924450443,
+        0.376849742850872
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_009",
+      "block_type": "paragraph",
+      "text": "Site visits were combined with twelve months of throughput telemetry. A discrete-event model was calibrated against observed queue lengths.",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3927336028127959,
+        0.6860881630891289,
+        0.42843562424784964
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p1_010",
+      "block_type": "page_number",
+      "text": "Page 1 of 3",
+      "page": 1,
+      "level": 0,
+      "bbox": [
+        0.4411764705882353,
+        0.9151010127982708,
+        0.5080391877616932,
+        0.9263737370269467
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p2_001",
+      "block_type": "heading",
+      "text": "Findings",
+      "page": 2,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.0737689239810212,
+        0.21977941974315768,
+        0.09490527528705017
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p2_002",
+      "block_type": "paragraph",
+      "text": "Queueing at inbound dominates total handling time. Peak-hour congestion accounts for two thirds of the delay.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.1109153670494003,
+        0.580204134673075,
+        0.1464911566840278
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p2_003",
+      "block_type": "heading",
+      "text": "Cost analysis",
+      "page": 2,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.15924873737373735,
+        0.2756617427651399,
+        0.18038508867976644
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p2_004",
+      "block_type": "table",
+      "text": "Option | Capex EUR m | Payback years | Risk\nA: manual reorganisation | 0.4 | 1.2 | low\nB: partial automation | 3 | 3.4 | medium\nC: full automation | 9 | 7.1 | high",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.19993691492562338,
+        0.8424182966643688,
+        0.28347223455255677
+      ],
+      "rows": [
+        [
+          "Option",
+          "Capex EUR m",
+          "Payback years",
+          "Risk"
+        ],
+        [
+          "A: manual reorganisation",
+          "0.4",
+          "1.2",
+          "low"
+        ],
+        [
+          "B: partial automation",
+          "3",
+          "3.4",
+          "medium"
+        ],
+        [
+          "C: full automation",
+          "9",
+          "7.1",
+          "high"
+        ]
+      ],
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 0.8
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p2_005",
+      "block_type": "paragraph",
+      "text": "Option B offers the best balance of payback period and delivery risk.",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.3023295547022964,
+        0.6611224405126634,
+        0.3178295559353299
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p2_006",
+      "block_type": "page_number",
+      "text": "Page 2 of 3",
+      "page": 2,
+      "level": 0,
+      "bbox": [
+        0.4411764705882353,
+        0.9151010127982708,
+        0.5080391877616932,
+        0.9263737370269467
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p3_001",
+      "block_type": "heading",
+      "text": "Recommendations",
+      "page": 3,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.0737689239810212,
+        0.33691176869510825,
+        0.09490527528705017
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p3_002",
+      "block_type": "list_item",
+      "text": "Proceed with option B at the Rotterdam site as a pilot.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.1109153670494003,
+        0.5662205016690921,
+        0.12641536828243372
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "1.",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p3_003",
+      "block_type": "list_item",
+      "text": "Defer the remaining sites until pilot throughput is verified.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.13099115545099427,
+        0.5901616913041258,
+        0.1464911566840278
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "2.",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p3_004",
+      "block_type": "list_item",
+      "text": "Renegotiate the inbound carrier contract before installation.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.1511931756530145,
+        0.6091779322406046,
+        0.166693176886048
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": "3.",
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p3_005",
+      "block_type": "heading",
+      "text": "Appendix A: assumptions",
+      "page": 3,
+      "level": 2,
+      "bbox": [
+        0.11764705882352941,
+        0.18184970123599276,
+        0.41997543035768997,
+        0.20298605254202173
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p3_006",
+      "block_type": "paragraph",
+      "text": "Labour cost is held flat in real terms across the appraisal period. Equipment life is assumed to be twelve years with no residual value.",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.11764705882352941,
+        0.21899622136896302,
+        0.6600799560546875,
+        0.25457193393899935
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    },
+    {
+      "block_id": "packet_06-ccb763d6::doc01::p3_007",
+      "block_type": "page_number",
+      "text": "Page 3 of 3",
+      "page": 3,
+      "level": 0,
+      "bbox": [
+        0.4411764705882353,
+        0.9151010127982708,
+        0.5080391877616932,
+        0.9263737370269467
+      ],
+      "rows": null,
+      "key": null,
+      "value": null,
+      "marker": null,
+      "confidence": 1.0
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "packet_06-ccb763d6::doc01::c001",
+      "packet_id": "packet_06-ccb763d6",
+      "doc_id": "packet_06-ccb763d6::doc01",
+      "doc_type": "Report",
+      "text": "Feasibility Study: Cold Chain Logistics\nPrepared for Harbour Freight Co\nReport reference: FS-626\nExecutive summary\nThis study assesses the feasibility of cold chain logistics across three sites. Implementation would reduce handling time by 20 percent within eighteen months, at an estimated capital cost of 3 million euro.\nIntroduction\nRising throughput has exceeded the capacity of the current layout. Three options were evaluated against cost, risk and lead time.\nMethod\nSite visits were combined with twelve months of throughput telemetry. A discrete-event model was calibrated against observed queue lengths.\nFindings\nQueueing at inbound dominates total handling time. Peak-hour congestion accounts for two thirds of the delay.\nCost analysis\nOption | Capex EUR m | Payback years | Risk\nA: manual reorganisation | 0.4 | 1.2 | low\nB: partial automation | 3 | 3.4 | medium\nC: full automation | 9 | 7.1 | high\nOption B offers the best balance of payback period and delivery risk.\nRecommendations\n1. Proceed with option B at the Rotterdam site as a pilot.\n2. Defer the remaining sites until pilot throughput is verified.\n3. Renegotiate the inbound carrier contract before installation.\nAppendix A: assumptions\nLabour cost is held flat in real terms across the appraisal period. Equipment life is assumed to be twelve years with no residual value.",
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "heading_path": [
+        "Feasibility Study: Cold Chain Logistics"
+      ],
+      "block_types": [
+        "heading",
+        "key_value",
+        "list_item",
+        "paragraph",
+        "table"
+      ],
+      "n_chars": 1345,
+      "n_tokens": 214,
+      "order": 1
+    }
+  ]
+}
